@@ -18,6 +18,10 @@
     ts_mission / ts_tutorial）和 149 条专属词条。
   - `ra.tsv`、`fmv_zh-cn.tsv` 原本干净，未改动；所有副本哈希一致。
   - RA 实际使用的盟军/苏军/斯大林/谭雅/超时空传送仪等译文全部保留。
+- **清理译文重复条目**：`vc.tsv` 删除 37 行简报冗余（13 组重复 key），
+  `local.json` 删除 26 条跨分组重复。按引擎覆盖顺序只保留最后出现的一份，
+  模拟加载后最终译文表仍为 4,976 条、逐 key 差异为 0，显示结果不变。
+  大小写/单复数变体等覆盖性设计未动。详见 `docs/译文重复成因分析.md`。
 - **构建脚本可移植化**：`build_inject.bat` 改用 `%~dp0` 相对路径；
   DLL 构建改为从仓库内 `assets/zh-cn/` 读取译文表，不再依赖同级
   `Vanilla-Conquer` 源码副本。
@@ -48,7 +52,7 @@
 
 | 附件 | 大小 | SHA-256 |
 | --- | --- | --- |
-| `ra-vanilla-zh-cn-v4.9.1-bin.zip` | 1,835,992 B | `E138899C7030CEBFB8A2BB8C31534C7ED6EB0629D9F7E5E617C2D042B269742B` |
+| `ra-vanilla-zh-cn-v4.9.1-bin.zip` | 1,834,674 B | `05122D4B8111234FE4DB94E8BDBC95CAED03AD12F8B7CA263A3DD14C310B1F5A` |
 
 源码包 SHA-256 与单文件启动器 MD5 写在 Release 页面附件列表中，避免自引用。
 单文件启动器 MD5：`f5d98d558f1ecc560861fb7b0e3f1099`。
