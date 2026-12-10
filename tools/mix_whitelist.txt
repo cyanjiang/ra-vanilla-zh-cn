@@ -1157,3 +1157,146 @@ the base and all enemy units!
 this somewhere a bit more private. Come.
 troop massings on the eastern borders.
 visit our web site at www.westwood.com
+# Rescued 2026-12-10: verified MIX substring / RA source evidence,
+# wrongly dropped by the earlier 4-word / Name=-blind filter.
+%s has been banned from the channel
+ATHENS
+Accept
+Action Message
+Activated
+Aftermath Missions
+Airstrip
+Allies: Harbor Reclamation
+Allies: Monster Tank Madness
+Allies: Negotiations
+Allies: Production Disruption
+Allies: Time Flies
+Allow running from
+Allow separate helipad
+Allow undeploy of
+Answer
+Barrier to entry
+Behind The lines
+Better
+Brightness
+Brothers in Arms
+Building
+CASUALTIES
+Channel Password:
+Chinook will arrive
+Choose Your Side
+Commander
+Complete
+Concrete
+Connecting to Westwood Online
+Connection
+Connection error! Check
+Connection error! Waiting
+Constructing
+Control
+Counterstrike Missions
+Crush them all
+Custom
+Demolition
+Deploy
+Description
+Difficulty
+Disable building "bib"
+Disconnect
+Display
+Economy
+Enemy Unit
+Failed
+Follow
+From Computer:
+Game Settings
+Game Speed
+Game Type
+Game versions incompatible.
+Hall of Fame
+Harvester
+Head Northeast immediately
+Higher
+Holding
+Init String
+Interface
+Internet
+Island hoppers (4)
+January
+Keyboard
+Legacy of Tesla
+Lesson in Blood
+Loading
+Main Menu
+Map: %s
+Medium
+Mission is
+Multiplay Map
+Multiplayer
+Multiplayer Map
+New Chat
+New Game
+No theme
+Official
+Official chat channels
+Other system not
+Page User
+Palette
+Password:
+Player
+Players:
+Please Wait
+Points
+Primary
+Pulse Dial
+Random
+Relay Station
+Release
+Research Facility
+Resume
+Save Game
+Scatter
+Scroll Rate
+Secondary
+Select
+Selection
+Snowball fight (Lg)
+Soviet: Besieged
+Soviet: Brothers in Arms
+Soviet: Deus Ex Machina
+Soviet: Grunyev Revolution
+Soviet: Legacy of Tesla
+Soviet: Mousetrap
+Soviet: Nuclear Escalation
+Soviet: Paradox Equation
+Soviet: Proving Grounds
+Soviet: Shock Therapy
+Soviet: Situation Critical
+Soviet: Test Drive
+Soviet: Testing Grounds
+Special Options
+Starting Credits
+Surrender
+Tech Level
+The Great Lakes
+The Linked Lands
+Time Remaining:
+Tone Dial
+Tournament
+Tournament Game
+Tundra
+Unable to initialize
+Unable to play
+Unit Count
+Upgrade
+User chat channels
+Volume
+Warfare
+Warning
+Waystation
+Weapons Factory
+Web Page
+Westwood Online options
+Yellow
+Your Location
+[OBSOLETE]

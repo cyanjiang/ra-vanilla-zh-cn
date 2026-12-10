@@ -32,7 +32,7 @@
   原加载顺序与归一化展开：最终 4,526 条文本 key、542 个 RA 数字 id、
   520 条字幕，逐项比对差异为 0。五个部署点均已切换到单表，旧表从运行时
   移除，仅以只读形式归档在 `tools/legacy_tables/` 供重建。
-  `[STRINGS]` 段由 4,526 条压缩到 1,045 条，分三步：
+  `[STRINGS]` 段由 4,526 条压缩到 1,186 条，分三步：
   ① 按 ASCII 大小写折叠合并 1,737 条同义变体（仅 4 组译文确实不同、各自保留）；
   ② 删除跨作品词条（Visceroid / Veinhole / Ion Cannon / Scrin / Titan 等
   TD/TS/RA2/RA3 单位建筑）与外部国家统计数据（`$X.X BLN` GDP、
@@ -47,7 +47,15 @@
   `2nd National Bank`、`Temple of the Tacitus`、`%d Credits`）一律清除。
   引擎新增 `g_by_text_fold` 索引与大小写不敏感回退，静态等价性校验
   1,832 个 key 零差异。
-- 统一表 MD5：`1731A0C43E2EC841FE90E71E1AEE687D`（166,171 B）；
+  2026-12-10 修正：上一步的过滤脚本漏剥 `Name=` / `Allies:` / `Soviet:`
+  前缀，且要求至少 4 词短语，把 141 条有确凿出处的 RA 文本误删
+  （Aftermath/Counterstrike 全部任务名、两个资料片主菜单按钮等）。
+  其中 110 条在完整 MIX 语料中有子串证据、31 条仅见于 RA 源码
+  (`wolstrng.cpp` 等 exe 硬编码字符串)。已按证据全部补回，白名单由
+  1,156 增至 1,297 条，`[STRINGS]` 由 1,045 增至 1,186 条；补回清单
+  见 `tools/mix_rescue_keys.tsv`。误删的 TD/TS/RA2/RA3 与外部统计
+  数据仍保持清除。等价性校验 2,073 个 key 零丢失。
+- 统一表 MD5：`2B593780D3C72378F277EEB1E77BB764`（170,032 B）；
   新 DLL MD5：`AFE12534F53FC0F1E745929D29AA92E9`；
   单文件启动器 MD5：`68CE144BFCB61B56706DF862313445A9`。
   （译文表为外置文件，本次仅替换表内容，DLL 与启动器未改动。）

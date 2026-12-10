@@ -1,0 +1,142 @@
+english	chinese	evidence
+%s has been banned from the channel	%s 已被禁止进入该频道!	SRC
+ATHENS	雅典	MIX
+Accept	接受	MIX+SRC
+Action Message	动作资讯	SRC
+Activated	已激活	MIX
+Aftermath Missions	余波任务	SRC
+Airstrip	机场跑道	MIX
+Allies: Harbor Reclamation	盟军：港口重建	MIX
+Allies: Monster Tank Madness	盟军：怪物坦克狂潮	MIX
+Allies: Negotiations	盟军：谈判	MIX+SRC
+Allies: Production Disruption	盟军：破坏生产	MIX
+Allies: Time Flies	盟军：时光飞逝	MIX
+Allow running from	允许从…撤退	MIX
+Allow separate helipad	允许独立直升机坪	MIX
+Allow undeploy of	允许收起	MIX
+Answer	应答	MIX
+Barrier to entry	入门壁垒	MIX
+Behind The lines	敌后	MIX
+Better	更好	SRC
+Brightness	亮度	MIX+SRC
+Brothers in Arms	并肩作战	MIX
+Building	建造中	MIX+SRC
+CASUALTIES	伤亡	MIX
+Channel Password:	频道密码:	SRC
+Chinook will arrive	支奴干直升机会赶到	MIX
+Choose Your Side	选择你的阵营	MIX
+Commander	指挥官	MIX
+Complete	完成	MIX+SRC
+Concrete	混凝土	MIX
+Connecting to Westwood Online	连接到Westwood网络	SRC
+Connection	连接	MIX+SRC
+Connection error! Check	连接错误！请检查	MIX
+Connection error! Waiting	连接错误！正在等待	MIX
+Constructing	建造中	MIX
+Control	控制	MIX+SRC
+Counterstrike Missions	反戈一击任务	SRC
+Crush them all	把他们全部碾碎	MIX
+Custom	自定义	MIX+SRC
+Demolition	爆破	MIX
+Deploy	部署	MIX
+Description	描述	MIX
+Difficulty	难度	MIX+SRC
+Disable building "bib"	禁用建筑地基贴图	MIX
+Disconnect	断开连接	SRC
+Display	显示	MIX+SRC
+Economy	经济	MIX
+Enemy Unit	敌方单位	MIX
+Failed	失败	MIX+SRC
+Follow	跟随	MIX
+From Computer:	来自电脑：	MIX
+Game Settings	游戏设置	SRC
+Game Speed	游戏速度	MIX
+Game Type	游戏类型	SRC
+Game versions incompatible.	游戏版本不兼容。	MIX
+Hall of Fame	名人堂	SRC
+Harvester	采矿车	MIX
+Head Northeast immediately	立即向东北方向前进	MIX
+Higher	更高	SRC
+Holding	待命	SRC
+Init String	初始化字符串	MIX
+Interface	界面	SRC
+Internet	互联网	MIX+SRC
+Island hoppers (4)	跳岛作战（4）	MIX
+January	一月	SRC
+Keyboard	键盘	SRC
+Legacy of Tesla	特斯拉的遗产	MIX
+Lesson in Blood	血的教训	MIX
+Loading	载入中	MIX+SRC
+Main Menu	主菜单	SRC
+Map: %s	地图: %s	MIX
+Medium	中	MIX+SRC
+Mission is	任务正在	MIX+SRC
+Multiplay Map	多人地图	MIX
+Multiplayer	多人游戏	MIX+SRC
+Multiplayer Map	多人游戏地图	MIX
+New Chat	新聊天	SRC
+New Game	新游戏	MIX+SRC
+No theme	无主题	MIX
+Official	官方	SRC
+Official chat channels	官方聊天频道	SRC
+Other system not	对方系统未	MIX
+Page User	呼叫用户	SRC
+Palette	调色板	SRC
+Password:	密码:	SRC
+Player	玩家	MIX+SRC
+Players:	玩家:	MIX+SRC
+Please Wait	请稍候	MIX+SRC
+Points	点	MIX+SRC
+Primary	主要	MIX+SRC
+Pulse Dial	脉冲拨号	MIX
+Random	随机	MIX+SRC
+Relay Station	中继站	MIX
+Release	释放	MIX+SRC
+Research Facility	研究设施	MIX
+Resume	继续	MIX+SRC
+Save Game	保存游戏	MIX+SRC
+Scatter	分散	MIX
+Scroll Rate	滚动速率	MIX
+Secondary	副武器	SRC
+Select	选择	MIX+SRC
+Selection	选择	MIX+SRC
+Snowball fight (Lg)	打雪仗（大）	MIX
+Soviet: Besieged	苏联：围城	MIX
+Soviet: Brothers in Arms	苏联：血脉相连	MIX
+Soviet: Deus Ex Machina	苏联：天外救星	MIX
+Soviet: Grunyev Revolution	苏联：格鲁涅夫革命	MIX
+Soviet: Legacy of Tesla	苏联：特斯拉的遗产	MIX
+Soviet: Mousetrap	苏联：捕鼠器	MIX
+Soviet: Nuclear Escalation	苏联：核升级	MIX
+Soviet: Paradox Equation	苏联：悖论方程	MIX
+Soviet: Proving Grounds	苏联：试验场	MIX
+Soviet: Shock Therapy	苏联：休克疗法	MIX
+Soviet: Situation Critical	苏联：形势危急	MIX
+Soviet: Test Drive	苏联：试车	MIX
+Soviet: Testing Grounds	苏联：试验场	MIX
+Special Options	特殊选项	MIX+SRC
+Starting Credits	初始资金	MIX
+Surrender	投降	MIX
+Tech Level	科技等级	MIX
+The Great Lakes	五大湖	MIX
+The Linked Lands	相连的陆地	MIX
+Time Remaining:	剩余时间:	SRC
+Tone Dial	按键式拨号	MIX
+Tournament	锦标赛	MIX+SRC
+Tournament Game	锦标赛游戏	SRC
+Tundra	冻土	MIX
+Unable to initialize	无法初始化	MIX
+Unable to play	无法播放	MIX
+Unit Count	单位数量	MIX
+Upgrade	升级	SRC
+User chat channels	用户聊天频道	SRC
+Volume	音量	MIX+SRC
+Warfare	战争	MIX
+Warning	警告	SRC
+Waystation	中转站	MIX
+Weapons Factory	兵工厂	MIX
+Web Page	网页	SRC
+Westwood Online options	Westwood在线选项	SRC
+Yellow	黄色	MIX
+Your Location	你的位置	MIX
+[OBSOLETE]	[过时]	MIX
