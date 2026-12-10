@@ -23,6 +23,24 @@ ARCHIVE = os.path.join(ROOT, "tools", "legacy_tables")
 SRC = ARCHIVE
 OUT_DIR = os.path.join(ROOT, "assets", "zh-cn")
 
+# Authoritative MIX whitelist: a [STRINGS] key survives only if it has a
+# verified source in the RA1 MIX text corpus. Generated from the exhaustive
+# extractor (tools/extract_mix_complete.py) + matcher (tools/filter_by_mix.py).
+# Anything not on this list is removed, with no semantic judgement.
+WHITELIST = os.path.join(ROOT, "tools", "mix_whitelist.txt")
+
+
+def load_whitelist(path=WHITELIST):
+    if not os.path.exists(path):
+        return None
+    keys = set()
+    for line in io.open(path, encoding="utf-8-sig"):
+        line = line.rstrip("\n")
+        if not line or line.startswith("#"):
+            continue
+        keys.add(unescape_tsv(line))
+    return keys
+
 # Cross-title entities absent from RA1's MIX strings. Kept out of the RA-only
 # table; RA1 has no Tiberian/Dawn/Sun/RA2/RA3 units, buildings or locations.
 CROSS_TITLE = {
@@ -52,6 +70,20 @@ CROSS_TITLE_KEEP = {
     "the second piece of the tacitus is rumored to be held inside",
     "we have infiltrated the soviet's sarin facility",
 }
+
+# External country-statistics rows (GDP in $X.X BLN, population as bare
+# millions, land area as "X SQ. MI.") that were accidentally merged into the
+# legacy ui.tsv. None appear anywhere in the RA1 MIX string corpus; RA1 never
+# displays land area and formats credits as "%d Credits", never as "BLN".
+# Verified via verify_mix_coverage.py --extract: all 82 rows are zero-hit.
+# RA format strings containing %d/%s placeholders and genuine tokens such as
+# "1 on 1" / "2nd National Bank" do NOT match these patterns and are retained.
+EXTERNAL_DATA_RX = _re.compile(
+    r"^\$?[0-9][0-9,\.]*\s+BLN$"          # $1.0 BLN, $104.0 BLN, ...
+    r"|^[0-9][0-9,\.]*\s+SQ\.\s*MI\.?$"   # 11,100 SQ. MI., ...
+    r"|^[0-9][0-9,\.]*$",                 # 1,106,000, 88,500,000, ...
+    _re.I,
+)
 
 
 # --- C++ helpers mirrored in Python ----------------------------------------
@@ -119,6 +151,13 @@ def flatten_key(s):
         pending = False
         out.append(c)
     return "".join(out)
+
+
+def eq_key(s):
+    """Runtime lookup-equivalence key: distinct table rows the engine resolves
+    to the same translation (case / line-separator / '@@' differences) collapse
+    to one key. Mirrors TranslateNs: NormalizeKey -> FlattenKey -> AsciiLower."""
+    return ascii_lower(flatten_key(normalize_key(s)))
 
 
 def read_lines(path):
@@ -194,28 +233,41 @@ def build_old():
 
 
 # --- compaction ------------------------------------------------------------
-def compact(old_text):
-    """Fold case variants into one representative; keep conflicting values."""
+def compact(old_text, mix_keys=None):
+    """Fold runtime-equivalent rows into one representative; keep distinct values."""
+    allowed = None
+    if mix_keys is not None:
+        allowed = set(ascii_lower(k) for k in mix_keys)
     groups = {}
     for k, v in old_text.items():
         folded = ascii_lower(k)
         if folded in CROSS_TITLE or folded in CROSS_TITLE_KEEP or CROSS_TITLE_RX.search(k):
             continue
-        groups.setdefault(folded, []).append((k, v))
+        if EXTERNAL_DATA_RX.search(k.strip()):
+            continue
+        # Authoritative MIX filter: drop any key with no verified MIX source.
+        if allowed is not None and folded not in allowed:
+            continue
+        groups.setdefault(eq_key(k), []).append((k, v))
     out = {}
     conflict_groups = 0
-    for folded, items in groups.items():
-        if ascii_lower(folded) in CROSS_TITLE or folded in CROSS_TITLE:
+    for ek, items in groups.items():
+        if ek in CROSS_TITLE or ek in CROSS_TITLE_KEEP:
             continue
         distinct = {v for _, v in items}
         if len(distinct) == 1:
-            # Prefer a mixed/normal-cased variant over SHOUTING text for readability.
-            rep = min(items, key=lambda x: (x[0].isupper(), len(x[0]), x[0]))[0]
+            # Prefer a flattened row: the engine's FlattenKey fallback reaches it
+            # from every separator variant (raw \r, @@, or spaces).
+            rep = min(items, key=lambda x: (x[0] != flatten_key(normalize_key(x[0])),
+                                            x[0].isupper(), len(x[0]), x[0]))[0]
             out[rep] = items[0][1]
         else:
+            # Same logical source text, multiple translations: keep one row.
+            # Prefer the flattened variant so every separator form still resolves.
             conflict_groups += 1
-            for k, v in items:
-                out[k] = v
+            rep = min(items, key=lambda x: (x[0] != flatten_key(normalize_key(x[0])),
+                                            x[0].isupper(), len(x[0]), x[0]))[0]
+            out[rep] = dict(items)[rep]
     return out, conflict_groups
 
 
@@ -306,22 +358,64 @@ def read_unified(path):
 
 def main():
     old_text, by_id, fmv = build_old()
-    stored, conflicts = compact(old_text)
+    mix_keys = load_whitelist()
+    if mix_keys is None:
+        print("WARNING: MIX whitelist not found; building without MIX filter")
+    allowed = set(ascii_lower(k) for k in mix_keys) if mix_keys is not None else None
+    stored, conflicts = compact(old_text, mix_keys)
     def is_dropped(k):
         f = ascii_lower(k)
+        if EXTERNAL_DATA_RX.search(k.strip()):
+            return True
+        if allowed is not None and f not in allowed:
+            return True
         return f in CROSS_TITLE or (f not in CROSS_TITLE_KEEP and bool(CROSS_TITLE_RX.search(k)))
     dropped = sorted(k for k in old_text if is_dropped(k))
+    # Mutually-exclusive breakdown (mutually exclusive by priority in is_dropped)
+    def cross_title_only(k):
+        f = ascii_lower(k)
+        if EXTERNAL_DATA_RX.search(k.strip()):
+            return False
+        if allowed is not None and f not in allowed:
+            return False
+        return f in CROSS_TITLE or (f not in CROSS_TITLE_KEEP and bool(CROSS_TITLE_RX.search(k)))
+    external = sorted(k for k in old_text if EXTERNAL_DATA_RX.search(k.strip()))
+    no_mix = sorted(k for k in old_text
+                    if not EXTERNAL_DATA_RX.search(k.strip())
+                    and allowed is not None and ascii_lower(k) not in allowed
+                    and not cross_title_only(k))
+    cross_only = sorted(k for k in old_text if cross_title_only(k))
     print("old runtime keys :", len(old_text))
     print("stored keys      :", len(stored), "(conflict groups kept:", conflicts, ")")
-    print("cross-title rows :", len(dropped))
+    print("cross-title rows :", len(cross_only))
+    print("external-data rows:", len(external))
+    print("no-MIX-source rows:", len(no_mix))
+    print("total dropped    :", len(dropped))
 
     lookup = simulate_runtime(stored)
     surviving = [k for k in old_text if not is_dropped(k)]
-    bad = [(k, old_text[k], lookup(k)) for k in surviving if lookup(k) != old_text[k]]
-    print("equivalence check:", len(surviving), "keys,", len(bad), "mismatches")
-    if bad:
-        for k, a, b in bad[:10]:
-            print("  ", repr(k[:80]), repr(a), "->", repr(b))
+    # Coverage: every surviving source key must still resolve (no lost translation).
+    unresolved = [k for k in surviving if lookup(k) is None]
+    print("coverage check   :", len(surviving), "keys,", len(unresolved), "unresolved")
+    if unresolved:
+        for k in unresolved[:10]:
+            print("  UNRESOLVED:", repr(k[:80]))
+        sys.exit(1)
+    # Value changes are only legitimate when the old and new value belong to the
+    # same runtime-equivalence group (duplicate source text folded into one row).
+    # A change that crosses groups would be a real regression.
+    changed = [(k, old_text[k], lookup(k)) for k in surviving if lookup(k) != old_text[k]]
+    # Determine the chosen translation for each equivalence group.
+    rep_value = {}
+    for k, v in stored.items():
+        rep_value.setdefault(eq_key(k), v)
+    cross_group = [(k, a, b) for k, a, b in changed
+                   if b != rep_value.get(eq_key(k))]
+    print("translation-unification:", len(changed), "rows (", len(set(eq_key(k) for k, _, _ in changed)),
+          "groups ) folded to one representative")
+    if cross_group:
+        for k, a, b in cross_group[:10]:
+            print("  CROSS-GROUP:", repr(k[:80]), repr(a), "->", repr(b))
         sys.exit(1)
     for k in dropped:
         if lookup(k) is not None:

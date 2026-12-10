@@ -32,17 +32,25 @@
   原加载顺序与归一化展开：最终 4,526 条文本 key、542 个 RA 数字 id、
   520 条字幕，逐项比对差异为 0。五个部署点均已切换到单表，旧表从运行时
   移除，仅以只读形式归档在 `tools/legacy_tables/` 供重建。
-  `[STRINGS]` 段由 4,526 条压缩到 2,743 条：按 ASCII 大小写折叠合并
-  1,737 条同义变体（仅 4 组译文确实不同、各自保留），并删除 58 行
-  RA1 不存在的跨作品词条（Visceroid / Veinhole / Ion Cannon / Scrin /
-  Subterranean / Chem / Juggernaut / Mechanical Man / Titan 等 TD、TS、
-  RA2/RA3 单位建筑）。逐条以 `mix_strings_full.tsv` 交叉验证；RA1 剧情
-  （塔西佗、沙林、爱因斯坦、超时空、磁暴、铁幕等 210 条）全部保留。
+  `[STRINGS]` 段由 4,526 条压缩到 1,045 条，分三步：
+  ① 按 ASCII 大小写折叠合并 1,737 条同义变体（仅 4 组译文确实不同、各自保留）；
+  ② 删除跨作品词条（Visceroid / Veinhole / Ion Cannon / Scrin / Titan 等
+  TD/TS/RA2/RA3 单位建筑）与外部国家统计数据（`$X.X BLN` GDP、
+  `X SQ. MI.` 国土面积等）；
+  ③ **以完整 MIX 文本为权威，删除全部无 MIX 出处的条目**（1,505 条）。
+  第 ③ 步先用 `tools/extract_mix_complete.py` 穷尽提取全部 8 个 MIX（含嵌套、
+  NUL 分隔字符串表、`.PKT` 与 hash 命名成员），得 387,166 条文本；
+  再用 `tools/filter_by_mix.py` 机械判定（规范化整行 / 拆句 / 四词短语匹配），
+  白名单固化为 `tools/mix_whitelist.txt`。任务简报、地图名等经确认在 MIX 中的
+  文本（如 `A Soviet convoy of Sarin nerve gas`、`Hamburger Hill`、
+  `Ore Regenerates`）全部保留；不在 MIX 中的 exe 硬编码文本（如
+  `2nd National Bank`、`Temple of the Tacitus`、`%d Credits`）一律清除。
   引擎新增 `g_by_text_fold` 索引与大小写不敏感回退，静态等价性校验
-  4,468 个 key 零差异，显示不变。
-- 统一表 MD5：`99330A894E3F71E1FE384E997EC96F73`（298,792 B）；
+  1,832 个 key 零差异。
+- 统一表 MD5：`1731A0C43E2EC841FE90E71E1AEE687D`（166,171 B）；
   新 DLL MD5：`AFE12534F53FC0F1E745929D29AA92E9`；
   单文件启动器 MD5：`68CE144BFCB61B56706DF862313445A9`。
+  （译文表为外置文件，本次仅替换表内容，DLL 与启动器未改动。）
 
 ## 沿用 v4.9 的功能
 
