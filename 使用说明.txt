@@ -6,12 +6,14 @@
 【v4.9.1 更新 —— 译文表单文件化并压缩去重】（最新）
   * 原先的 ui.tsv / ra.tsv / vc.tsv / local.json / fmv_zh-cn.tsv 五张表
     已合并为 i18n\zh-cn\strings.tsv 一个文件，内含三个分区：
-      [STRINGS]  英文原文 -> 中文（2759 条，按大小写折叠去重）
+      [STRINGS]  英文原文 -> 中文（2743 条，按大小写折叠去重）
       [IDS]      RA 字符串表数字 id -> 中文（542 条）
       [FMV]      过场动画字幕（30 部影片 / 520 条）
-  * 删除 1737 条大小写重复变体和 30 条 RA1 不存在的跨作品词条
-    （器官兽/Veinhole/离子炮/Scrin/Subterranean 等 TD/TS/RA2/RA3 内容）。
-    DLL 查表新增大小写不敏感回退，4496 个 key 逐项比对差异为 0，
+  * 删除 1737 条大小写重复变体和 58 行 RA1 不存在的跨作品词条
+    （器官兽/Veinhole/离子炮/Scrin/Subterranean/Chem/Juggernaut/泰坦等
+    TD/TS/RA2/RA3 内容）。逐条以 RA 全量 MIX 文本交叉验证，RA1 剧情
+    （塔西佗、沙林、爱因斯坦、超时空、磁暴、铁幕等）全部保留。
+    DLL 查表新增大小写不敏感回退，4468 个 key 逐项比对差异为 0，
     显示内容不变；真正译文不同的 4 组（Game Over / Load Game 等）各自保留。
   * 游戏目录内不再保留旧表；DLL 只读取 strings.tsv。改译文直接编辑
     对应分区即可，无需重编译；大小写写法可任意。

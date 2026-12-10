@@ -35,6 +35,24 @@ CROSS_TITLE = {
     "subterranean apc", "subterranean dwelling",
 }
 
+# TS/RA2/RA3 units and mechanisms whose English names are absent from every
+# RA1 MIX string. Verified against mix_strings_full.tsv. Tacitus/Sarin
+# briefings are RA1 campaign text and are explicitly whitelisted below.
+import re as _re
+CROSS_TITLE_RX = _re.compile(
+    r"chem lab|chem spray infantry|chem-warrior|chemical missile|chemical tank|"
+    r"chemical launch|juggernaut|mechanical man|\btitan\b|\bscrin\b|"
+    r"\bcyborg\b|\bgdi\b|\bnod\b|brotherhood|\bkane\b|\btratos\b|"
+    r"\bcabal\b|firestorm|obelisk|ion cannon|ion storm|subterranean|"
+    r"\btiberium\b|\btiberian\b|\bmutated\b|"
+    r"泰矿|泰伯|凯恩|兄弟会|思金|化学兵|毒素|神像|化学导弹|脉络|器官兽|离子炮|机械人|泰坦",
+    _re.I,
+)
+CROSS_TITLE_KEEP = {
+    "the second piece of the tacitus is rumored to be held inside",
+    "we have infiltrated the soviet's sarin facility",
+}
+
 
 # --- C++ helpers mirrored in Python ----------------------------------------
 def ascii_lower(s):
@@ -180,7 +198,10 @@ def compact(old_text):
     """Fold case variants into one representative; keep conflicting values."""
     groups = {}
     for k, v in old_text.items():
-        groups.setdefault(ascii_lower(k), []).append((k, v))
+        folded = ascii_lower(k)
+        if folded in CROSS_TITLE or folded in CROSS_TITLE_KEEP or CROSS_TITLE_RX.search(k):
+            continue
+        groups.setdefault(folded, []).append((k, v))
     out = {}
     conflict_groups = 0
     for folded, items in groups.items():
@@ -286,13 +307,16 @@ def read_unified(path):
 def main():
     old_text, by_id, fmv = build_old()
     stored, conflicts = compact(old_text)
-    dropped = sorted(k for k in old_text if ascii_lower(k) in CROSS_TITLE)
+    def is_dropped(k):
+        f = ascii_lower(k)
+        return f in CROSS_TITLE or (f not in CROSS_TITLE_KEEP and bool(CROSS_TITLE_RX.search(k)))
+    dropped = sorted(k for k in old_text if is_dropped(k))
     print("old runtime keys :", len(old_text))
     print("stored keys      :", len(stored), "(conflict groups kept:", conflicts, ")")
     print("cross-title rows :", len(dropped))
 
     lookup = simulate_runtime(stored)
-    surviving = [k for k in old_text if ascii_lower(k) not in CROSS_TITLE]
+    surviving = [k for k in old_text if not is_dropped(k)]
     bad = [(k, old_text[k], lookup(k)) for k in surviving if lookup(k) != old_text[k]]
     print("equivalence check:", len(surviving), "keys,", len(bad), "mismatches")
     if bad:

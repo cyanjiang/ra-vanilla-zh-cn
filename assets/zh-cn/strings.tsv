@@ -454,11 +454,6 @@ Charging...	填充中...
 Chat Server Error	聊天服务器错误
 Check your connection to the internet.  If you were disconnected from the internet	检查你的互联网连接. 如果你与互联网断开连接
 Check your connection to the internet. If you were disconnected from the internet	检查你的互联网连接. 如果你与互联网断开连接
-Chem Lab	化学实验室
-Chem Spray Infantry	毒素步兵
-Chem-warrior	化学兵
-Chemical Missile	毒素导弹
-Chemical Tank	毒素储存罐
 Chinook Helicopter	支奴干直升机
 Chinook will arrive	支奴干直升机会赶到
 Choose Your Side	选择你的阵营
@@ -650,7 +645,6 @@ Deploy selected object(s).	部署所选对象.
 Deploy the M.C.V. by double left clicking on the M.C.V.	通过双击左键来部署MCV
 Deployed Artillery	已部署的榴弹炮
 Deployed ICBM	已部署的洲际弹道导弹
-Deployed Juggernaut	已部署的神像
 Deployed Sensor Array	已部署的探测器
 Deployed Tick Tank	已部署的蜱虫坦克
 Deploying forces to combat zone...	向战区部署部队...
@@ -1181,7 +1175,6 @@ Join Serial Game	加入串口游戏
 Join us!	加入我们!
 Joining Lobby	加入大厅
 Joining channel: %s	加入频道: %s
-Juggernaut	神像
 July	七月
 Jumpjet Infantry	喷气飞行兵
 June	六月
@@ -1343,7 +1336,6 @@ May	五月
 Mayor: Yes, yes. I will see to it that	市长: 是的, 是的. 我会注意的
 Mech Man 2	机械人 2
 Mechanic	机械师
-Mechanical Man	机械人
 Med. Tank	中型坦克
 Medic	医生
 Medium	中
@@ -1499,9 +1491,7 @@ Objective 1 Complete	目标一完成
 Objective 1 complete.	目标一完成
 Objective 1: Capture Hassan's T.V. station to the east.	目标一: 占领东部哈桑的电视台
 Objective 1: Deploy the ICBM launchers near the beacons.	目标一: 在信标附近部署洲际弹道导弹发射器
-Objective 1: Destroy all chemical missile launch sites.	目标一: 摧毁所有化学导弹发射台
 Objective 1: Destroy all of Hassan's elite guard.	目标一: 摧毁哈桑所有的精锐卫队
-Objective 1: Destroy all the chemical tanks.	目标一: 摧毁所有的化学储罐
 Objective 1: Destroy the supply base.	目标一: 摧毁补给基地
 Objective 1: Establish a base.	目标一: 建立基地
 Objective 1: Find and rescue Oxanna.	目标一: 找到并营救奥克斯安娜
@@ -1549,8 +1539,6 @@ Objective Two: Evacuate the Chameleon Spy.	目标二: 撤离变色龙间谍
 Objective Two: Retrieve the cargo from the train.	目标二: 从火车上取回货物
 Objective Two: Use Toxin Soldiers to "convince" McNeil to join us.	目标二: 利用毒素步兵"说服"麦克尼尔加入我们
 Objective one complete.	目标一完成
-Objective one: Destroy all chemical missile launch sites.	目标一: 摧毁所有化学导弹发射场
-Objective one: Destroy all the chemical tanks.	目标一: 摧毁所有毒素罐
 Objective two complete.	目标二已完成
 Objective two: Capture Vega's Pyramid.	目标二: 占领维加的金字塔
 Objective two: Capture the train station. DO NOT DESTROY IT!	目标二: 占领火车站.不要毁了它!
@@ -2295,8 +2283,6 @@ The other system hung up. Do you wish to attempt an emergency game save? Both pl
 The other system is not responding.	对方系统无响应。
 The other system is not responding. Do you wish to attempt an emergency game save? Both players must save for this to work.	对方没有响应。是否尝试紧急存档？双方都必须存档才能生效。
 The requested color is already taken.	请求的颜色已采用.
-The second piece of the Tacitus is rumored to be held inside an ancient temple outside of La Paz, Bolivia. Ghoststalker and one of our archaeologists will assist you in locating the temple and retrieving the Tacitus. We also have a new unit for you to test: it's called the Juggernaut and is our new long-range artillery unit. Be advised: this area is completely uncharted. END TRANSMISSION. First Objective: Reconnoiter the area and identify the Temple of the Tacitus. Second Objective: Recover the Tacitus from the temple and proceed to the designated airlift zone.	据传塔西佗的第二块碎片被藏在玻利维亚拉巴斯外的一座古老神殿中. 幽灵行者和我们的考古学家将协助你找到该神殿并取回塔西佗. @我们还为你准备了一种新单位供测试: 它被称为"巨兽", 是我们的新型远程火炮单位. 请注意: 该区域是完全未知的. @通讯结束.@@目标一: 侦察区域并确认塔西佗神殿的位置.@@目标二: 从神殿中回收塔西佗并前往空投区.
-The second piece of the Tacitus is rumored to be held inside an ancient temple outside of La Paz, Bolivia. Ghoststalker and one of our archaeologists will assist you in locating the temple and retrieving the Tacitus.@We also have a new unit for you to test: it's called the Juggernaut and is our new long-range artillery unit. Be advised: this area is completely uncharted.@END TRANSMISSION.@@First Objective: Reconnoiter the area and identify the Temple of the Tacitus.@@Second Objective: Recover the Tacitus from the temple and proceed to the designated airlift zone.	据传塔西佗的第二块碎片被藏在玻利维亚拉巴斯外的一座古老神殿中. 幽灵行者和我们的考古学家将协助你找到该神殿并取回塔西佗. @我们还为你准备了一种新单位供测试: 它被称为"巨兽", 是我们的新型远程火炮单位. 请注意: 该区域是完全未知的. @通讯结束.@@目标一: 侦察区域并确认塔西佗神殿的位置.@@目标二: 从神殿中回收塔西佗并前往空投区.
 The serum within the tranquilizers they use will make them more accommodating to our plans.	他们使用的镇静剂中的血清会使他们更适应我们的计划
 The situation is critical! The Soviets have taken over a small research base in the north. During the conflict, a chronosphere was badly damaged. We fear it could explode. Inside the base is a group of scientists that were captured during the takeover. They must be rescued before the chronosphere explodes. Fight your way back into the base and retrieve them. Be careful -- there is only one way in and out of the base, a lone bridge. It must be protected to ensure evacuation.	情况危急！苏军占领了北方一座小型研究基地，\n交火中一台超时空传送仪严重受损，\n恐有爆炸危险。@@基地内有一批被俘科学家，必须在爆炸前救出。\n打回基地，把他们带出来。@@小心——基地只有一座桥进出，必须守住它以\n保障撤离。
 The situation is critical! The Soviets have taken over a small research base in the north. During the conflict, a chronosphere was badly damaged. We fear it could explode.@@Inside the base is a group of scientists that were captured during the takeover. They must be rescued before the chronosphere explodes. Fight your way back into the base and retrieve them.@@Be careful -- there is only one way in and out of the base, a lone bridge. It must be protected to ensure evacuation.	情况危急！苏军占领了北方一座小型研究基地，\n交火中一台超时空传送仪严重受损，\n恐有爆炸危险。@@基地内有一批被俘科学家，必须在爆炸前救出。\n打回基地，把他们带出来。@@小心——基地只有一座桥进出，必须守住它以\n保障撤离。
@@ -2347,7 +2333,6 @@ Time:%02d:%02d:%02d	时间:%02d:%02d:%02d
 Time:%d:%d	时间: %d:%d
 Tint:	色调：
 Tiny Map	小地图
-Titan	泰坦
 Title Movie	片头影片
 To %s:	致 %s:
 To All:	致所有人:
@@ -2752,7 +2737,6 @@ southeast. Look for the flares &	东南方。寻找信号弹并
 storm abates.	暴风雨减弱了
 that we aid these Civilians.  We cannot refuse.	我们必须援助这些平民。不能拒绝。
 that we aid these Civilians. We cannot refuse.	我们必须援助这些平民。不能拒绝。
-the JUGGERNAUT. Do not waste it.	神像.不要浪费它
 the SAM Sites.	摧毁 SAM 阵地。
 the base and all enemy units!	敌方部队！
 this somewhere a bit more private. Come.	更隐蔽的地方谈。跟我来。

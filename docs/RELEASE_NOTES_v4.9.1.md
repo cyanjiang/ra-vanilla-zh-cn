@@ -32,12 +32,15 @@
   原加载顺序与归一化展开：最终 4,526 条文本 key、542 个 RA 数字 id、
   520 条字幕，逐项比对差异为 0。五个部署点均已切换到单表，旧表从运行时
   移除，仅以只读形式归档在 `tools/legacy_tables/` 供重建。
-  `[STRINGS]` 段由 4,526 条压缩到 2,759 条：按 ASCII 大小写折叠合并
-  1,737 条同义变体（仅 4 组译文确实不同、各自保留），并删除 30 条
+  `[STRINGS]` 段由 4,526 条压缩到 2,743 条：按 ASCII 大小写折叠合并
+  1,737 条同义变体（仅 4 组译文确实不同、各自保留），并删除 58 行
   RA1 不存在的跨作品词条（Visceroid / Veinhole / Ion Cannon / Scrin /
-  Subterranean 等 TD、TS、RA2/RA3 单位建筑）。引擎新增 `g_by_text_fold`
-  索引与大小写不敏感回退，静态等价性校验 4,496 个 key 零差异，显示不变。
-- 统一表 MD5：`36C9186905A58C7E2D712F1EBF85926A`（301,508 B）；
+  Subterranean / Chem / Juggernaut / Mechanical Man / Titan 等 TD、TS、
+  RA2/RA3 单位建筑）。逐条以 `mix_strings_full.tsv` 交叉验证；RA1 剧情
+  （塔西佗、沙林、爱因斯坦、超时空、磁暴、铁幕等 210 条）全部保留。
+  引擎新增 `g_by_text_fold` 索引与大小写不敏感回退，静态等价性校验
+  4,468 个 key 零差异，显示不变。
+- 统一表 MD5：`99330A894E3F71E1FE384E997EC96F73`（298,792 B）；
   新 DLL MD5：`AFE12534F53FC0F1E745929D29AA92E9`；
   单文件启动器 MD5：`68CE144BFCB61B56706DF862313445A9`。
 
@@ -67,7 +70,7 @@
 
 | 附件 | 大小 | SHA-256 |
 | --- | --- | --- |
-| `ra-vanilla-zh-cn-v4.9.1-bin.zip` | 1,764,625 B | `2D52EF78B0BDE3283A39470A7D8D19825DD70843C1AEA81CEB4621CBF6C18899` |
+| `ra-vanilla-zh-cn-v4.9.1-bin.zip` | 1,763,970 B | `CC2F120D1207F0F1C2229049403E968331241027F6568A3B05BAE67DA26EA0A3` |
 
 源码包 SHA-256 与单文件启动器 MD5 写在 Release 页面附件列表中，避免自引用。
 单文件启动器 MD5：`f5d98d558f1ecc560861fb7b0e3f1099`。
