@@ -11,6 +11,13 @@
 - **清理 TD/SUN 遗留**：删除百分比字幕 API（`LoadSubtitles` /
   `LoadMovieSubtitles` / `SubtitleAt(double)` / `ClearSubtitles`）、`td.tsv`、
   TD 专属脚本、已停用的 `vc_inject` 构建目标与过时注释。
+- **清理译文表中的 TD/TS 内容**：
+  - `ui.tsv` 删除 775 行 TS/TD 专属条目（泰矿、GDI/NOD 战役、CABAL、凯恩等）。
+  - `vc.tsv` 删除整个 Tiberian Dawn 任务简报段（68 行）及注释中的游戏名。
+  - `local.json` 删除 5 个纯 TD/TS 分组（battle / fs_mission / fs_tutorial /
+    ts_mission / ts_tutorial）和 149 条专属词条。
+  - `ra.tsv`、`fmv_zh-cn.tsv` 原本干净，未改动；所有副本哈希一致。
+  - RA 实际使用的盟军/苏军/斯大林/谭雅/超时空传送仪等译文全部保留。
 - **构建脚本可移植化**：`build_inject.bat` 改用 `%~dp0` 相对路径；
   DLL 构建改为从仓库内 `assets/zh-cn/` 读取译文表，不再依赖同级
   `Vanilla-Conquer` 源码副本。

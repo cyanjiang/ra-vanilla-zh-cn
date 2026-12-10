@@ -1,6 +1,6 @@
 # Vanilla-Conquer specific translations (UTF-8, tab separated).
 # Format: <TXT_ numeric id>\t中文   OR   <English literal>\t中文
-# English-literal keys are preferred: Tiberian Dawn and Red Alert use
+# English-literal keys are preferred: both builds use
 # different string table ids for the same label, so a shared table works
 # for both games. Dipthong-compressed originals are normalised before lookup.
 # Entries here override SUN_I18N local.json.
@@ -23,74 +23,6 @@ Constructing	建造中
 Select Target	选择目标
 Player	玩家
 Score	得分
-
-# --- Tiberian Dawn 任务名与任务简报 (MISSION.INI) ---
-# 键为游戏实际传给绘图器的原始字符串；简报用 \\r 表示换行。
-GDI: Blackout	GDI：停电行动
-GDI: Hell's Fury	GDI：地狱之怒
-GDI: Infiltrated!	GDI：基地遭渗透
-GDI: Elemental Imperative	GDI：元素之急
-GDI: Ground Zero	GDI：归零地
-GDI: Twist of Fate	GDI：命运转折
-GDI: Blindsided	GDI：出其不意
-NOD: Bad Neighborhood	NOD：恶劣街区
-NOD: Deceit	NOD：诡计
-NOD: Eviction Notice	NOD：逐客令
-NOD: The Tiberium Strain	NOD：泰伯利亚菌株
-NOD: Cloak and Dagger	NOD：暗藏杀机
-NOD: Hostile Takeover	NOD：强行接管
-NOD: Under Siege: C&C	NOD：四面楚歌
-NOD: Nod Death Squad	NOD：死亡小队
-The NOD base in this area is threatening to make your species extinct!\rTake any action you deem necessary for your survival.	这一地区的 NOD 基地正威胁着你这一物种的存亡！\r采取一切你认为必要的行动以求生存。
-You must establish a base in the region.  Reports indicate the\rarea is directly in the migratory path of the local hostile animal life,\rso prepare to defend against any attack.	你必须在这一地区建立基地。情报显示，这里正处于当地凶猛动物迁徙的必经之路，\r所以要做好防御任何袭击的准备。
-We've lost a lot of men in these woods.  You must clear the path for\rthe safety of future troops passing through this area.  Our scientists\rindicate that these dinosaurs aren't as dumb as previous theories believed.	我们在这片树林里损失了很多弟兄。为了后续部队的安全，你必须打通道路。\r我们的科学家指出，这些恐龙并不像过去理论认为的那样愚笨。
-We've lost contact with our base in this region.  Find the base, and\rsecure the area.  Eliminate any threats you find.	我们与这一地区的基地失去了联系。找到基地，控制该地区，\r消灭你发现的一切威胁。
-There have been some reports of strange animals in this area.\rTake your units to investigate, and report back your findings.	有报告称这一地区出现了奇怪的动物。\r带你的部队去调查，并回报你的发现。
-We need to remove all GDI forces from this area. Unfortunately, the\rcivilians in this area are GDI friendly. You must remain undetected\runtil your base is ready. If either GDI or the civilians discover you,\rGDI will attack.	我们要把这一地区的 GDI 部队全部清除。不幸的是，这里的平民亲 GDI。\r在基地建好之前，你必须保持不被发现。\r一旦 GDI 或平民发现了你，GDI 就会发起攻击。
-We need to establish a base in this area. Unfortunately, so does Nod.\rThey have already put up Obelisks to guard the only way in. We need you\rto cut the power to the Obelisks before our MCV arrives. With the MCV,\rset up a base and eliminate the Nod forces.	我们需要在这一地区建立基地。不幸的是，Nod 也这么想。\r他们已经竖起方尖碑，封锁了唯一的通路。\r在我们的 MCV 抵达之前，你要切断方尖碑的电力。\r有了 MCV，就建立基地并消灭 Nod 部队。
-Your mission: Use your commando to establish control on our side of\rthe river. We will send some help when all SAM sites are taken out.\rThen send your forces across the river and attack Nod from the rear.\rDestroy them all. They won't be surprised for long, so act quickly.	你的任务：用你的突击队员控制河我方一侧。\r当所有 SAM 阵地被摧毁后，我们会派出增援。\r然后率部队渡河，从背后攻击 Nod。把他们全部消灭。\r他们不会久无察觉，动作要快。
-GDI has intercepted and captured one of our MCVs. We were counting on\rthat vehicle to establish a foothold in the area. Recover the MCV and\rremove any trace that GDI had even been there.	GDI 拦截并缴获了我们的一辆 MCV。我们本指望用它在这一地区立足。\r夺回 MCV，并抹去 GDI 曾来过这里的一切痕迹。
-GDI has attacked and cut off one of our bases. Find a way into\rthe base. One of our agents will assist you by placing a landing\rflare at the right time. Once you're in, rebuild the base and destroy\rthe GDI forces in the area.	GDI 袭击并切断了我们的一座基地，找到进入基地的办法。\r我们的一名特工会适时放置着陆信号弹来协助你。\r进去之后，重建基地并消灭该地区的 GDI 部队。
-Nod has stolen some key components to our Tiberium research. Retrieve\rthem. A local civilian is willing to help clear the way and\rtake us to the site, if we free his wife and return her to safety.	Nod 窃取了我们泰伯利亚研究的关键部件，把它们夺回来。\r一位当地平民愿意帮我们开路、带我们前往现场，\r条件是我们要救出他的妻子并把她安全送回。
-GDI influence in this area is running rampant. Establish a well\rpositioned strike base, and clean the area out. A nearby town may\rprovide a suitable location for your base, if the occupants were\r"persuaded" to move....	GDI 在这一地区的影响力正肆意扩张。建立一座位置优越的突击基地，把这里清理干净。\r附近的小镇也许适合作为基地选址——如果那些居民能被说服搬走的话……
-NOD has launched a missile which is aimed at the global peace\rconference. Get the delegates from the conference to the evac\rpoint as quickly as possible. Time is critical -- good luck.	NOD 发射了一枚瞄准全球和平会议的导弹。\r尽快把与会代表送到撤离点。时间紧迫——祝你好运。
-Nod is attempting to rebuild their Temple with its Nuclear missile.\rEstablish a base and wait for contact with Agent Delphi.\rHe will show you the best way to their base.\rUse everything at your disposal to stop The Brotherhood.	Nod 正试图重建他们的神殿，以及殿中的核导弹。\r建立基地，等待与德尔斐特工取得联系。\r他会为你指出通往他们基地的最佳路线。\r动用一切手段阻止兄弟会。
-This mission is simple. GDI has taken a region that belongs to\rus. Take it back.	这个任务很简单。GDI 占领了一块属于我们的地区。把它夺回来。
-Infiltration!\rNod has breached our base in Eastern Sudan and has begun taking it\rover! Recapture the base and reestablish our military dominance\rin the area.	基地遭渗透！\rNod 已突破我们在东苏丹的基地，并开始将其占为己有！\r夺回基地，重建我们在这片地区的军事优势。
-After our setback in Europe, our recovery efforts have been hindered by\rGDI's use of its Ion Cannon. Now they have a relay in North Africa! We\ronly have limited forces, but you must take out the Advanced Comm.\rCenter or slowly Africa will begin to fall as well.	在欧洲受挫之后，我们的复兴努力又被 GDI 的离子炮所阻。如今他们在北非建起了一座中继站！\r我们兵力有限，但你必须摧毁那座高级通讯中心，否则非洲也会慢慢陷落。
-A nearby GDI base is conducting further ion research. In doing so, they\ruse a large number of chemicals, located in their bio centers. Destroy\rall the bio centers, and "contaminate" all units and civilians. Leave\rall the other structures intact, so that it looks like an accident.	附近的一座 GDI 基地正在进行进一步的离子研究。为此，他们在生物中心里存放了大量化学品。\r摧毁所有生物中心，并污染所有单位和平民。\r其余建筑一律保持完好，好让这一切看起来像一场事故。
-We had set up a small recon post in NOD territory, but they captured\rand reinforced it. Getting that post back would be a major coup. An\rMCV and armed convoy are on their way to aid you in establishing a new\rbase. Once established, eliminate all NOD forces in the area.	我们在 NOD 领地设立了一个小型侦察站，却被他们夺取并加固了。\r夺回该站将是一次重大的胜利。一辆 MCV 和一支武装车队正在赶来，\r协助你建立新基地。基地建成后，消灭该地区所有 NOD 部队。
-GDI has pinned us down inside our base, and funds have run out.\rReports have it that GDI is ready to send in Airstrikes to\rfinish us off. The situation looks hopeless...	GDI 把我们困在基地里，资金也已耗尽。\r有情报称 GDI 准备发动空袭，将我们彻底消灭。局势看起来毫无希望……
-
-Use the units provided to protect the Mobile Construction Vehicle. (MCV)\rYou should then deploy the MCV by double clicking on it. Then you can\rbegin to build up a base. Start with a Power Plant. Finally, search out\rand destroy all enemy Nod units in the surrounding area.	用给你的部队保护移动建设车（MCV）。\r然后双击 MCV 将其展开。\r接着开始建设基地，先建一座发电厂。\r最后搜索并消灭周边地区所有敌军 Nod 部队。
-Defend your position, deploy the MCV, then build a sizable force to search\rout and destroy the Nod base in the area. All Nod units and structures must\rbe either destroyed or captured to complete objective.	守住阵地，展开 MCV，然后建立一支可观的部队，\r搜索并摧毁该地区的 Nod 基地。\r必须消灭或占领所有 Nod 单位与建筑才能完成任务。
-Build up forces to destroy Nod base. Once all Nod SAM sites are neutralized\rthen air support will be provided to combat obstacles such as turrets.\rDestroy all units and structures to complete the mission objective.	建立部队摧毁 Nod 基地。\r先摧毁所有 Nod 防空导弹阵地，之后会提供空中支援，\r用来对付炮塔等障碍。摧毁所有单位与建筑以完成任务目标。
-Nod has captured classified GDI property. You must find and retrieve the\rstolen equipment. It is being transported in a shipping crate. Use the\rnew APC to strategically transport infantry through Nod forces.	Nod 窃取了 GDI 的机密财产。你必须找到并夺回被盗装备，\r它正被装在一只货箱里运输。\r利用新型 APC 巧妙地把步兵送过 Nod 防线。
-Nod is moving to capture and hold a civilian town. Your mission is to\rreach the town first and hold off invading Nod units until GDI\rreinforcements can arrive. All invading Nod units must be destroyed.	Nod 正在夺取并控制一座平民城镇。你的任务是抢先抵达该镇，\r抵挡入侵的 Nod 部队，直到 GDI 援军抵达。\r所有入侵的 Nod 部队都必须被消灭。
-A GDI field base is under attack. They have fended off one attack but\rwill not survive another. Move to the base, repair the structures and\rthen launch a strike force to destroy the Nod base in the area. Destroy\rall Nod units and structures.	一座 GDI 野战基地正遭受攻击。他们已击退一次进攻，\r但撑不过下一次。前往该基地修复建筑，\r然后派出突击部队摧毁该地区的 Nod 基地。\r消灭所有 Nod 单位与建筑。
-Use a GDI Commando to infiltrate the Nod base. **** ** destroy the\r******** so that the base is incapacitated. Get in, hit it, and get\rthe **** out.	用 GDI 特种兵潜入 Nod 基地。\r**** ** 摧毁 ********，使基地瘫痪。\r进去、干掉它，然后 **** 撤出来。
-Previous mission objective not complete. Airfield was to be targeted.\rNew objective:  Build up a base and Destroy remaining Nod structures\rand units. Reinforcements will be provided.	上一任务目标未完成，机场本应被摧毁。\r新目标：建立基地，摧毁剩余的 Nod 建筑与部队。\r将提供援军。
-U.N. Sanction has cut funding to the Global Defense Initiative. Field\rUnits are helpless. Use the repair facility to keep your units in the\rfield long enough to destroy the Nod base in this region. All Nod units\rand structures must be destroyed.	联合国制裁切断了全球防御组织的经费。野战部队陷入困境。\r利用维修设施让部队在战场上坚持足够久，\r以摧毁该地区的 Nod 基地。\r所有 Nod 单位与建筑都必须被摧毁。
-Dr. Moebius is establishing a Hospital to treat the civilians in the\rregion who are falling ill due to exposure to Tiberium.  Protect\rMoebius and the civilians. Eliminate Nod presence in the area.	莫比乌斯博士正在建立一所医院，\r救治该地区因接触泰伯利亚而生病的平民。\r保护莫比乌斯和平民，清除该地区的 Nod 势力。
-Take out Nod turrets along shore so Gunboats can move in safely on the\rNod base. The Nod base must be destroyed. If gunboats can get in, they\rshould be able to destroy the base with no difficulty. Keep an eye out\rfor the new weapon Nod is rumored to be working on.	摧毁沿岸的 Nod 炮塔，让炮艇能安全接近 Nod 基地。\rNod 基地必须被摧毁。\r只要炮艇能进去，摧毁基地应该不成问题。\r留意 Nod 传闻中正在研制的新武器。
-U.N. funding has been re-established. You now have access to a new aircraft,\rthe Orca. This unit is to be used to scout out the immediate area. Destroy\rall Nod presence in this region.	联合国经费已恢复。你现在可以使用新型战机奥卡。\r该单位用于侦察附近区域。\r消灭该地区所有 Nod 势力。
-Intelligence operative, code-name Delphi, has info on Kane and a new\rbio-research laboratory.  After landing on the beach here in Corinth\rmove north to make contact with him. Nod will attempt to stop you.\rYou must reach Delphi!	代号德尔斐的情报员掌握着凯恩和一座新生物研究实验室的情报。\r在科林斯海滩登陆后向北前进，与他接头。\rNod 会试图阻拦你。你必须找到德尔斐！
-A GDI base is under siege in this region. Dr. Moebius is trapped in the\rbase. Move in, grab Moebius, and then a transport helicopter will be sent\rto you. Get Moebius into the transport. Make sure that there are no SAM\rsites in the area or else the transports will be useless.	该地区一座 GDI 基地被围困，莫比乌斯博士被困在基地内。\r冲进去救出莫比乌斯，随后会有一架运输直升机来接你。\r把莫比乌斯送上运输机。\r务必确保该地区没有防空导弹阵地，否则运输机将毫无用处。
-Delphi's info decoded and Kane has been found. He is overseeing experiments\rat a Bio-research facility in this area. Destroy facility while we have him\rcornered. Build an Advanced Communications center to access the new Ion\rCannon. It will greatly assist you in your objective.	德尔斐的情报已破译，凯恩的下落已确定。\r他正在该地区一座生物研究设施里监督实验。\r趁我们把他逼入绝境，摧毁该设施。\r建造高级通讯中心以使用新型离子炮，它将极大地帮助你完成任务。
-We have learned the path of evacuating Nod forces. They are moving through\rthis valley. Cut them off so that they can't rejoin the main force.\rAttack and destroy all the vehicles in the Nod convoy.	我们已查明 Nod 部队的撤离路线，他们正穿过这道山谷。\r截断他们，不让他们与主力会合。\r攻击并摧毁 Nod 车队的所有车辆。
-The Temple of Nod has been located. We are sure Kane is there. Destroy him,\rthe temple, and any other remnant of Nod that exists there. Nod has been\rrumored to have completed its own nuclear device so it's do or die time.\rLet's do it!	Nod 的神殿已找到，我们确信凯恩就在那里。\r摧毁他、神殿以及那里残存的一切 Nod 势力。\r有传闻称 Nod 已完成自己的核装置，生死在此一搏。\r干吧！
-Soviet forces are trying to retake the pass you cleared for our convoys. Don't let this happen. Hold the pass and prevent the Soviets from taking this vital area. Destroy all Soviet units and buildings in this region.	苏军正试图夺回你为车队打通的隘口，绝不能让他们得逞。守住隘口，阻止苏军占领这一要地，歼灭该地区所有苏军单位与建筑。
-Rescue Tanya. Your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet Base where he will hijack a truck and free Tanya. With Tanya's help, take out the air defenses on the island and a Transport will arrive to rescue her. Then destroy all remaining Soviet buildings and units.	营救谭雅。你的间谍可避开除军犬外的任何敌军而不被发现。让他潜入附近苏军基地的兵工厂，劫走卡车救出谭雅。在谭雅协助下摧毁岛上的防空设施，运输机将前来接应。随后消灭剩余的苏军建筑与单位。
-Out latest technology, the Chronosphere, is housed in this research station. The timer represents the appointed time for the completion of a vital experiment. The Soviets have learned of this and are moving in. Protect the Chronosphere and the Advanced-Tech research center. Make sure the base is fully powered at the appointed time. If not, all will be lost!	我们最新的科技——超时空传送仪就安置在这座研究站。计时器是重要实验预定完成的时间。苏军已获知消息并正在逼近。保护超时空传送仪和高科技研究中心，并确保届时基地电力充足，否则一切都将丧失！
-One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We wish to “extract” him from the Riga compound, where he is stationed. Use a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, get him back to your base any way you can.	斯大林首席核战略家弗拉基米尔·柯西金有意叛逃。他掌握的斯大林核战略情报对我们极为宝贵。我们要把他从驻地里加营地「转移」出来。派间谍潜入苏军指挥中心与柯西金接触；他离开大楼后，不惜一切把他带回我方基地。
-Kosygin has indicated that this is the site of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed yet. Take the facility off-line and then destroy any atomic weapons that exist.	柯西金确认这里就是斯大林主要核武器工厂所在地。接近苏军基地时务必万分小心——我们不知道核弹是否已经装填。先让设施瘫痪，再摧毁所有核武器。
-Our assault on the USSR is underway, although our efforts are being hindered by large pockets of soviet armor. To counter this we need to move warships up the Volga river, but there is a bottleneck near Volgograd which you must clear so our naval vessels can move in. Good Luck.	我军对苏联的进攻正在进行，但大批苏军装甲部队严重\r阻碍了攻势。为此我们需要让战舰沿伏尔加河溯流而上，\r但伏尔加格勒附近有一处咽喉要道，你必须将其清除，\r好让海军舰艇通过。祝你好运！
-Rumors abound that the Soviet Iron Curtain is nearing completion. In addition, an even more powerful version of that weapon is also in the works. One research facility is more protected than the rest - find out why. Capture all technology centers, and destroy any Iron Curtain prototype that you encounter. Our newly developed Attack Helicopter should be able to assist your attacks.	有传言称苏军铁幕即将完成，而且更强大的版本也在研发中。其中一座研究设施戒备格外森严——要查明原因。占领所有科技中心，遇到铁幕原型就摧毁它。我们新研制的武装直升机可支援你的进攻。
-LANDCOM 16 HQS. TOP SECRET. TO: FIELD COMMANDER A9 CONGRATULATIONS. CAPTURING TECH CENTERS HAS REVEALED AN UNDERGROUND WEAPONS FACILITY. PLACE EXPLOSIVE CHARGES ON ALL GENERATORS. RESULTING EXPLOSIONS SHOULD DESTROY FACILITY. GET OUT BEFORE NERVE GAS IS USED. TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官A9。祝贺你。占领科技中心后已发现一处地下武器设施。在所有发电机上安放炸药，引发的爆炸应能摧毁设施。务必在神经毒气启用前撤离。通讯结束。
-This is it – the final confrontation! The Soviets have nowhere to run now. The only thing that remains is to topple the Soviet seat of power. Destroy everything to make sure that no one takes Stalin's place. No sorrow. No pity. No remorse.	决战时刻到了！苏军已无处可逃，只剩推翻苏联权力中心。摧毁一切，确保没人能取代斯大林。不悲伤，不怜悯，不留情。
-This is it - the final confrontation! The Soviets have nowhere to run now. The only thing that remains is to topple the Soviet seat of power. Destroy everything to make sure that no one takes Stalin's place. No sorrow. No pity. No remorse.	决战时刻到了！苏军已无处可逃，只剩推翻苏联权力中心。摧毁一切，确保没人能取代斯大林。不悲伤，不怜悯，不留情。
-We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire. You must ensure that the island ceases to be under Allied control. Destroy all Allied units on and around the island. The local population has been aiding the Allies as well. There is only one punishment for helping the enemy -- Death.	我们侦测到盟军在厄尔巴岛活动，他们计划以此岛为跳板进攻苏维埃帝国。你必须让该岛不再受盟军控制，消灭岛上及周边所有盟军单位。当地居民也在帮助盟军，帮助敌人只有一种惩罚——死亡。
-You must defend a Soviet convoy that is moving through Allied occupied territory. Using the new MIG jet and a complement of Yaks, get the convoy through the area intact. Be careful -- your resources for this mission are very limited. If at least one truck makes it through to the other side, the mission will be a success.	你必须护送一支穿过盟军占领区的苏军车队。使用新型米格战机和配属的雅克战机，保证车队完整通过。注意——本次任务资源极其有限，只要有一辆卡车抵达另一侧，任务即告成功。
 
 # --- Red Alert expansion mission names & difficulty hint (added for runtime capture) ---
 Allies: Sarin Gas 1: Crackdown	盟军：沙林毒气 1：封锁

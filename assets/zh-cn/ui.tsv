@@ -45,8 +45,6 @@ $8.3 BLN	8.3 十亿美元
 %s Cities	%s 城市
 %s Cliffs	%s 悬崖
 %s Hills	%s 山丘
-%s Tiberium	%s 泰矿
-%s Tiberium Fields	%s 泰矿田
 %s Vegetation	%s 植被
 %s Water	%s 水体
 %s changed game options!	%s 改变了游戏选项!
@@ -133,10 +131,6 @@ $8.3 BLN	8.3 十亿美元
 >> NOT FOUND <<	>> 未找到 <<
 A CONVOY TRUCK ESCAPED	一辆运输卡车逃走了
 A MODIFIED MAP.	修改后的地图.
-A MOUSE IS REQUIRED FOR PLAYING TIBERIAN SUN.	游玩《泰伯利亚之日》需要一只鼠标.
-A NEW BEGINNING	NOD 12A: 一个新的开始
-A New Beginning	NOD 12A: 一个新的开始
-A PIECE OF CABAL'S CORE HAS BEEN RECOVERED.	CABAL核心的一部分已经被找到
 A REQUIRED FIELD IS MISSING, OR INVALID.	必填字段缺失或无效.
 A REWARD FOR YOUR CONCERN.	感谢你的关心
 A Soviet convoy of Sarin nerve gas has stopped at a riverside outpost for refuelling. This is a perfect opportunity to destroy the Sarin shipment, and remove the Soviet threat in the area.@@Use your forces to destroy the convoy trucks and the base. It is imperative that none of the convoy trucks escape.@@The Soviets keep their convoy information in their radar center. If a spy was to infiltrate the facility, it may help us locate the convoy escape routes.	一支运送沙林毒气的苏军车队停在河岸哨站\n加油。这是摧毁这批毒气、消除当地苏军\n威胁的绝佳机会。@@率部摧毁车队卡车和基地，绝不能让一辆卡车\n逃脱。@@苏军把车队情报存放在雷达中心。派间谍潜入，\n或可找到车队逃跑路线。
@@ -145,16 +139,12 @@ A convoy truck escaped	一辆运输卡车逃走了
 A critical cargo held in this supply truck must reach the waystation atop this mountain. The way is blocked by Allied squads, but do not let that deter you -- the cargo must reach its destination.@@In addition, the onset of nightfall has brought sub-zero temperatures with it. The Allies are prepared for this -- our units are not. The life expectancy of your troops in these extremes is limited. Infantry may last 20 minutes, while vehicles could survive for up to an hour.@You have little time. Go.	卡车上的重要货物必须送达山顶补给站。\n道路被盟军小队封锁，但不能因此退缩——\n货物必须送达。@@入夜后气温骤降至零下。盟军有准备，\n我们没有。部队在这种环境下的存活时间有限：\n步兵约20分钟，车辆最多一小时。@@时间不多。立即出发。
 A critical supply convoy is due through this area in 25 minutes, but Soviet forces have blocked the road in several places. Unless you can clear them out, those supplies will never make it to the front. The convoy will come from the northwest, and time is short so work quickly.	25分钟内一支重要补给车队将经过此地，\n但苏军在多处路段设障。若不清除，\n补给无法抵达前线。车队从西北方向来，\n时间紧迫，务必迅速行动。
 A critical supply convoy is due through\rthis area in 25 minutes, but Soviet forces\rhave blocked the road in several places.\rUnless you can clear them out, those\rsupplies will never make it to the front.\rThe convoy will come from the northwest,\rand time is short so work quickly.	25分钟内将有一支重要补给车队经过此地，但苏军\r在几处路段设下了路障。若不清除他们，这些补给就\r无法送到前线。车队将从西北方向驶来，时间紧迫，\r务必迅速行动。
-A cyborg commando has been sent to retrieve you.  Once free, rendezvous with your rescue team to the south.  Use them to locate and free Oxanna before she is transported to the main GDI facility.  After she has been freed, capture a GDI transport to make your escape.  	一个生化尖兵被派去营救你, 逃出之后尽快在南边集合. 在奥克斯安娜被转移到GDI的主要设施之前, 尽快解救她. 解救她后, 拦截一辆GDI运输车用于撤离.
 A longtime thorn in our side, the Greek commander Stavros, has finally been cornered. He has taken refuge in an underground bunker full of his Chronosphere technology. Prove to him that no Allied tricks can stop the wrath of the Soviet Union. Track him down, and eliminate him.@@Return with results -- we do not want to hear of his escape... only the creative manner of his demise.@@We have provided you with engineers that, given the opportunity, can use Chronosphere technology. Do not squander them.	长期困扰我们的希腊指挥官斯塔夫罗斯终于被\n围住。他躲进一座藏有超时空技术的地下掩体。\n让他明白，盟军的伎俩挡不住苏军的怒火。\n找到他，消灭他。@@带着结果回来——我们不想听到他逃脱的消息，\n只想知道他死得有多有创意。@@我们给你配备了工程师，有机会就能使用\n超时空技术。别浪费他们。
-A mouse is required for playing Tiberian Sun.	游玩《泰伯利亚之日》需要一只鼠标.
-A piece of CABAL's core has been recovered.	CABAL核心的一部分已经被找到
 A pitiful excuse for resistance has blockaded itself in this village. Stalin has decided to make an example of them. Kill them all and destroy their homes. You will have Yak aircraft to use in teaching these rebels a lesson.	一群乌合之众的抵抗者盘踞在这个村庄里。\n斯大林决拿他们杀一儆百。消灭他们所有人，\n摧毁他们的家园。你将拥有雅克战机，\n用它们好好教训一下这些叛乱者。
 A pitiful excuse for resistance has\rblockaded itself in this village. Stalin has\rdecided to make an example of them. Kill\rthem all and destroy their homes. You\rwill have Yak aircraft to use in teaching\rthese rebels a lesson.	一群乌合之众的抵抗者盘踞在这个村庄里。斯大林决\r拿他们杀一儆百。消灭他们所有人，摧毁他们的家园。\r你将拥有雅克战机，用它们好好教训一下这些叛乱者。
 A player in the game does not have this expansion scenario.	游戏中某位玩家没有此资料片任务。
 A radical faction of our forces has stolen a biological weapon, threatening to use it on Allied emplacements. Since the weapon is highly unstable, it could destroy us all if released.@@The facility must be destroyed, but the weapon must be neutralized first. Destroy the island's defenses, then use Volkov to assist our scientist in reaching the bio- research center. If either are killed before the weapon is neutralized, the mission is a failure.@@Once the scientist completes his mission, destroy the base.	我方一个激进派系偷走了生物武器，\n威胁用于盟军阵地。该武器极不稳定，\n一旦释放可能毁灭所有人。@@必须摧毁设施，但要先解除武器。摧毁岛屿\n防御，再让沃尔科夫协助科学家抵达生物研究\n中心。若武器解除前任一人身亡，任务即失败。@@科学家完成任务后，摧毁基地。
 A required field is missing, or invalid.	必填字段缺失或无效.
-A sensor net protects the valley where Tratos is being held.  To facilitate his rescue, we must disable the array that controls this highly sensitive net.  Once down, it will be much easier to get Tratos out of the valley.	一片传感器网络保护着特拉托斯被关押的山谷. 为了便于营救他, 我们必须关闭这个网络的控制阵列, 这样再把特拉托斯带出山谷会容易得多.
 A small border town has been voicing support for the Allied cause. These people are no longer soviets, but enemies to our great empire. As enemies, they must be destroyed.@@Take Stalin's elite shock troopers and show them the iron might of the Soviet army. No doubt, the rabble will seek help from the minute allied influence in the area.@@Whatever pathetic support they can muster, it will not be enough. Crush them all -- let nothing stop you.	一座边境小镇一直在为盟军摇旗呐喊。\n这些人已不再是苏维埃公民，而是伟大帝国的\n敌人。作为敌人，必须消灭。@@带上斯大林的精锐突击兵，让他们见识苏军的\n钢铁意志。这群乌合之众定会向附近盟军求援。@@他们能拼凑的支援绝不足以阻止你。\n全部碾碎——畅通无阻。
 A10	A-10 攻击机
 AA GUN	防空炮
@@ -169,14 +159,12 @@ ABORT MISSION	放弃任务
 ABORT, RETRY, IGNORE? (HA	中止、重试、忽略？（哈
 ABUJA	阿布贾
 ABUNDANT	丰富的
-ABUNDANT TIBERIUM	丰富的泰矿
 ABUNDANT WATER	丰富的水
 ACCEPT	接受
 ACCEPTED	已接收
 ACCESSABILITY:	可访问性:
 ACCOMPLISHED	完成
 ACQUIRE MONEY TO BUILD YOUR BASE	筹集资金建立你的基地
-ACT 1: GDI CAMPAIGN - DESPERATE MEASURES	GDI战役 - 亡命之计
 ACT ON INSTINCT	本能行动
 ACTION MESSAGE	动作资讯
 ACTIVATED	已激活
@@ -211,7 +199,6 @@ AL-ALAMYN	阿拉曼
 AL-KHARIJAH	哈里杰
 AL-UBAYYID	欧拜伊德
 ALBANIA	阿尔巴尼亚
-ALERT! GDI PRESENCE DETECTED!	警报! 检测到GDI存在!
 ALERT! PRISON BREAK IN PROGRESS!	警报! 囚犯们正在越狱!
 ALERT!!! ALERT!!!	警报！！！警报！！！
 ALEX-GATORS PETSHOP JUST AHEAD!	前面就是鳄鱼宠物商店!
@@ -243,7 +230,6 @@ AN UNFAIR ADVANTAGE.	不公平的优势.
 ANALYZING	正在分析
 ANALYZING COMBAT ZONE TOPOGRAPHY...	分析战区地形...
 ANCIENT TEMPLE	古老的寺庙
-AND AN MCV WILL BE SENT IN TO YOU.	CABAL: 届时将派遣MCV支援
 AND IS UNABLE TO CONTINUE NORMALLY.	并且无法正常继续.
 ANGOLA	安哥拉
 ANSWER	应答
@@ -280,15 +266,12 @@ Abort	放弃
 Abort Mission	放弃任务
 Abort, Retry, Ignore? (Ha	中止、重试、忽略？（哈
 Abundant	丰富的
-Abundant Tiberium	丰富的泰矿
 Abundant Water	丰富的水
 Accept	接受
 Accepted	已接收
 Accessability:	可访问性:
 Accomplished	完成
 Acquire money to build your base	筹集资金建立你的基地
-Act 1: GDI Campaign - Desperate Measures	GDI战役 - 亡命之计
-Act 2: Brotherhood of Nod Campaign - From the Ashes	Nod兄弟会战役 - 灰烬重生
 Act On Instinct	本能行动
 Acting on misinformation we've provided, the Soviets have sent a division into our area to deal with what they think is a heavy weapons facility. It's not -- it's a fake, but we want them to believe it's real.@@Defend our fake base until reinforcements can arrive to assist you. When they arrive, destroy their radar dome to prevent reinforcements, then finish them off.	根据我们提供的假情报，苏军派一个师进入\n我方区域，以为这里是一座重武器设施。\n其实是假的，但我们要让他们信以为真。@@守住假基地直到援军抵达。援军到达后摧毁其\n雷达站切断增援，然后歼灭他们。
 Action Message	动作资讯
@@ -310,7 +293,6 @@ Aircraft approaching.	飞机正在接近
 Airfield	机场
 Airstrip	机场跑道
 Aksum's Hut	阿克苏姆小屋
-Alert! GDI presence detected!	警报! 检测到GDI存在!
 Alert! Prison break in progress!	警报! 囚犯们正在越狱!
 Alert!!! Alert!!!	警报！！！警报！！！
 Alex-gators petshop just ahead!	前面就是鳄鱼宠物商店!
@@ -342,8 +324,6 @@ An Allied spy has bypassed our security, damaged our base, and is now seeking to
 An Allied spy has bypassed our security,\rdamaged our base, and is now seeking to\rescape. Use your attack dogs to track him\rdown and exterminate him. The civilians\rare aiding the spy and will have set traps\rfor your men. If the spy escapes you,\ryour life is forfeit.	敌军的一个间谍潜进并破坏了我方基地，他刚\r刚逃出基地。带着你的军犬去抓住他，将他除\r掉。当地的居民会帮助这个间谍，而且要设一\r些圈套引你上当。如果间谍逃脱，你也命将不\r保。
 Analyzing combat zone topography...	分析战区地形...
 Ancient Temple	古老的寺庙
-Another possible location of the Prototype Manufacturing Facility. Use the mutants to locate the position of the production facility. They must remain undetected. If Nod suspects enemy forces, they will cloak their production facility and deploy troops to destroy them. If the mutants can hide from the Nod troops for a short period, then Nod will assume the area is clear and uncloak the base. Once we record the location of the base, GDI Dropships will arrive with reinforcements.@@Objective One: Using Mutants you must locate the Prototype Manufacturing Facility.@@Objective Two: Once the facility is located reinforcements will be sent into help construct a base. You are to destroy the manufacturing facility at this time.	原型制造设施的另一个可能位置. 利用变种人定位生产设施的位置. 变种人必须保持隐蔽. 如果Nod怀疑敌军存在, 他们将隐形设施并增加部队. 如果变种人能在短时间内躲避Nod部队, Nod将认为区域安全并解除设施隐形. 记录设施位置后, GDI空降兵将携援军抵达.@@目标一: 利用变种人定位原型制造设施.@@目标二: 一旦找到设施, 建立基地并摧毁设施.
-Another possible location of the fighter production facility.  Use the mutants to locate the position of the fighter production facility.  They must remain undetected. If Nod suspects enemy forces, they will cloak their production facility and deploy troops.  If the mutants can hide from the Nod troops for a short period, Nod will assume the area is clear, and uncloak the base.  Once we have recorded the location of the base, the mission will be complete.	战斗机生产设施的另一个可能位置. 利用变种人确定该设施的位置, 他们必须保持隐蔽. 如果Nod起疑, 他们会使设施隐形并部署部队, 尽量让变种人及时躲避Nod部队, 以避免惊扰他们. 只要我们记录了该设施的位置, 任务就算完成了.
 Answer	应答
 Answer Modem	应答
 Answering Canceled	应答已取消
@@ -397,7 +377,6 @@ BATTLEFIELD CONTROL ESTABLISHED	已建立战场控制
 BATTLES WON:	胜利场次：
 BAUD:	波特率:
 BAZOOKA	火箭兵
-BE ADVISED: Kane is determined to destroy you. He knows the Kodiak cannot lift off during an ion storm and has chosen this moment to attack. The Kodiak must be protected until the storm abates. The storm will interfere with certain types of equipment so expect some malfunction.@@Objective One: Protect the Kodiak at all costs.@@Objective Two: Destroy all Nod forces.	注意: 凯恩决心消灭你. 他知道离子风暴期间科迪亚克无法起飞, 于是选择此时发动攻击. 你必须保护科迪亚克直到风暴结束. 风暴会干扰某些设备, 预计会出现故障.@@目标一: 不惜一切代价保护科迪亚克.@@目标二: 消灭所有Nod部队.
 BEAT ME AND I'LL REBOOT!	打我我就重启！
 BELARUS	白俄罗斯
 BELGRADE	贝尔格莱德
@@ -412,11 +391,9 @@ BILL	比尔
 BILLY BOB'S HARVESTER SCHOOL	比利鲍勃的收割者学校
 BIO-RESEARCH LABORATORY	生物研究实验室
 BIRTHDATE	生日
-BLACKOUT	NOD 04B: 灯火管制
 BLOSSOM TREE	花树
 BLUE	蓝色
 BLUE LIGHT POST	蓝色灯柱
-BLUE TIBERIUM TREE	蓝色泰矿树
 BOBYRUSK	博布鲁伊斯克
 BOG	沼泽
 BONUS MISSION 1	奖励任务 1
@@ -441,8 +418,6 @@ BRIGHTNESS:	亮度：
 BRING DOWN THE ALLIED COMMUNICATIONS.	切断盟军的通讯。
 BRING KOSYGIN BACK TO YOUR BASE	将科西金带回你的基地
 BROTHER! COME HERE! GUARDS REPORT A	兄弟！过来！卫兵报告说
-BROTHERHOOD OF NOD	诺德兄弟会
-BROTHERHOOD OF NOD CAMPAIGN - DEUS EX KANE	Nod兄弟会战役 - 凯恩杀出重围
 BRUSH	灌木
 BUCHAREST	布加勒斯特
 BUDAPEST	布达佩斯
@@ -485,23 +460,18 @@ BattleClan Tournament Webpage	BattleClan 锦标赛网页
 Battles Won:	胜利场次：
 Baud:	波特率:
 Bazooka	火箭兵
-Be advised, the Brotherhood will attempt to destroy the impact site.  GDI reinforcements are en route.  Protect the site until they arrive.	注意, 兄弟会将试图摧毁坠机现场. GDI增援部队正在赶来, 保护现场直到他们到达.
-Be advised: Kane is determined to destroy you.  The ion storm has grounded the Kodiak.  We must protect it until the storm abates.  Production will be limited.  There is a high probability of equipment malfunction.  Caution is advised.	注意: 凯恩已下决心要消灭你. 离子风暴使科迪亚克停飞, 我们必须保护它直到风暴减弱. 你的生产将受到限制, 设备故障的可能性很高, 建议谨慎行事.
 Beat me and I'll reboot!	打我我就重启！
 Believer	信徒
 Best Scores	最佳成绩
 Better	更好
-Beware Tiberium is lethal to unprotected infantry.	小心泰矿对无保护的步兵是致命的.
 Bigfoot	大脚怪
 Bill	比尔
 Billy Bob's Harvester school	比利鲍勃的收割者学校
 Bio-Research Laboratory	生物研究实验室
 Birthdate	生日
-Blackout	NOD 04B: 灯火管制
 Blossom Tree	花树
 Blue	蓝色
 Blue Light Post	蓝色灯柱
-Blue Tiberium Tree	蓝色泰矿树
 Bog	沼泽
 Bonus Mission 1	奖励任务 1
 Bonus Mission 2	奖励任务 2
@@ -521,8 +491,6 @@ Brightness	亮度
 Bring Kosygin back to your base	将科西金带回你的基地
 Bring down the Allied communications.	切断盟军的通讯。
 Brother! Come here! Guards report a	兄弟！过来！卫兵报告说
-Brotherhood of Nod	诺德兄弟会
-Brotherhood of Nod Campaign - Deus ex Kane	Nod兄弟会战役 - 凯恩杀出重围
 Brush	灌木
 Build This	建造此项
 Build more infantry to defend the base!	建造更多的步兵来保卫基地!
@@ -541,44 +509,6 @@ C&C 80's Mix	命令与征服 80 年代混音
 C&C THANG	命令与征服
 C&C Thang	命令与征服
 C17	C-17 运输机
-CABAAL: During the Ion Storm their Radar/Communications will be down. Now is the opportune time to hit them before the	CABAL: 离子风暴期间, 他们的雷达/通讯将会中断. 现在正是打击他们的好时机
-CABAAL: GDI Communications have been reestablished.	CABAL: GDI通讯已经重建
-CABAAL: MCV HAS ARRIVED TO THE SOUTHEAST.	CABAL: MCV已经到达东南方
-CABAL COMMAND STATION	CABAL 指挥站
-CABAL CONTROL STATION	CABAL 控制站
-CABAL CORE	CABAL 核心
-CABAL Command Station	CABAL 指挥站
-CABAL Control Station	CABAL 控制站
-CABAL OBELISK	CABAL 方尖碑
-CABAL ON-LINE...	CABAL 上线...
-CABAL Obelisk	CABAL 方尖碑
-CABAL has betrayed us all. GDI and perhaps the Earth itself are doomed unless we can fall back and regroup in time to send for help. The first priority is to deliver Dr. Boudreau to the nearby GDI outpost for immediate evacuation. Once safe, she will call for additional reinforcements.@END TRANSMISSION.@@First Objective: Escort Dr. Boudreau to the GDI outpost for immediate evacuation.@@Second Objective: Fortify this outpost and destroy CABAL’s base.	CABAL背叛了我们所有人. GDI, 甚至整个地球都要完蛋了, 不过只要我们能够及时撤退就还有机会东山再起. 首要任务是将 Boudreau 博士护送至附近的GDI前哨站进行紧急撤离. 一旦她安全, 她将呼叫增援部队. @通讯结束.@@目标一: 护送 Boudreau 博士前往GDI前哨站以便紧急撤离. @@目标二: 加固前哨站并摧毁CABAL的基地.
-CABAL has betrayed us all. We must escape and regroup in order to repay him for his treachery. There is an abandoned airfield nearby a chance. Once there, we must repair the array to contact our forces and call for an immediate evacuation. We have no information or tactical support now that CABAL has gone rogue.@DATA LINK CLOSED.@@First Objective: Evade CABAL's forces and find the abandoned airfield.@@Second Objective: Repair the array to call for an immediate evacuation.@@Third Objective: Retreat to the Montauk.	CABAL背叛了我们所有人. 我们必须撤离并重整队伍, 回头再清算他的背叛行为. 附近的一座废弃机场是个机会. 到达机场, 我们必须修复通讯设备以向我方部队发送撤离请求. 如今CABAL已叛变, 我们没有任何情报或战术上的支援. @数据链接关闭.@@目标一: 避开CABAL的部队并找到废弃机场. @@目标二: 修复通讯设备以请求撤离. @@目标三: 撤退到蒙托克.
-CABAL has betrayed us all. We must escape and regroup in order to repay him for his treachery. There is an abandoned airfield nearby; if we can reach it, we have a chance. Once there, we must repair the array to contact our forces and call for an immediate evacuation. We have no information or tactical support now that CABAL has gone rogue.@DATA LINK CLOSED.@@First Objective: Evade CABAL's forces and find the abandoned airfield.@@Second Objective: Repair the array to call for an immediate evacuation.@@Third Objective: Retreat to the Montauk.	CABAL背叛了我们所有人. 我们必须撤离并重整队伍, 回头再清算他的背叛行为. 附近有一座废弃的机场, 如果我们能抵达那里, 就还有一线生机. 到达后, 我们必须修复通讯设备以向我方部队发送撤离请求. 如今CABAL已叛变, 我们没有任何情报或战术上的支援. @数据链接关闭.@@目标一: 避开CABAL的部队并找到废弃机场. @@目标二: 修复通讯设备以请求撤离. @@目标三: 撤退到蒙托克.
-CABAL on-line...	CABAL 上线...
-CABAL's core has been disassembled and is in the hands of GDI. With the Brotherhood in a state of disarray it is essential to get CABAL back online. Locate and retrieve the three pieces of the core without alerting the local GDI forces. Remaining silent is the only hope for a successful operation.@DATA LINK CLOSED.@@First Objective: Infiltrate the GDI base.@@Second Objective: Locate the three pieces of CABAL's core.@@@Third Objective: Return to the drop zone for immediate retrieval and evacuation.	CABAL的核心已被拆解, 目前掌握在GDI手中. 随着兄弟会陷入混乱状态, 恢复CABAL的运行至关重要. 在不惊动当地GDI部队的情况下定位并取回三块核心组件. 保持隐蔽是行动成功的唯一手段. @数据链接关闭.@@目标一: 潜入GDI基地。@@目标二: 找到CABAL核心的三块组件. @@@目标三: 返回空投区域并撤离.
-CABAL: Arrays have been destroyed, sensors are now down.	CABAL: 阵列已被摧毁, 传感器也失灵了
-CABAL: During the Ion Storm their Radar/Communications will be down. Now is the opportune time to hit them before the storm abates.	CABAL: 在离子风暴期间, 他们的雷达/通讯将会中断. 现在是在风暴减弱之前袭击他们的最佳时机.
-CABAL: Establish a foothold on the far side of this bridge and an MCV will be sent in to you.	CABAL: 在这座桥的另一边建立一个防线, 届时将派遣MCV支援.
-CABAL: Find and capture the train station before Umagon arrives. If she manages to make it onto a train then destroy it before she can escape.	CABAL: 在乌玛贡到达之前找到并占领火车站. 如果她成功登上了火车那就在她逃脱之前摧毁它
-CABAL: GDI Communications have been reestablished.	GDI通讯已经重建.
-CABAL: General Vega, the generators are online.  SAM sites active.	CABAL: 维加将军, 发生器已经启动. 萨姆飞弹发射台已激活
-CABAL: General Vega, the secondary generators will come online in 20 minutes.	CABAL: 维加将军, 第二台发生器将在20分钟内启动
-CABAL: Hassan's Base has been alerted. Attack is imminent.	CABAL: 哈桑基地已经收到警报, 攻击即将开始
-CABAL: MCV HAS ARRIVED TO THE SOUTHEAST.	CABAL: MCV已经到达东南方向
-CABAL: MCV has arrived to the southeast.	CABAL: MCV已经到达东南方向
-CABAL: PHILADELPHIA ORBIT TRACKING COMMENCING!	CABAL: 开始跟踪空间站轨道!
-CABAL: Philadelphia orbit tracking commencing!	CABAL: 开始跟踪空间站轨道!
-CABAL: SAM SITES DESTROYED.  AIR POWER INCOMING.	CABAL: 萨姆飞弹基地已被摧毁. 空军来袭
-CABAL: SAM sites destroyed.  Air power incoming.	CABAL: 萨姆飞弹基地已被摧毁. 空军来袭
-CABAL: SLAVIK LOST, MISSION FAILED.	CABAL: 失去斯拉维克, 任务失败
-CABAL: Slavik lost, mission failed.	CABAL: 失去斯拉维克, 任务失败
-CABAL: The capture of 6 power plants will shut down the Firestorm Generator.	CABAL: 占领6座发电厂就能关闭火焰风暴发生器
-CABAL: With the train destroyed Umagon will be stranded.  Find her and capture her.	CABAL: 火车已拦截, 乌玛贡被困, 抓住她
-CABAL: YOU HAVE FAILED, TRATOS HAS ESCAPED.	CABAL: 你们失败了, 特拉托斯逃走了
-CABAL: You have been detected, Tratos is escaping by air transport.	CABAL: 你们被发现了, 特拉托斯正在乘坐飞机逃跑
-CABAL: You have failed, Tratos has escaped.	CABAL: 你们失败了, 特拉托斯逃走了
-CABAL’s core is believed to be in this area. Using an engineer, infiltrate and capture the core. Cut off enemy reinforcements by destroying the two bridges that supply this base. Nod is utilizing self-powered laser fencing to protect the core from intruders. Disable this fencing by capturing the appropriate command stations using local civilian technicians. Once inside, neutralize any remaining defense systems guarding the core.@END TRANSMISSION.@@First Objective: Destroy the two bridges to stem the flow of reinforcements.@@Second Objective: Infiltrate and capture CABAL's core.	据情报, CABAL的核心位于该区域. 利用工程师渗透并夺取该核心. 通过摧毁连接该基地的两座桥梁来切断敌方增援. Nod正在使用自供能的激光围栏来防止入侵者接近核心. 通过让当地平民技术员占领相关指挥站来关闭这些围栏. 一旦进入, 清除核心周围所有的防御系统. @通讯结束.@@目标一: 摧毁两座桥梁以阻止敌方增援. @@目标二: 渗透并夺取CABAL的核心.
 CAIRO	开罗
 CAIUNDO	卡因多
 CALL WAITING STRING:	呼叫等待字符串：
@@ -597,8 +527,6 @@ CAPITAL:	首都：
 CAPTURE ALL TECH CENTERS	占领所有的技术中心
 CAPTURE ALLIED CHRONOSPHERE.	夺取盟军的超时空传送仪。
 CAPTURE ALLIED HELICOPTER	夺取盟军直升机
-CAPTURE HAMMERFEST BASE	GDI 07: 夺回哈默菲斯特基地
-CAPTURE JAKE MCNEIL	NOD 11: 抓获杰克·麦克尼尔
 CAPTURE RADAR DOME	占领敌人的通讯中心
 CAPTURE SARIN FACILITIES	占领沙林毒气设施
 CAPTURE THE CHRONOSPHERE!	占领超时空传送仪！
@@ -606,10 +534,6 @@ CAPTURE THE COMMAND CENTER!	占领指挥中心！
 CAPTURE THE FLAG	夺旗
 CAPTURE THE FLAG:	夺旗：
 CAPTURE THE OTHER TECH CENTERS	占领其余的技术中心
-CAPTURE TRAIN STATION	GDI 03B: 占领火车站
-CAPTURE UMAGON	NOD 06B/C: 逮捕乌玛贡
-CAPTURE UMAGON (NEW DETROIT)	NOD 06C: 逮捕乌玛贡 (新底特律)
-CAPTURE UMAGON (PROVO)	NOD 06B: 逮捕乌玛贡 (普罗沃)
 CAPTURED COMMANDER	被俘的指挥官
 CARGO CAR	货车
 CARRYALL	吊运直升机
@@ -748,23 +672,7 @@ CUSTOM -	自定义 -
 CUSTOM SETTINGS	自定义设置
 CUSTOMIZE KEYBOARD	自定义键盘
 CYAN	青色
-CYBORG	生化人
-CYBORG COMMANDO	生化尖兵
-CYBORG PRODUCTION PLANT	生化人生产厂
-CYBORG REAPER	生化人收割者
 CZECH REPUBLIC	捷克
-Cabaal: Establish a foothold on the far side of this bridge	CABAL: 在这座桥的另一边建立一个防线
-Cabaal: Hassan's Base has been alerted. Attack is imminent.	CABAL: 哈桑基地已经收到警报.攻击迫在眉睫
-Cabaal: MCV has arrived to the southeast.	CABAL: MCV已经到达东南方
-Cabal Core	CABAL 核心
-Cabal: Find and capture the train station before Umagon arrives. If she manages to make it onto a train then destroy it before she can escape.	CABAL: 在乌玛贡到达之前找到并占领火车站. 如果她成功登上了火车那就在她逃脱之前摧毁它
-Cabal: General Vega, the generators are online.  SAM sites active.	CABAL: 维加将军, 发生器已经启动. 萨姆飞弹发射台已激活
-Cabal: General Vega, the secondary generators will come online in 20 minutes.	CABAL: 维加将军, 第二台发生器将在20分钟内启动
-Cabal: Power plant eliminated. 1 left to capture or destroy.	CABAL: 发电厂已被清除, 还剩余1座
-Cabal: Power plant eliminated. 2 left to capture or destroy.	CABAL: 发电厂已被清除, 还剩余2座
-Cabal: Power plant eliminated. 3 left to capture or destroy.	CABAL: 发电厂已被清除, 还剩余3座
-Cabal: Power plant eliminated. 4 left to capture or destroy.	CABAL: 发电厂已被清除, 还剩余4座
-Cabal: Power plant eliminated. 5 left to capture or destroy.	CABAL: 发电厂已被清除, 还剩余5座
 Call Waiting String:	呼叫等待字符串：
 Call Waiting:	等待呼叫:
 Camel Trader	骆驼商贩
@@ -777,15 +685,9 @@ Cannot build here	无法在此建造
 Canyon Chase	峡谷追逐
 Capture Allied Chronosphere.	夺取盟军的超时空传送仪。
 Capture Allied helicopter	夺取盟军直升机
-Capture Hammerfest Base	GDI 07: 夺回哈默菲斯特基地
-Capture Jake McNeil	NOD 11: 抓获杰克·麦克尼尔
 Capture Radar Dome	占领敌人的通讯中心
 Capture Sarin facilities	占领沙林毒气设施
 Capture The Flag	夺旗
-Capture Train Station	GDI 03B: 占领火车站
-Capture Umagon	NOD 06B/C: 逮捕乌玛贡
-Capture Umagon (New Detroit)	NOD 06C: 逮捕乌玛贡 (新底特律)
-Capture Umagon (Provo)	NOD 06B: 逮捕乌玛贡 (普罗沃)
 Capture all Tech centers	占领所有的技术中心
 Capture the Chronosphere!	占领超时空传送仪！
 Capture the Command center!	占领指挥中心！
@@ -872,7 +774,6 @@ Communications re-activated.	通讯已恢复。
 Compensating for ambient light values...	环境光补偿值...
 Compiling wartime conventions...	编纂战时公约...
 Complete	完成
-Complete destruction of the missile complex is essential.  Be advised, Nod will use their Tiberium missiles and their new fighter prototypes against you.	彻底摧毁导弹设施至关重要. 请注意, Nod将使用他们的泰矿导弹和原型战斗机来对付你.
 Component Tower	炮塔基座
 Computer	电脑
 Concrete	混凝土
@@ -896,8 +797,6 @@ Containment Team	封控小队
 Continue	继续
 Contrast:	对比度：
 Control	控制
-Control of the mutants is in our grasp.  Their headquarters is located to the north of your drop-off position.  The GDI units you will need to implicate in this deception occupy a small base to the southwest.  Do not mar the Brotherhood's name any further.  Allow the blame to fall squarely on Solomon's shoulders.	我们已经控制了变种人, 他们的总部在你下车位置的北面. 而你要诱骗的GDI部队占据了西南部的一个小基地. 不要再玷污兄弟会的名声了, 就让所罗门来承担这些吧.
-Control of the mutants is in our grasp. Their headquarters is located to the north of your drop-off position. The units you will need to implicate GDI in this deception can be obtained by capturing the rest of the GDI base that you will start in. Do not mar the Brotherhoods name any further. Allow the blame to fall squarely upon Solomon's shoulders.@@Objective One: Capture the enemy Construction Yard awaiting you.@@Objective Two: Use GDI units to destroy the mutant's base.	我们将掌握变种人的控制权. 他们的总部在你的北边, 你需要通过占领GDI基地获得兵力补给. 不要再玷污兄弟会的名声, 让责任全部落到所罗门头上. @@目标一: 占领敌方建造厂.@@目标二: 使用GDI部队摧毁变种人基地.
 Convoy approaching	运输队到了
 Convoy destroyed	运输车队被摧毁
 Convoy destroyed.	已摧毁车队
@@ -943,11 +842,6 @@ Custom	自定义
 Custom Settings	自定义设置
 Customize Keyboard	自定义键盘
 Cyan	青色
-Cyborg	生化人
-Cyborg Commando	生化尖兵
-Cyborg Commando online. Retaliation protocols initiated.	生化尖兵上线. 报复协议启动
-Cyborg Production Plant	生化人生产厂
-Cyborg Reaper	生化人收割者
 D'S DOG HOUSE	D的狗屋
 D's Dog House	D的狗屋
 DAILY SUN TIMES	每日太阳时报
@@ -967,7 +861,6 @@ DEFAULT	默认
 DEFAULT SETTINGS	默认设置
 DEFEND BASE UNTIL REINFORCEMENTS ARRIVE.	守住基地，等待增援到达。
 DEFEND COMMAND CENTER	守卫指挥中心
-DEFEND CRASH SITE	GDI 04: 防守坠毁现场
 DEFENDER HAS THE ADVANTAGE.	防守方占优。
 DELETE	删除
 DELETE GAME	删除游戏
@@ -1011,28 +904,17 @@ DESTROY ALL SAM SITES	摧毁所有防空导弹阵地
 DESTROY ALL SOVIET UNITS AND STRUCTURES	摧毁苏联所有部队和建筑
 DESTROY ALL TECHNOLOGY CENTERS.	摧毁所有技术中心。
 DESTROY ALLIED NAVAL BASE	摧毁盟军的海军基地
-DESTROY CHEMICAL MISSILE PLANT	GDI 09D: 摧毁化学导弹工厂
-DESTROY CHEMICAL SUPPLY	GDI 09B: 切断化学品供应
 DESTROY CIVILIAN FORCES AND TOWN	消灭所有的反抗力量和城镇
 DESTROY CONVOY TRUCK	摧毁运输卡车
-DESTROY GDI RESEARCH FACILITY	NOD 07A: 摧毁GDI研究设施
-DESTROY MAMMOTH MK.II PROTOTYPE	NOD 10: 摧毁猛犸机甲原型机
 DESTROY POWER TO TESLA COILS	切断磁暴线圈的电力
-DESTROY PROTOTYPE FACILITY	GDI 10A/B: 摧毁原型制造设施
-DESTROY PROTOTYPE FACILITY (CROATIA)	GDI 10A: 摧毁原型制造设施 (克罗地亚)
-DESTROY PROTOTYPE FACILITY (HUNGARY)	GDI 10B: 摧毁原型制造设施 (匈牙利)
-DESTROY RADAR ARRAY	GDI 05A: 摧毁雷达阵列
 DESTROY RADAR DOMES	摧毁雷达站
 DESTROY SUB PENS	摧毁所有的造船厂
 DESTROY THE IRON CURTAIN	摧毁铁幕
 DESTROY THE MOLOTOV BROTHERS' BASE.	摧毁莫洛托夫兄弟的基地。
-DESTROY VEGA'S BASE	GDI 06B: 摧毁维加的基地
-DESTROY VEGA'S DAM	GDI 06A: 摧毁维加的水坝
 DESTROYER	驱逐舰
 DETAILS:	细节:
 DETECTED. HEAD NORTHEAST IMMEDIATELY	立即向东北方向前进
 DETONATE C4 WHEN READY.	准备好后引爆C4炸药
-DETROY HASSAN'S TEMPLE	NOD 03A: 摧毁哈桑的神殿
 DEVIL'S TONGUE	恶魔火舌
 DIAL	拨号
 DIAL MODEM	拨号
@@ -1092,7 +974,6 @@ Deception	欺敌
 Default	默认
 Default Settings	默认设置
 Defend Command Center	守卫指挥中心
-Defend Crash Site	GDI 04: 防守坠毁现场
 Defend base until reinforcements arrive.	守住基地，等待增援到达。
 Defender has the advantage.	防守方占优。
 Delete	删除
@@ -1128,18 +1009,8 @@ Destination game version is	目标游戏版本为
 Destination game version is outdated.	目标游戏版本已过时.
 Destination network address must be in the format xx.xx.xx.xx	目标网络地址的格式必须为xx.xx.xx.xx
 Destroy Allied naval base	摧毁盟军的海军基地
-Destroy Chemical Missile Plant	GDI 09D: 摧毁化学导弹工厂
-Destroy Chemical Supply	GDI 09B: 切断化学品供应
-Destroy GDI Research Facility	NOD 07A: 摧毁GDI研究设施
-Destroy Mammoth Mk.II Prototype	NOD 10: 摧毁猛犸机甲原型机
-Destroy Prototype Facility	GDI 10A/B: 摧毁原型制造设施
-Destroy Prototype Facility (Croatia)	GDI 10A: 摧毁原型制造设施 (克罗地亚)
-Destroy Prototype Facility (Hungary)	GDI 10B: 摧毁原型制造设施 (匈牙利)
-Destroy Radar Array	GDI 05A: 摧毁雷达阵列
 Destroy Radar domes	摧毁雷达站
 Destroy Sub Pens	摧毁所有的造船厂
-Destroy Vega's Base	GDI 06B: 摧毁维加的基地
-Destroy Vega's Dam	GDI 06A: 摧毁维加的水坝
 Destroy all Allied units and structures	消灭所有的盟军军队，摧毁所有的盟军建筑
 Destroy all SAM sites	摧毁所有防空导弹阵地
 Destroy all Soviet units and structures	摧毁苏联所有部队和建筑
@@ -1155,13 +1026,10 @@ Destroy power to Tesla Coils	切断磁暴线圈的电力
 Destroy the 7 SAM sites on the ridge to clear the way for our dropships.	摧毁山脊上的7个萨姆飞弹发射台, 为我们的运输机扫清道路
 Destroy the Iron Curtain	摧毁铁幕
 Destroy the Molotov Brothers' base.	摧毁莫洛托夫兄弟的基地。
-Destroy the three relay stations and the radar array to blackout Nod's sensor net. This will make rescuing Tratos easier, as Nod will not be as quick to detect you.@@Objective One: Destroy the three relay stations.@@Objective Two: Destroy the radar array.	摧毁三座中继站和雷达阵列以瘫痪Nod的传感网络. 这将使营救特拉托斯变得更加容易, 因为Nod将无法迅速发现你.@@目标一: 摧毁三座中继站. @@目标二: 摧毁雷达阵列.
 Destroyer	驱逐舰
-Destroying the base in this sector will prevent further removal of artifacts from the crash site.  In addition, Nod will not be able to reinforce the site from this location.	摧毁该区域的基地将阻止Nod进一步从坠机现场搬运外星遗物. 同时, Nod也将无法从此地向外派遣增援.
 Destroying the supply base here will prevent the missile complex from receiving reinforcements.	摧毁这里的补给基地可以阻止导弹基地得到增援.
 Details:	细节:
 Detonate C4 when ready.	准备好后引爆C4炸药
-Detroy Hassan's Temple	NOD 03A: 摧毁哈桑的神殿
 Devil's Tongue	恶魔火舌
 Dial	拨号
 Dial Modem	拨号
@@ -1262,16 +1130,12 @@ ERROR IN THE INITSTRING	初始化字符串错误
 ERROR LOADING GAME!	加载游戏时出错!
 ERROR SAVING GAME!	保存游戏失败！
 ERROR SAVING MISSION!	保存任务时出错!
-ESCORT BIO-TOXIN TRUCKS	NOD 07B: 护送生物毒素卡车
 ESCORT STAVROS TO ALLIED BASE	护送斯塔夫罗斯前往盟军基地
-ESTABLISH NOD PRESENCE	NOD 09A: 建立Nod驻防队
 ESTABLISHING BATTLEFIELD CONTROL - STANDBY!	作战控制连接中 - 请稍后!
 ESTABLISHING BATTLEFIELD CONTROL - Standby!	作战控制连接中 - 请稍后!
 ESTABLISHING TRADITIONAL	正在建立传统
 ESTONIA	爱沙尼亚
-EVA: Alert! The bridge has been fixed and the Nod train is moving to its final destination within the base	EVA: 警告! 桥梁已经修好, Nod列车正驶向基地内的最终目的地
 EVA: Enemy Bridges may allow for unit reinforcement. Their destruction would be beneficial to this mission.	EVA: 敌人的桥梁可能允许部队增援. 摧毁它们将有利于这次任务
-EVA: GDI reinforcements have arrived. Mammoth Mk II enroute.  Estimated ETA in 2 minutes...	EVA: GDI援军已经到达. 猛犸机甲在路上, 预计2分钟后到达...
 EVA: GHOSTALKER LOST, MISSION FAILED.	EVA: 失去幽灵行者, 任务失败
 EVA: Ghostalker lost, mission failed.	EVA: 失去幽灵行者, 任务失败
 EVA: Locating fence technicians may help in shutting down the laser fencing. Their probable location is within a civilian outpost to the north.	EVA: 找到围栏技术人员可能有助于关闭激光围栏. 他们可能在北边的一个平民前哨站
@@ -1279,20 +1143,15 @@ EVA: MAMMOTH MK II HAS ARRIVED.	EVA: 猛犸机甲已经到达
 EVA: MCNEIL LOST, MISSION FAILED.	EVA: 麦克尼尔失败了, 任务失败
 EVA: Mammoth Mk II has arrived.	EVA: 猛犸机甲已经到达
 EVA: Mcneil lost, mission failed.	EVA: 麦克尼尔失败了, 任务失败
-EVA: Nod has aquired the Tacitus.  Recover it and return it to the drop zone.	EVA: Nod盗取了塔西佗, 把它夺回来并带到撤离点
 EVA: Penetrate their base, destroy that cargo car and retrieve the crate holding the crystals.	EVA: 穿过他们的基地, 摧毁那辆货车, 取回装水晶的板条箱
 EVA: Proceed to the base and secure it from attack.	EVA: 去基地保护它不受攻击
-EVA: The bridge has been repaired and the train is making it's way to the Nod base in the south.	EVA: 桥已经修好了火车正在往南边的Nod基地开
 EVA: The cargo car of that train contains the crate of crystals that you are to recover.	EVA: 那列火车的货运车厢里有一箱水晶, 需要你去回收
 EVA: The crystals have been retrieved, mission complete.	EVA: 水晶已经找到, 任务完成
 EVA: UMAGON LOST, MISSION FAILED.	EVA: 失去乌玛贡, 任务失败
 EVA: Umagon lost, mission failed.	EVA: 失去乌玛贡, 任务失败
-EVA: We are currently tracking the Nod train carrying the target cargo.  Intel states that the bridge is out	EVA: 我们目前正在追踪Nod火车运载的目标货物. 情报显示桥断了
 EVAC CIVILIANS TO ISLAND	把平民撤离到岛上
 EVACUATE THE BASE!	撤离基地！
-EVACUATE THE CITY IMMEDIATELY!  CABAL IS	立即撤离城市! CABAL是
 EVERYONE IS EVACUATED.  PLEASE TAKE THIS	所有人都被撤离了.请收下这个
-EVICTION NOTICE	NOD 04A: 驱逐通知
 EXERCISE COMPLETE! PROCEED TO...	演习结束！请前往……
 EXIT	退出
 EXIT GAME	退出游戏
@@ -1309,7 +1168,6 @@ Einstein was in tech center	爱因斯坦在技术中心内
 Einstein was killed	爱因斯坦被杀
 Elite Cadre	Elite框架
 Email address:           (Please double check this!)	电子邮件地址:     (双击这个!)
-Emergency transmissions from GDI forces in this region indicate that Phoenix Base is under attack from Nod troops. It is imperative that the base be restored by building a Tiberium Refinery and a Barracks. Once the base is functional, all Nod forces in the area must be destroyed.@@Objective One: Build a Tiberium Refinery.@@Objective Two: Build a Barracks.@@Objective Three: Destroy all Nod forces.	来自该区域GDI部队的紧急通讯显示, 费城基地正遭到Nod部队的攻击. 当务之急是通过建造一座泰矿精炼厂和一个兵营来恢复基地运作. 一旦基地恢复正常, 你必须消灭该区域内的所有Nod部队.@@目标一: 建造一座泰矿精炼厂.@@目标二: 建造一个兵营.@@目标三: 消灭所有Nod部队.
 Employ smarter self defense	采用更智能的自卫
 End Credits Theme	片尾主题曲
 Enemies To Be Feared	可畏之敌
@@ -1322,7 +1180,6 @@ Enemy:	敌方：
 Energy Transformer	变压器
 Engineer	工程师
 England	英国
-Enter the sector and deploy your base.  Once you have established a tiberium waste facility, convoys of tiberium waste will begin arriving.  Protect the convoys at all cost.  Once we have enough tiberium waste, the missile will be ready for use against GDI.  Destroying their base, once it is infected, will be a simple matter.	进入区域并部署您的基地. 当你建立了泰矿回收厂之后, 一支泰矿回收车队就会开始出发. 不惜一切代价保护这支车队. 只要我们有了足够的泰矿, 就可以用来制造导弹对付GDI. 一旦他们的基地被污染, 摧毁它将是一件极其简单的事情.
 Environment:	环境:
 Erik	埃里克
 Error	错误
@@ -1359,13 +1216,10 @@ Error joining channel %X	加入频道 %X 出错
 Error loading game!	加载游戏时出错!
 Error saving game!	保存游戏失败！
 Error saving mission!	保存任务时出错!
-Escort Bio-toxin Trucks	NOD 07B: 护送生物毒素卡车
 Escort Stavros to Allied base	护送斯塔夫罗斯前往盟军基地
 Escort the civilians to the ORCA transports for an immediate airlift.	护送平民到奥卡运输机并立即撤离
-Establish Nod Presence	NOD 09A: 建立Nod驻防队
 Evac civilians to island	把平民撤离到岛上
 Evacuate the base!	撤离基地！
-Eviction Notice	NOD 04A: 驱逐通知
 Exercise Complete! Proceed to...	演习结束！请前往……
 Exit	退出
 Exit Game	退出游戏
@@ -1398,14 +1252,12 @@ FEW	少
 FEW CITIES	少量城市
 FEW CLIFFS	少量悬崖
 FEW HILLS	几座小山
-FEW TIBERIUM FIELDS	少量泰矿
 FIELD GENERATOR	场发生器
 FIELD MEDIC	战地医护兵
 FIGHT, WIN, PREVAIL	战而胜之
 FILL'ER UP-PUMP'N'GO	"满了就跑"加油站
 FILTER BAD LANGUAGE	过滤不良语言
 FINAL ANALYSIS OF OUTCOME...	结果的最终分析...
-FINAL CONFLICT	GDI 12: 最终冲突
 FIND	查找
 FIND & STEAL THE VEHICLE PLANS.	找到并窃取战车图纸。
 FIND A GAME	查找游戏
@@ -1413,26 +1265,12 @@ FIND AND RESCUE CAPTURED ENGINEERS	找到并营救被俘的工程师
 FIND FAILED	查找失败
 FIND/PAGE ANOTHER USER	查找/分页其他用户
 FINDING PATCH...	寻找补丁...
-FIRE STORM GENERATOR	火焰风暴
 产生器
-FIRESTORM	火焰风暴
-FIRESTORM BATTLECLANS	火焰风暴BattleClans
-FIRESTORM DEFENSE	火焰风暴
 防御系统
-FIRESTORM DEFENSE TOGGLE	火焰风暴防御开关
-FIRESTORM MUST BE ENABLED TO JOIN THIS GAME.	必须启用火焰风暴才能加入此游戏.
-FIRESTORM PERIMETER DEACTIVATED.	外围火焰风暴已关闭
-FIRESTORM PLAYERS	火焰风暴玩家
-FIRESTORM REQUIRED TO JOIN THIS GAME.	加入这个游戏需要火焰风暴.
-FIRESTORM WALL SECTION	火焰风暴围墙
 FIRST CONVOY DUE IN 20 MINUTES	第一支运输车队将在20分钟后到达
 FIRST LAUNCHER DEPLOYED.	第一个发射器已经部署
-FIRST OBJECTIVE: FIND THE KODIAK.	目标一: 找到科迪亚克
-FIRST OBJECTIVE: GET TO THE GDI OUTPOST.	目标一: 到达GDI哨所
 FIRST OBJECTIVE: LOCATE THE ABANDONED AIRFIELD.	目标一: 找到废弃的机场
-FIRST OBJECTIVE: LOCATE THE MUTANT BASE.	目标一: 找到变种人基地
 FIRST OBJECTIVE: USE YOUR COMMANDER TO WARN THE	目标一: 使用你的指挥官警告敌
-FIST OF NOD	NOD 之拳
 FLAG LOCATION	旗帜位置
 FLAME TANK	火焰坦克
 FLAME TOWER	火焰塔
@@ -1446,7 +1284,6 @@ FOGGER	迷雾
 FOLLOW	跟随
 FONA	
 FOOD PROCESSING PLANT	食品处理厂
-FOR HIS CYBORGS. ARM YOURSELVES!	为了他的机器人.武装自己!
 FOR REINFORCEMENTS. REPEAT! HEAD NORTH-	领取增援。重复！立即向东北
 FOR THE LATEST UPDATES AND TECHNICAL SUPPORT.	获取最新的更新和技术支持.
 FOR VISUAL REFERENCE	供视觉参考
@@ -1456,7 +1293,6 @@ FORWARD COMMAND POST	前沿指挥所
 FOUR PLAYER ONLY	仅限四人
 FRAN'S HOUSE	弗兰家
 FRANCE	法国
-FREE REBEL COMMANDER	NOD 03B: 释放叛军指挥官
 FREE STANDING ARMY	常备军
 FRIENDLY	友方
 FROM COMPUTER:	来自电脑：
@@ -1488,13 +1324,11 @@ Few	少
 Few Cities	少量城市
 Few Cliffs	少量悬崖
 Few Hills	几座小山
-Few Tiberium Fields	少量泰矿
 Field Generator	场发生器
 Field Medic	战地医护兵
 Fight, Win, Prevail	战而胜之
 Fill'er Up-Pump'N'Go	"满了就跑"加油站
 Filter bad language	过滤不良语言
-Final Conflict	GDI 12: 最终冲突
 Final analysis of outcome...	结果的最终分析...
 Find	查找
 Find & steal the vehicle plans.	找到并窃取战车图纸。
@@ -1503,33 +1337,14 @@ Find and Rescue captured Engineers	找到并营救被俘的工程师
 Find failed	查找失败
 Find/Page another user	查找/分页其他用户
 Finding Patch...	寻找补丁...
-Fire Storm Generator	火焰风暴
 产生器
-Firestorm	火焰风暴
-Firestorm BattleClans	火焰风暴BattleClans
-Firestorm Defense	火焰风暴
 防御系统
-Firestorm Defense Toggle	火焰风暴防御开关
-Firestorm Players	火焰风暴玩家
-Firestorm Wall Section	火焰风暴围墙
-Firestorm must be enabled to join this game.	必须启用火焰风暴才能加入此游戏.
-Firestorm perimeter deactivated.	外围火焰风暴已关闭
-Firestorm required to join this game.	加入这个游戏需要火焰风暴.
-First Objective: Attach limpet mines to GDI units to penetrate the base and locate Tratos.	目标一: 在GDI单位上安装帽贝地雷以穿透基地并找到特拉托斯
-First Objective: Destroy all of CABAL's HARVESTERS,	目标一: 摧毁CABAL所有的矿车
 First Objective: Find and evacuate any civilians in the area.	目标一: 找到并疏散该地区的平民
-First Objective: Find the Kodiak.	目标一: 找到科迪亚克
-First Objective: Get an Engineer into the Temple of Nod to retrieve part of CABAL's core.	目标一: 让一名工程师进入Nod神殿取回部分CABAL核心
-First Objective: Get the infected Cyborg into the communications network.	目标一: 让受感染的生化人进入通讯网络
-First Objective: Get to the GDI outpost.	目标一: 到达GDI哨所
-First Objective: Locate the Mutant base.	目标一: 找到变种人基地
 First Objective: Locate the abandoned airfield.	目标一: 找到废弃的机场
 First Objective: Neutralize (do not kill) the four riot leaders.	目标一: 中立(不杀死)四个暴乱领导人
-First Objective: Remain hidden from the GDI forces in the area.	目标一: 在该地区躲避GDI部队
 First Objective: Use your commander to warn the	目标一: 使用你的指挥官警告敌
 First convoy due in 20 minutes	第一支运输车队将在20分钟后到达
 First launcher deployed.	第一个发射器已经部署
-Fist of Nod	NOD 之拳
 Flag Location	旗帜位置
 Flame Tank	火焰坦克
 Flame Tower	火焰塔
@@ -1549,7 +1364,6 @@ Forward Command Post	前沿指挥所
 Four Player Only	仅限四人
 Fran's House	弗兰家
 France	法国
-Free Rebel Commander	NOD 03B: 释放叛军指挥官
 Friendly	友方
 From %s:%s	来自 %s：%s
 From Computer:	来自电脑：
@@ -1580,97 +1394,6 @@ GAS STATION SIGN	加油站标志
 GATE	大门
 GATHERING INTEL ON INVOLVED FACTIONS...	收集相关派系的情报...
 GDANSK	格但斯克
-GDI	全球防御组织
-GDI 01:RECOVER THE TACITUS	GDI 01: 取回塔西佗
-GDI 01:Recover the Tacitus	GDI 01: 取回塔西佗
-GDI 02:PARTY CRASHERS	GDI 02: 派对破坏者
-GDI 02:Party Crashers	GDI 02: 派对破坏者
-GDI 03:QUELL THE CIVILIAN RIOT	GDI 03: 镇压平民暴动
-GDI 03:Quell the Civilian Riot	GDI 03: 镇压平民暴动
-GDI 04: IN THE BOX	GDI 04: 在盒子里
-GDI 04: In the Box	GDI 04: 在盒子里
-GDI 05: DOGMA DAY AFTERNOON	GDI 05: 礼拜日的下午
-GDI 05: Dogma Day Afternoon	GDI 05: 礼拜日的下午
-GDI 06:ESCAPE FROM CABAL	GDI 06: 从CABAL撤离
-GDI 06:Escape from CABAL	GDI 06: 从CABAL撤离
-GDI 07: THE CYBORGS ARE COMING	GDI 07: 生化人来了
-GDI 07: The Cyborgs are Coming	GDI 07: 生化人来了
-GDI 08:FACTORY RECALL	GDI 08: 工厂召回
-GDI 08:Factory Recall	GDI 08: 工厂召回
-GDI 09:CORE OF THE PROBLEM	GDI 09: 问题的核心
-GDI 09:Core of the Problem	GDI 09: 问题的核心
-GDI BARRACKS	GDI兵营
-GDI BULLET TRAIN ARRIVING.	GDI高速列车已抵达
-GDI BULLET TRAIN DEPARTING.	GDI高速列车已离开
-GDI Barracks	GDI兵营
-GDI CAMPAIGN - EVOLUTIONARY RESPONSE	GDI战役 - 进化反应
-GDI COMM. CENTER	GDI通信中心
-GDI COMMANDER: ATTENTION MUTANTS! CABAL IS	GDI指挥官: 变种人注意! CABAL是
-GDI COMMANDER: BE WARNED! CABAL HAS SET UP	GDI指挥官: 小心! CABAL已经初始化
-GDI COMMANDER: PEOPLE OF TRONDHEIM, YOU MUST	GDI指挥官: 特隆赫姆的人民, 你们必须
-GDI COMMANDER: THIS MUST BE THE BASE...	GDI指挥官: 这肯定就是基地...
-GDI COMMANDER: WHAT THE...!?	GDI指挥官: 什么鬼!?
-GDI Campaign - Evolutionary Response	GDI战役 - 进化反应
-GDI Comm. Center	GDI通信中心
-GDI Command: Roger that Valdez, Transport is dusting	GDI指挥部: 收到, 瓦尔迪兹号, 运输机正在前往
-GDI Command: We are providing you with a new unit,	GDI指挥部: 我们将为你提供一支新部队
-GDI Commander: Arm Yourselves! CABAL is conscripting	GDI指挥官: 武装起来! CABAL正在征兵
-GDI Commander: Attention Mutants! CABAL is	GDI指挥官: 变种人注意! CABAL是
-GDI Commander: Be warned! CABAL has set up	GDI指挥官: 小心! CABAL已经初始化
-GDI Commander: My God! CABAL is taking prisoners?	GDI指挥官: 我的老天: CABAL正在抓人质?
-GDI Commander: People of Trondheim, you must	GDI指挥官: 特隆赫姆的人民, 你们必须
-GDI Commander: This must be the base...	GDI指挥官: 这肯定就是基地...
-GDI Commander: What the...!?	GDI指挥官: 什么鬼!?
-GDI DROPSHIP DETECTED.	探测到GDI运输机
-GDI FORCES ARE NEAR!	GDI部队就在附近!
-GDI FORCES SPOTTED! FALLING BACK TO ALERT BASE.	发现GDI部队! 回基地拉响警报!
-GDI FORCES SPOTTED. BLOW THE BRIDGE!	发现GDI部队. 把桥炸掉!
-GDI Forces Spotted! Falling back to alert base.	发现GDI部队! 回基地拉响警报!
-GDI HAS DETECTED YOU.	GDI发现你了
-GDI HAS DETECTED YOUR PRESENCE.	GDI侦测到你的存在
-GDI HUNTER-SEEKER	猎人导引头
-GDI Hunter-Seeker	猎人导引头
-GDI IS MOVING A PIECE OF THE CORE.	GDI是一块移动的核心
-GDI KODIAK	科迪亚克
-GDI Kodiak	科迪亚克
-GDI POWER PLANT	发电厂
-GDI PROGRESSION	GDI 战线推进
-GDI Power Plant	发电厂
-GDI Soldier: Shit, We're outnumbered! Return to base now and alert them.	GDI士兵: 见鬼, 我们寡不敌众! 马上去基地拉响警报
-GDI Soldier: Sir, these laser posts are stronger then normal.	GDI士兵: 长官, 这些激光塔感觉比普通的还要厉害
-GDI TECH CENTER	GDI 科技中心
-GDI Tech Center	GDI 科技中心
-GDI UPGRADE CENTER	升级中心
-GDI Upgrade Center	升级中心
-GDI WAR FACTORY	战争工厂
-GDI War Factory	战争工厂
-GDI bullet train arriving.	GDI高速列车已抵达
-GDI bullet train departing.	GDI高速列车已离开
-GDI dropship detected.	探测到GDI运输机
-GDI forces are near!	GDI部队就在附近!
-GDI forces in this sector have found something unusual and large that crashed nearby. Nod has taken an intense interest in whatever it is, so naturally we are interested as well. Locate the object from the reports and capture any Nod Technology Centers in the area that might have uncovered clues as to the identity of the object.@@Objective One: Locate the Crash Site.@@Objective Two: Capture any Nod Technology Centers.	该区域的GDI部队发现了一个奇怪的坠落物. Nod对此表现出极大兴趣, 因此我们也自然不能忽视. 你需要找到该坠落物, 并占领区域内可能揭示其身份线索的Nod科技中心.@@目标一: 找到坠毁地点.@@目标二: 占领Nod科技中心.
-GDI forces spotted. Blow the bridge!	发现GDI部队. 把桥炸掉!
-GDI has detected you.	GDI发现你了
-GDI has detected your presence.	GDI侦测到你的存在
-GDI has secured the Holy Ground the temple rests on. Your objective is simple, locate it and remove the GDI incursion. They are not expecting any Nod forces, so the element of surprise is yours. The temple and its knowledge must remain intact. One vision, One purpose!@@Object One: Locate the Temple of Nod.@@Objective Two: Destroy all GDI forces.	GDI已经占领了神殿所在的圣地. 你的任务很简单, 找到它并消灭GDI入侵者. 他们未预料到会有Nod部队出现, 因此你拥有出其不意的优势. 神殿及其知识必须保持完整. @唯有信念, 唯有使命!@@目标一: 找到Nod神殿.@@目标二: 消灭所有GDI部队.
-GDI has stored the firing codes for its Ion Cannon in three separate Comm centers. The centers are isolated in a valley and poorly guarded. We do not have the forces available for a full-scale assault. However, a small infiltration team led by the Chameleon Spy has a reasonable chance of success. Once the Spy has the codes, he must be evacuated safely.@@Objective One: Infiltrate the Comm centers and steal the codes.@@Objective Two: Evacuate the Chameleon Spy.	GDI将离子炮的发射代码分别存放在三座通讯中心中. 这些中心被隔离在一个山谷中, 戒备森严. 我们没有足够兵力发动全面进攻. 然而, 由变色龙间谍率领的小型渗透小队有成功的机会. 一旦间谍获取代码, 必须确保他安全撤离.@@目标一: 潜入通讯中心并窃取代码. @@目标二: 撤离变色龙间谍.
-GDI is going after our extraction APC It must not be destroyed!	GDI在追我们的运兵车, 绝对不能让它被干掉!
-GDI is moving a piece of the core.	GDI是一块移动的核心
-GDI is set to test the prototype of their new weapon, the Mammoth Mark II. It is vital that we sabotage their production of this monster as soon as possible. Before we can do that however, we need to know where the test is being held. Send a Chameleon Spy into one of the Radar Facilities. The coordinates to the testing ground should be stored there. Be careful of the patrols in the area - we have only one spy available. Once we have the location of the test, construct a base and destroy the prototype. You now have access to the new Banshee aircraft, which should prove useful. Destroying the remainder of the GDI base is at your discretion, but the Mammoth MUST be destroyed.@@Objective One: Spy on one of the GDI Comm Centers.@@Objective Two: Destroy the Mammoth Mark II prototype.	GDI准备测试他们的新型武器原型 - 猛犸二型机甲. 这头怪物的生产必须尽快被破坏. 然而在那之前, 我们需要知道测试地点的位置. 派出一名变色龙间谍潜入一座雷达设施. 测试场的坐标应该存储在那里. 要小心该区域的巡逻队 - 我们只有一名间谍可用. 一旦获得测试地点, 立即建立基地并摧毁该原型机. 你现在已获得新型单位"女妖"战机的使用权限, 它应当会非常有用. 是否摧毁GDI基地的其余部分由你决定, 但猛犸必须被摧毁.@@目标一: 潜入一座GDI通讯中心进行侦查. @@目标二: 摧毁猛犸二型原型机.
-GDI scientists have reprogrammed a NOD cyborg and have implanted a virus designed for release into CABAL's communications network. The cyborg must be inserted into CABAL's defensive outpost for the virus to take effect. CABAL is aware of this operation and will do anything to prevent it. Establish your base quickly before CABAL can fortify his position.@END TRANSMISSION.@@First Objective: Insert the infected cyborg into the defensive outpost's network center.@@Second Objective: Destroy the cyborg manufacturing facility.@Third Objective: Destroy all remaining CABAL forces.	GDI科学家重写了一个Nod生化人的程序, 并植入了一种用于释放到CABAL通讯网络中的病毒. 你必须将这个生化人送入CABAL的防御前哨站, 病毒才能生效. CABAL已经得知这次行动, 会不择手段地阻止你. 在CABAL加固防御之前, 迅速建立你的基地. @通讯结束.@@目标一: 将感染病毒的生化人送入前哨站的网络中心. @@目标二: 摧毁生化人制造设施. @目标三: 消灭所有剩余的CABAL部队.
-GDI:	GDI：
-GDI: HURRY JAKE! THEY'RE RIGHT BEHIND YOU!	GDI: 快点, 杰克! 他们就在你后面!
-GDI: Hurry Jake! They're right behind you!	GDI: 快点, 杰克! 他们就在你后面!
-GDI: JAKE, IT'S A TRAP! GET TO THE AIRBASE!	GDI: 杰克, 这是个陷阱! 快去空军基地!
-GDI: Jake, it's a trap! Get to the airbase!	GDI: 杰克, 这是个陷阱! 快去空军基地!
-GDI: Jake, it's good to see...Hey! What are you doing?	GDI: 杰克, 很高兴看到...嘿! 你在干什么?
-GDI: Jake, the transport will take 30 minutes to arrive. Hold on!	GDI: 杰克, 运输机需要30分钟才能到达. 坚持住!
-GDI: Now watch the effectiveness against ground units.	GDI: 现在看看对付地面单位的效果
-GDI: Patrol to base! Nod troops in area! Abort tour!	GDI: 巡逻队返回基地! 发现Nod部队! 取消巡逻任务!
-GDI: The MM2 is equally deadly to air-based assaults.	GDI: 猛犸机甲对空中攻击同样致命
-GDI: The MM2 is quite effective against structures.	GDI: 猛犸机甲对建筑相当有效
-GDI: This concludes the Mammoth Mark II demonstration.	GDI: 猛犸机甲的演示到此结束
-GDI: We've lost the beacon. Extraction time will be delayed 15 minutes.	GDI: 我们失去了信标. 撤离时间将延迟15分钟
 GEMS	宝石
 GENERAL	将军
 GEOGRAPHIC AREA:	地理面积：
@@ -1797,14 +1520,12 @@ Gun Turret	炮塔
 Gunboat	炮艇
 HALL OF FAME	名人堂
 HAN'S AND GRETEL'S	汉斯与格蕾特之家
-HAND OF NOD	NOD之手
 HANGAR TURRET POWERING UP. STANDBY	机库炮塔正在充能，请待命
 HANOVER	汉诺威
 HARD	困难
 HARDER	更难
 HARDWARE FLOW CONTROL	硬件流控制
 HARPY	鸟身女妖
-HARVEST THE TIBERIUM TO THE NORTH.	采集北方的泰伯利亚
 HARVESTER	采矿车
 HARVESTER FOR YOUR TROUBLES.	
 HARVESTER TRUCE	采矿车休战
@@ -1845,34 +1566,23 @@ HOST SERIAL GAME	建立串口游戏
 HOVER MLRS	悬浮火箭车
 HOVERCRAFT	气垫船
 HOW ABOUT A BULLET	来颗子弹如何
-HUEY THE INFECTED CYBORG	被感染的生化人休伊
 HUGE MAP	大地图
 HUM-VEE	悍马车
-HUMANS INTO HIS CYBORG ARMY.	人类加入了他的赛博格军队
-HUMANS TO TURN THEM INTO CYBORGS.	把人类变成变种人
 HUNGARY	匈牙利
 HUNTER SEEKER	猎人导引头
 HUNTING LODGE	狩猎小屋
 Hall of Fame	名人堂
 Hamburgers $.99	汉堡 $.99
-Hammerfest base has been overrun by Nod troops. The Firestorm walls block direct approach, so another route must be found back into the complex. Using hover MLRS and waterways for access, find a way back to the GDI base and re-capture it. Once the base is back in GDI hands, destroy all Nod forces in the area.@@Objective One: Find a way back to the GDI base.@@Objective Two: Re-capture the base with engineers.@@Objective Three: Destroy all Nod forces in the area.	哈默菲斯特基地已被Nod部队攻占. 火焰风暴墙阻挡了正面通路, 必须另寻路径进入基地. 利用悬浮多管火箭发射车从水路进入, 设法返回GDI基地并重新夺回控制权. 一旦基地重归GDI之手, 消灭该区域内的所有Nod部队.@@目标一: 寻找返回GDI基地的路径.@@目标二: 用工程师重新夺回基地.@@目标三: 消灭该区域内的所有Nod部队.
 Han's and Gretel's	汉斯与格蕾特之家
-Hand Of Nod	NOD 之手
-Hand of NOD	NOD之手
-Hand of Nod	NOD之手
 Hangar turret powering up. Standby	机库炮塔正在充能，请待命
 Hard	困难
 Harder	更难
 Hardware Flow Control	硬件流控制
 Harpy	鸟身女妖
-Harvest the Tiberium to the north.	采集北方的泰伯利亚
 Harvester	采矿车
 Harvester Truce	采矿车休战
 Harvester.	采矿车。
 Hassan Soldier: Hold them here!	哈桑士兵: 把他们挡在这里!
-Hassan communicates to the Brotherhood through a nearby TV station.  With the Brotherhood in chaos, the opportunity to divide Hassan from his followers presents itself.  Capture the TV station and those once loyal to Kane's technology of peace will return to the fold.  And as for Hassan's pathetic guards -- crush them.	哈桑通过附近的电视台与兄弟会联系. 随着兄弟会陷入混乱, 哈桑与追随者之间也出现了隔阂. 占领电视台, 这样那些曾经热衷于凯恩科技的人就会重返正轨. 至于哈桑那些可怜的守卫... 把他们干掉!
-Hassan is determined to stop you at any cost. He has pursued us back to a small base near his HQ. We must fend off his assault and build a Tiberium Refinery so we have the means to strike back.@@Objective One: Get production online by building a Tiberium Refinery.@@Objective Two: Destroy all of Hassan's Elite Guard.	哈桑决心不惜一切代价阻止你. 他已经追击我们至其总部附近的一个小型基地. 我们必须抵挡住他的进攻, 并建造一座泰矿精炼厂, 以便具备反击的能力.@@目标一: 建造一座泰矿精炼厂以恢复生产. @@目标二: 消灭哈桑的所有精锐卫队.
-Hassan spreads his propaganda to the Brotherhood through a nearby TV station. With the Brotherhood in chaos, the opportunity to divide Hassan from his followers presents itself. Capture the TV station and those once loyal to Kane's technology of peace will return to the fold. And as for Hassan's pathetic guards - crush them.@@Objective One: Capture the TV station to the east.@@Objective Two: Destroy Hassan's Elite Guard.	哈桑正在通过附近的电视台向兄弟会传播他的思想. 如今兄弟会陷入混乱, 正是分裂哈桑与其追随者的好时机. 占领这座电视台, 那些曾忠于凯恩"和平科技"的人将重归麾下. 至于哈桑的那些可怜的卫兵 - 粉碎他们.@@目标一: 占领东边的电视台.@@目标二: 消灭哈桑的精锐卫队.
 Have you heard from our customers?	我们的客户有消息吗？
 Haystack	干草堆
 Haystacks	干草堆群
@@ -1900,7 +1610,6 @@ Hills:	山丘:
 Hind	雌鹿直升机
 Hmm. You may be right. Let's discuss	嗯，也许你是对的。我们找个
 Holding	待命
-Holy $#!+ its Nod! I have to warn the base.	见鬼! 是Nod! 我得去基地报告
 Hospital	医院
 Host Location	主机位置
 Host Rank:	房主排名:
@@ -1908,7 +1617,6 @@ Host Serial Game	建立串口游戏
 Hover MLRS	悬浮火箭车
 Hovercraft	气垫船
 How about a bullet	来颗子弹如何
-Huey the Infected Cyborg	被感染的生化人休伊
 Huge Map	大地图
 Hum-vee	悍马车
 Hunter Seeker	猎人导引头
@@ -1933,7 +1641,6 @@ ICE FLOE	冰川
 IGNORE	忽略
 IGNORE A USER	忽略一个用户
 IGNORE USER	忽略用户
-ILLEGAL DATA TRANSFER	NOD 12B: 非法数据传输
 IN THE LINE OF FIRE	火线之中
 IN TRANSITION	转型期
 INCOMING TRANSMISSION	收到来电
@@ -1959,7 +1666,6 @@ INTERIOR	室内
 INTERNET	互联网
 INTERNET GAME	互联网游戏
 INTERNET GAME CONTROLS	网络游戏控制
-INTO CYBORGS.	进入Cyborgs
 INTRO	开场
 INTRO & SNEAK PEEK	简介/先睹为快
 INTRO / SNEAK PEEK	简介/先睹为快
@@ -1981,7 +1687,6 @@ INVISIBLE YELLOW LIGHT POST	隐形黄色灯柱
 INVULNERABILITY DEVICE	无敌装置
 ION CANNON	离子炮
 ION CANNON UPLINK	离子炮上行
-ION STORMS	离子风暴
 IPX (LAN)	IPX(局域网)
 IPX (Lan)	IPX(局域网)
 IPX NOT AVAILABLE	IPX不可用
@@ -2002,17 +1707,10 @@ IVORY COAST	科特迪瓦
 Ice	冰面
 Ice Floe	冰川
 If all other players have connection times in the red then you have probably been	如果所有其他玩家的连接时间都是红色的, 那么有问题的很可能是你
-If the upcoming GDI attack on the missile sites is to succeed, C4 must be planted at all six power stations. The power grid is well protected, but the train should carry the demolition team and the mutants through the gates and past the guards. If Nod forces discover the demolition team and sound the alert, take out the power plants by any means available.@@Objective One: Plant C4 at the power plants.	为了GDI对导弹基地的进攻取得成功, 必须在全部六座发电站安装C4炸药. 电力网络防守严密, 不过火车应该能将爆破小组和变种人送入大门. 如果Nod部队发现了爆破小组并发出警报, 就无论一切手段摧毁这些发电站. @@目标一: 在发电站安放C4炸药.
-If your Tiberium Refinery is full, build Tiberium Silos to store the excess Tiberium.	如果你的泰矿精炼厂满了, 建造泰矿储存仓来储存多余的泰矿
 Ignore	忽略
 Ignore User	忽略用户
 Ignore a user	忽略一个用户
-Illegal Data Transfer	NOD 12B: 非法数据传输
-Impulse signatures emanating from Cairo suggest Kane will launch his world-altering missile within hours.  You must destroy the pyramid temple before he has the chance to launch.  There are no alternatives.	来自开罗的脉冲信号表明, 凯恩将在数小时内发射足以颠覆世界的导弹. 你必须在他发射导弹之前摧毁金字塔神殿, 我们别无选择.
-Impulses scanned from signatures emanating from Cairo suggest Kane will launch his world-altering missile within hours. You must destroy the Pyramid Temple before he has a chance to launch. There are no other strategies.@@Objective One: Clear the zone for MCV Dropship deployment.@@Objective Two: Destroy the ICBM launchers.@@Objective Three: Destroy the Pyramid Temple.@@Objective Four: Destroy all Nod forces.	从开罗发出的信号表明, 凯恩将在几小时内发射他那足以改变世界的导弹. 你必须在他发射之前摧毁金字塔神殿. 没有其他的策略.@@目标一: 为MCV的部署清理区域.@@目标二: 摧毁洲际弹道导弹发射器.@@目标三: 摧毁金字塔神殿.@@目标四: 摧毁所有Nod部队.
 In The Line Of Fire	火线之中
-In order for our ICBMs to shoot down the Philadelphia, they must be able to triangulate the station's position. Our spies have placed beacons at the optimal deployment locations. Once the launchers have been moved to the beacons, the station's fate is sealed and the Temple of Nod may be built. Move with all due haste. If the Philadelphia is able to complete three orbits, it will lock onto our position and destroy Kane's plans.@@Objective One: Deploy ICBM launchers at the three beacons.	为了让我们的洲际弹道导弹击落费城空间站, 必须能够三角定位该空间站的位置. 我们的间谍已在最佳位置放置了信标. 一旦我们的发射器在信标处就位, 空间站的命运就注定了, Nod神殿也将会建成. 务必迅速行动, 如果空间站锁定了我方位置, 凯恩的计划将会遭到致命打击.@@目标一: 在三个信标处部署洲际弹道导弹发射器.
-In this sector lies a Nod base overrun with tiberium-based lifeforms.  Find the base, reactivate it, and use the tiberium life to fill our missiles.  When you have enough of the tiberium substance, launch the missile against the GDI base and destroy it.	在这个区域, 有一个泰伯生命体泛滥的Nod基地. 找到基地并重新激活它, 用泰伯生命体充能我们的导弹. 当你有足够的泰矿物质时, 向GDI基地发射导弹并摧毁它.
 Incoming!	来袭！
 Incompatable scenario file detected. The scenario may be corrupt.	检测到不兼容的场景文件. 场景可能已损坏.
 Incompatible scenario file detected. The scenario may be corrupt.	检测到不兼容的任务文件，文件可能已损坏。
@@ -2062,12 +1760,8 @@ Invisible Yellow Light Post	隐形黄色灯柱
 Invulnerability Device	无敌装置
 Ion Cannon	离子炮
 Ion Cannon Uplink	离子炮上行
-Ion Storms	离子风暴
 Iron Curtain	铁幕
 Iron Fist	铁拳
-It is highly probable that the Brotherhood will attempt to remove technology from the crash site and store it at the technology center.  Locate and secure the crash site, then capture the technology center.	兄弟会极有可能试图从坠机现场提取技术并将其存储在技术中心. 找到并保护坠机现场, 然后占领Nod技术中心.
-It is imperative that you prevent the train carrying the crystals from reaching the Nod base. Recent ice melts in the region have washed out the only train bridge. However, Nod engineers are on their way to repair it, so you must move quickly. If you can get to the train before the bridge is repaired, we can recover the crystals with little trouble. Otherwise, we will have to assault the Nod base to reclaim the crystals. Remember, to stop the train, you must destroy the locomotive, not the cars, but the cargo car holds the crystals.@@Objective One: Locate the train and destroy the locomotive before Nod engineers repair the bridge. The cargo car holds the crystals.@@Objective Two: If the bridge is repaired and the train successfully reaches the Nod base, then you must locate and destroy this base to recover the crystals.	你必须阻止运载水晶的火车到达Nod基地. 最近该地区的冰融化冲毁了唯一的火车桥. 然而, Nod的工程师正在修理它的路上, 所以你必须迅速行动. 如果你能在桥修好之前找到火车, 我们就能轻而易举地取回水晶. 否则, 我们就得攻击Nod基地夺回水晶. 记住, 要让火车停下来, 你必须摧毁火车头, 不是车厢, 特别是装有水晶的车厢.@@目标一: 在Nod工程师修理桥梁之前摧毁火车头.@@目标二: 如果桥被修复并且火车成功到达Nod基地, 那么你必须摧毁这个基地来夺回水晶.
-It is imperative that you prevent the train from reaching the Nod base.  Remember, destroying the locomotive will immediately stop the train.  Recent ice melts in the region have disabled the only train bridge.  You must move quickly as Nod engineers are on their way to repair it.  The crystals can be recovered easily if you get to the train before Nod can repair the bridge.  Otherwise, we will need to attack the base in order to reclaim the crystals.	你必须阻止火车到达Nod基地. 记住, 摧毁火车头会使火车立即停止. 该地区融化的冰瘫痪了唯一的火车桥. 你必须快速行动, 因为Nod的工程师正在修理它的路上. 如果你在Nod修好桥之前到达火车, 就能轻松抢走水晶. 否则, 我们就得进攻Nod基地夺回水晶.
 JAKE MCNEIL	杰克·麦克尼尔
 JANUARY	一月
 JEBEDIAH SMITH?	
@@ -2075,7 +1769,6 @@ JELGAVA	叶尔加瓦
 JOE	乔
 JOIN	加入
 JOIN BATTLE CLAN	加入BattleClan
-JOIN GDI: WE SAVE LIVES.	加入GDI: 我们拯救生命.
 JOIN NETWORK GAME	加入联机游戏
 JOIN SERIAL GAME	加入串口游戏
 JOIN US!	加入我们!
@@ -2087,13 +1780,11 @@ JUMPJET INFANTRY	喷气飞行兵
 JUNE	六月
 JUST DO IT!	放手一搏！
 Jake McNeil	杰克·麦克尼尔
-Jake McNeil, brother of one of GDI's commanders, will be leading an inspection tour to a small GDI outpost in this area. His knowledge of GDI activities could be of great benefit to Nod's cause. Capture the GDI outpost with engineers, then disguise the base as GDI's and wait for Jake to make his inspection. When the signal is given, use the Toxin soldiers provided to "persuade" Jake to join Nod's forces. Once he is under our influence, EVAC him at the designated site.@@@Be very careful not to alert GDI until we are ready to strike. If they detect Nod forces in the area, they will surely try to evacuate Jake. If GDI is alerted, be sure to get to Jake before he can leave the area.@@Objective One: Capture the GDI outpost.@@Objective Two: Capture Jake.@@Objective Three: EVAC Jake at the specified location.	杰克·麦克尼尔是GDI一名指挥官的兄弟, 他将带领一支巡查队伍前往GDI在这个地区的一个小前哨. 他对GDI的了解对Nod的事业大有裨益. 用工程师占领GDI的前哨, 然后把基地伪装成GDI的基地, 等待杰克到来. 当信号发出时, 使用毒素步兵来"说服"杰克加入Nod部队. 一旦他被我们"说服", 就把他撤离到指定地点.@@@在我们准备好之前, 要小心不要惊扰GDI. 如果他们发现这是陷阱, 肯定会设法撤离杰克, 如果变成这样, 一定要在杰克逃跑之前抓住他.@@目标一: 占领GDI前哨.@@目标二: 抓住杰克·麦克尼尔.@@目标三: 在指定地点撤离杰克.
 January	一月
 Jebediah Smith?	
 Joe	乔
 Join	加入
 Join Battle Clan	加入BattleClan
-Join GDI: We save lives.	加入GDI: 我们拯救生命.
 Join Network Game	加入联机游戏
 Join Serial Game	加入串口游戏
 Join us!	加入我们!
@@ -2106,7 +1797,6 @@ June	六月
 Just Do It!	放手一搏！
 KAFIA-KINGI	卡菲亚金吉
 KAREN	凯伦
-KASPM'S TIBERIUM WARHOUSE	卡斯姆的泰矿仓库
 KEEP THE BRIDGE INTACT.	保持桥梁完好。
 KEEP THE CHRONOSPHERE ON-LINE	让超时空传送仪保持工作状态
 KEETMANSHOOP	基特曼斯胡普
@@ -2121,15 +1811,9 @@ KILL THE ENEMY SPY	杀死敌人的间谍
 KILLS	击杀
 KILLS:	击杀:
 KINSHASA	金沙萨
-KODIAK CRASH	科迪亚克坠机现场
-KODIAK DESTROYED!	科迪亚克被摧毁!
-KODIAK IN CRITICAL CONDITION!	科迪亚克情况危急!
-KODIAK UNDER ATTACK!	科迪亚克遭到攻击!
 KOSYGIN KILLED	科西金被杀
 KOULA-MOUTOU	库拉穆图
-Kane's vision is at hand.  Unfortunately GDI's orbital station, the Philadelphia, can stop the missile that will take us into the future.   We must destroy the Philadelphia at all costs!  The Philadelphia will require three orbits over this sector before it can locate our missile.  You must get three ICBM launchers into position before the Philadelphia's final orbit is complete.  With the ICBMs in place, we can bring GDI's command station down.  All this remains contingent, of course, on McNeil's helpfulness.  You must pretend to pursue him back towards the GDI base.  They will open the perimeter to let him in.  Once he is in, he will deactivate the perimeter shortly thereafter.	凯恩的愿景就在眼前了. 不幸的是, GDI的费城空间站可以拦截我们的导弹. 我们必须不惜一切代价摧毁空间站! 这座空间站需要在这个区域上空飞行至少三圈, 而在空间站到达最终轨道之前, 你必须将三个导弹发射器就位. 有了洲际弹道导弹, 我们就可以摧毁GDI的指挥中心. 当然, 这一切都取决于麦克尼尔的配合. 你需要假装追击他, 促使GDI让他进入基地. 一旦他成功潜入, 很快就会打开大门放我们进去.
 Karen	凯伦
-Kaspm's Tiberium Warhouse	卡斯姆的泰矿仓库
 Keep the Chronosphere on-line	让超时空传送仪保持工作状态
 Keep the bridge intact.	保持桥梁完好。
 Kennel	犬舍
@@ -2142,10 +1826,6 @@ Kill Limit	击杀限制
 Kill the enemy spy	杀死敌人的间谍
 Kills	击杀
 Kills:	击杀:
-Kodiak Crash	科迪亚克坠机现场
-Kodiak destroyed!	科迪亚克被摧毁!
-Kodiak in critical condition!	科迪亚克情况危急!
-Kodiak under attack!	科迪亚克遭到攻击!
 Kosygin has indicated that this is the sight of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed yet. Take the facility off-line and then destroy any atomic weapons that exist.	柯西金指出，这里就是斯大林主要原子武器\n工厂的所在地。接近苏军基地时务必万分谨慎\n——我们不知道是否已有原子弹处于待发状态。\n先让设施瘫痪，再摧毁其中所有核武器。
 Kosygin has indicated that this is the site\rof Stalin's main atomic weapons plant.\rUse extreme care in approaching the\rSoviet base -- we don't know if any\ratomic bombs are armed yet. Take the\rfacility off-line and then destroy any\ratomic weapons that exist.	科西金透露这一地区是敌方最主要的\r核武器制造工厂，接近敌人的基地必须非常小\r心，因为还不知道敌人的核武器是否已经瞄准\r什么目标。切断敌人的能源供应，然后消灭敌\r人的核武器设施。
 Kosygin killed	科西金被杀
@@ -2159,7 +1839,6 @@ LANDCOM 16 HQS.\rTOP SECRET.\rTO: FIELD COMMANDER A9\r\rINTELLIGENCE RECON SHOWS
 LANDCOM 16 HQS.\rTOP SECRET.\rTO: FIELD COMMANDER A9\r\rINTERCEPTION OF SOVIET COMMUNIQUE\rINDICATES THEIR IRON CURTAIN\rRESEARCH WAS SET BACK BY\rESPIONAGE. EXCELLENT WORK,\rCOMMANDER!\r\rCOMMUNIQUE WAS TRACED BACK TO\rSECRET SOVIET BASE IN BORNHOLM.\rINVESTIGATE POSSIBLE CONNECTION\rWITH IRON CURTAIN RESEARCH.\rCAPTURE RADAR CENTER AND DESTROY\rSUB PRODUCTION CAPABILITY.\r\rCONFIRMATION CODE 1138.\r\rTRANSMISSION ENDS.	16号文件最高机密至：\rA9军团\r\r刚刚截获的情报表明敌军的“特种装甲生\r成器”研究正在进行，性能非常优秀！并\r且在BORNHOLM的敌军秘密基地同\r“铁幕”研究有密切联系。占\r领敌人的雷达中心,然后消灭敌人的陆上潜\r水艇制造工厂。\r\r密码1138，\r传输完毕　。
 LARGE	大
 LARGE MAP	大地图
-LARGE TIBERIUM	大的泰伯利亚
 LASER	激光塔
 LASER FENCE POST	激光护栏
 LASER FENCE SECTION	激光围栏组
@@ -2220,13 +1899,11 @@ Ladder Rank of Host	房主排名
 Ladder:	阶梯:
 Large	大
 Large Map	大地图
-Large Tiberium	大的泰伯利亚
 Laser	激光塔
 Laser Fence Post	激光护栏
 Laser Fence Section	激光围栏组
 Laser Turrets! RUN FOR IT!	激光炮塔! 离它远点!
 Launcher destroyed.	已摧毁发射器.
-Lead the Tiberium life forms to the GDI/civilian occupied area.	把泰矿生命体带到GDI/平民占领区
 Leary Traveller Inn	利瑞旅行者旅馆
 Leave	离开
 Lifeforms	生命体
@@ -2279,7 +1956,6 @@ MANY	许多
 MANY CITIES	许多城市
 MANY CLIFFS	许多悬崖
 MANY HILLS	许多山丘
-MANY TIBERIUM FIELDS	许多泰矿
 MAO	马奥
 MAP	地图
 MAP ERROR!	地图错误!
@@ -2321,7 +1997,6 @@ MILITARY RESISTANCE:	抵抗能力：
 MILITARY STRENGTH:	军事实力：
 MIN	最小
 MINE LAYER	布雷车
-MINE POWER GRID	GDI 09C: 摧毁矿场电网
 MINIGUNNER	机枪兵
 MINSK	明斯克
 MISSILE LAUNCHER	导弹发射器
@@ -2378,18 +2053,6 @@ MUSIC	音乐
 MUSIC FACTORY	音乐工厂
 MUSIC VOLUME	音乐音量:
 MUSIC VOLUME:	音乐音量:
-MUTANT	变种人
-MUTANT GUARD: IT'S BUGGED... DESTROY IT NOW!	变种人守卫: 它被窃听了...赶快毁了它!
-MUTANT GUARD: OKAY, LOOKS GOOD.  HEAD ON IN.	变种人守卫:好的, 看起来不错.头朝里
-MUTANT GUN TURRET	变种人碉堡
-MUTANT HEADQUARTERS	突变人总部
-MUTANT HIJACKER	变种人强盗
-MUTANT SERGEANT	变种人中士
-MUTANT SOLDIER	变种人战士
-MUTANT VERMIN DETECTED.	发现变种害虫
-MUTANT: UNDERSTOOD BLUNT!  TAKE THIS	变种人:明白直率!尝尝这个
-MUTANT: WE'VE GOT YOU NOW NOD SCUM!	变种人:我们抓到你了, 蠢货!
-MUTANTS: OKAY, GO NOW.	变种人: 好了, 走吧
 MUTATED	突变的
 MUTATED VEINHOLE TREE	突变静脉树
 MY AI IS BETTER THAN YOUR	我的 AI 比你的强
@@ -2403,7 +2066,6 @@ Many	许多
 Many Cities	许多城市
 Many Cliffs	许多悬崖
 Many Hills	许多山丘
-Many Tiberium Fields	许多泰矿
 Map	地图
 Map Error!	地图错误!
 Map Height:	地图高度:
@@ -2436,7 +2098,6 @@ Miele Manor	米勒的庄园
 Mig Attack Plane	米格攻击机
 Min	最小
 Mine Layer	布雷车
-Mine Power Grid	GDI 09C: 摧毁矿场电网
 Minigunner	机枪兵
 Missile Launcher	导弹发射器
 Missile Silo	导弹发射井
@@ -2490,25 +2151,6 @@ Music Factory	音乐工厂
 Music Volume	音乐音量:
 Music Volume:	音乐音量:
 Music volume:	音乐音量:
-Mutant	变种人
-Mutant Guard: Halt, and prepare for vehicle inspection!	变种人守卫:停车, 准备车辆检查!
-Mutant Guard: It's bugged... Destroy it now!	变种人守卫: 它被窃听了...赶快毁了它!
-Mutant Guard: Okay, looks good.  Head on in.	变种人守卫:好的, 看起来不错.头朝里
-Mutant Gun Turret	变种人碉堡
-Mutant Headquarters	突变人总部
-Mutant Hijacker	变种人强盗
-Mutant Sergeant	变种人中士
-Mutant Soldier	变种人战士
-Mutant vermin detected.	发现变种害虫
-Mutant: Understood Blunt!  Take this	变种人:明白直率!尝尝这个
-Mutant: We've got you now Nod scum!	变种人:我们抓到你了, 蠢货!
-Mutants: Damn, their base has been cloaked. We must wait for them to uncloak it.	变种人: 该死, 他们的基地隐形了, 我们得等他们漏出来
-Mutants: Hold a moment, while their fighters pass by.	变种人: 等一下, 有敌人经过
-Mutants: Liars! GDI is trying to help us! You will die for this!	变种人: 骗子! GDI是为了帮助我们! 你会为此付出代价!
-Mutants: Okay, Go now.	变种人: 好了, 走吧
-Mutants: The charges are placed. We can get the laser wall down in 30 minutes.	变种人: 炸药已安放. 我们能在30分钟内拆掉激光墙
-Mutants: The production facility has been located. Send in the reinforcements and let's finish this.	变种人: 生产设备已经找到了. 派援军来, 让我们结束这一切
-Mutants: The wall is down - you are clear to attack!	变种人: 激光墙已拆除, 你可以发动攻击了!
 Mutated	突变的
 Mutated Veinhole Tree	突变静脉树
 My AI is better than your	我的 AI 比你的强
@@ -2553,47 +2195,6 @@ NO REGISTERED MODEM	未注册调制解调器
 NO SAVED GAMES AVAILABLE.	没有可用存档。
 NO SOUND CARD DETECTED	没有检测到声卡
 NO STARTING BASES	无起始基地
-NOD	诺德兄弟会
-NOD 01:OPERATION REBOOT	NOD 01: 操作重新启动
-NOD 01:Operation Reboot	NOD 01: 操作重新启动
-NOD 02:SEEDS OF DESTRUCTION	NOD 02: 毁灭的种子
-NOD 02:Seeds of Destruction	NOD 02: 毁灭的种子
-NOD 03:Tratos’ Final Act	NOD 03: 特拉托斯的终幕
-NOD 04:MUTANT EXTERMINATION	NOD 04: 变种人灭绝
-NOD 04:Mutant Extermination	NOD 04: 变种人灭绝
-NOD 05:ESCAPE FROM CABAL	NOD 05: 逃离CABAL
-NOD 05:Escape from CABAL	NOD 05: 逃离CABAL
-NOD 06: THE NEEDS OF THE MANY!	NOD 06: 许多人的需求!
-NOD 06: The Needs of the Many!	NOD 06: 许多人的需求!
-NOD 07: DETERMINED RETRIBUTION	NOD 07: 坚决的惩罚
-NOD 07: Determined Retribution	NOD 07: 坚决的惩罚
-NOD 08: HARVESTER HUNTING	NOD 08: 收割者猎人
-NOD 08: Harvester Hunting	NOD 08: 收割者猎人
-NOD 09:CORE OF THE PROBLEM	NOD 09: 问题的核心
-NOD 09:Core of the Problem	NOD 09: 问题的核心
-NOD BARRACKS	NOD兵营
-NOD BUGGY	诺德越野车
-NOD Barracks	NOD兵营
-NOD GENERAL: FORGET THE CIVILIANS, THEY ARE	Nod将军: 忘掉平民吧, 他们就是
-NOD GENERAL: WELL DONE, COMMANDER.  GDI COMMAND	Nod将军:干得好, 司令.GDI命令
-NOD HUNTER-SEEKER	猎人导引头
-NOD MONTAUK	蒙托克
-NOD Montauk	蒙托克
-NOD POWER PLANT	发电厂
-NOD PROGRESSION	诺德战线推进
-NOD PYRAMID	NOD 金字塔
-NOD Power Plant	发电厂
-NOD Pyramid	NOD 金字塔
-NOD RADAR	雷达
-NOD Radar	雷达
-NOD SOLDIER: LET'S GET THOSE HARVESTERS!	Nod士兵: 我们去找那些矿车!
-NOD SOLDIER: THIS SHOULD BE EASY ENOUGH.	Nod士兵:这应该很容易
-NOD SPY	线人
-NOD TECH CENTER	技术中心
-NOD Tech Center	技术中心
-NOD WALL	围墙
-NOD WAR FACTORY	战争工厂
-NOD:	诺德：
 NONE	无
 NORMAL	正常
 NORMAL ENGINEERS	普通工程师
@@ -2610,7 +2211,6 @@ NUMBER:	数量:
 NUMEROUS CITIES	许多城市
 NUMEROUS CLIFFS	大量悬崖
 NUMEROUS HILLS	许多山丘
-NUMEROUS TIBERIUM FIELDS	大量泰矿
 Name	名称
 Name:	名称:
 Narrow Map	缩小地图
@@ -2628,7 +2228,6 @@ New Chat	新聊天
 New Game	新游戏
 New Missions	新任务
 New Objective: Get Ghost Stalker onto the train. Ghost must not die!	新目标: 让幽灵行者登上火车. 记住, 他不能死!
-New secondary objective: Destroy primary AND secondary Nod bases.	新次要目标: 摧毁Nod的主基地和次基地
 Next >	继续 >
 Next Object	下一个对象
 Nickname:	昵称:
@@ -2647,37 +2246,6 @@ No files available	没有可用文件
 No preview available.	没有可用的预览.
 No registered modem	未注册调制解调器
 No saved games available.	没有可用存档。
-Nod Buggy	诺德越野车
-Nod General: Commander, GDI command has requested	指挥官, GDI命令已请求
-Nod General: Forget the Civilians, they are	Nod将军: 忘掉平民吧, 他们就是
-Nod General: Well done, Commander.  GDI Command	Nod将军:干得好, 司令.GDI命令
-Nod General: Well done, Commander.  Reinforcements	Nod将军:干得好, 司令.增援部队
-Nod Hunter-Seeker	猎人导引头
-Nod ICBMs detected. To stop them, DESTROY the launchers.	探测到Nod洲际弹道导弹. 摧毁导弹发射器以阻止他们
-Nod Soldier: Let's get those harvesters!	Nod士兵: 我们去找那些矿车!
-Nod Soldier: This should be easy enough.	Nod士兵:这应该很容易
-Nod Spy	线人
-Nod Wall	围墙
-Nod War Factory	战争工厂
-Nod base is heavily guarded by lasers. Suggestion: destroying power plants to west may cause overload.	Nod基地受到激光炮塔的严密保护. 建议: 摧毁西面的发电厂可使其电力超载
-Nod forces were recently forced out of this area. However, spies report that the Nod bio-toxin facility has not yet been destroyed by GDI troops. The Cyborg Commando and his team should be able to slip through the main GDI force and recover two tankers full of bio-toxin - provided we act quickly.@@Objective One: Locate the bio-toxin trucks.@@Objective Two: Escort the trucks to the checkpoint east of the base.	Nod部队最近被迫撤出这个地区. 然而, 间谍报告称, Nod生物毒素设施尚未被GDI部队摧毁. 只要我们迅速采取行动, 生化尖兵应该能够穿过GDI部队, 回收两辆装满生物毒素的卡车.@@目标一: 定位生物毒素运输车.@@目标二:护送卡车前往基地以东的检查站.
-Nod has positioned a supply base in the area near a civilian train station. We can use the train and supplies to infiltrate the larger Nod base to the east. Avoiding patrols where possible and destroy all the Nod structures in the area. Once the area is secure, capture the train station for our use. DO NOT destroy the station or the train, as they are vital to our plans. Engineers and other reinforcements are available, but not unlimited - do not waste them.@@Objective One: Destroy all Nod structures.@@Objective Two: Capture the train station.	Nod在民用火车站附近的地区建立了一个补给基地. 我们可以利用火车渗透到东部更大的Nod基地. 尽可能避免与巡逻队接触, 并摧毁该地区的所有Nod建筑. 一旦该地区安全, 占领火车站供我们使用. 不要破坏车站或火车,  因为它们对我们的计划至关重要. 工程师和其他增援部队是可用的, 但不是无限的 - 不要浪费.@@目标一: 摧毁所有Nod建筑.@@目标二: 占领火车站.
-Nod has taken over much of our Hammerfest base in their search for the disrupter. Nod has reactivated the perimeter to prevent GDI from attacking.  Water assault remains your only option.  Find the Firestorm Defense structure generating the perimeter and deactivate it.  Only then can reinforcements arrive.  Proceed to destroy Nod's primary base, and prevent them from attacking again.	Nod为了寻找声波坦克, 夺取了我们哈默菲斯特基地的大部分. Nod已经重新激活了防线, 以防止GDI攻击. 从水上进攻仍然是你唯一的选择, 找到周边的"火焰风暴"防御建筑并将其关闭. 只有这样, 增援部队才能到达. 摧毁Nod的主要基地, 防止他们再次进攻.
-Nod is experimenting on mutant survivors at a facility in this sector. Among them is Tratos, leader of the mutants. Using Umagon's strike team, rescue Tratos from imprisonment and EVAC him at the specified site. Once complete, move in with GDI forces and destroy the Nod base and the prison test facility.@@Objective One: Rescue Tratos from prison.@@Objective Two: EVAC Tratos at specified site.@@Objective Three: Destroy the Nod base and test facility.	Nod正在该地区的一个设施对变种人存者进行实验. 其中包括变种人的领袖特拉托斯. 使用乌玛贡的突击队, 将特拉托斯从医院中救出, 并在指定地点将其撤离. 完成后, 与GDI部队一起行动, 摧毁Nod基地和相关设施.@@目标一: 从医院中营救特拉托斯.@@目标二: 在指定地点撤离特拉托斯.@@目标三: 摧毁Nod基地和相关设施.
-Nod's main chemical missile plant is located in this area. It is responsible for the large amount of Tiberium poisoning and accelerated mutations of wildlife in the surrounding areas. Destroying this facility will prevent Nod from furthering the acceleration of Tiberium poisoning on the planet.@@Objective One: Destroy Nod's missile silos.@@Objective Two: Destroy all Nod forces.	Nod的主要化学导弹工厂就在这个地区. 该工厂是周边地区大量泰伯利亚污染和野生动植物加速变异的根源. 摧毁这个设施将阻止Nod进一步加剧泰伯利亚对地球的污染.@@目标一: 摧毁Nod的导弹发射井.@@目标二: 摧毁所有Nod部队.
-Nod:  We can use these old units to our advantage.  Rerouting their control to you in 3,	Nod: 我们可以利用这些老东西. 正在将它们的控制权转给你，3秒后完成
-Nod: All sensor arrays are down. Full area map generation dowloading now.	Nod: 所有传感器阵列已瘫痪. 正在下载完整区域地图
-Nod: CABAL forces are attacking! Evacuate the base!	Nod:CABAL部队正在进攻!撤离基地!
-Nod: Commander, you have been provided with a direct satellite uplink for this mission.	Nod: 指挥官, 本次任务已为你配备了直接的卫星上行链路
-Nod: Look to your radar now and you will see the three locations of the mobile sensor arrays.	Nod: 现在看看你的雷达, 你会看到三个移动传感器阵列的位置
-Nod: Umagon has been detected in the northeast quadrant.	Nod: 在东北方发现乌玛贡
-Nod: Umagon has escaped. Your mission has failed.	Nod: 乌玛贡已逃脱.你的任务失败了
-Nod: Umagon has reached the GDI base and is moving to board the train leaving this region.	Nod: 乌玛贡已到达GDI基地, 准备登上离开该地区的火车
-Nod: Umagon is moving to board the northern train which leaves the region. Her escape is imminent.	Nod: 乌玛贡正准备登上北方的火车, 她要逃走了
-Nod: Umagon's dropship transport has arrived and she is moving to board the southern train.	Nod: 乌玛贡的运输机已抵达, 她正准备登上南方的火车
-Nod: Umagon's dropship transport has been located and will arrive in 10 minutes.	Nod: 乌玛贡的运输机将在10分钟后抵达
-Nod: Umagon's dropship transport will arrive in 1 minute.	Nod: 乌玛贡的运输机将在1分钟后抵达
-Nod: Umagon's dropship transport will arrive in 5 minutes.	Nod: 乌玛贡的运输机将在5分钟后抵达
 None	无
 Normal	正常
 Normal Engineers	普通工程师
@@ -2699,75 +2267,41 @@ Number:	数量:
 Numerous Cities	许多城市
 Numerous Cliffs	大量悬崖
 Numerous Hills	许多山丘
-Numerous Tiberium Fields	大量泰矿
 O.K.! YOU'RE CLEAR TO ENTER.	好的! 你可以进去了
 O.K.! You're clear to enter.	好的! 你可以进去了
-OBELISK GUARD TOWER	方尖塔
-OBELISK OF DARKNESS	黑暗方尖碑
-OBELISK OF LIGHT	光明方尖碑
 OBJECTIVE 1 COMPLETE	目标一完成
 OBJECTIVE 1 COMPLETE.	目标一完成
-OBJECTIVE 1: DESTROY ALL NOD STRUCTURES.	目标一: 摧毁所有Nod建筑
 OBJECTIVE 1: DESTROY ALL THE CHEMICAL TANKS.	目标一: 摧毁所有的化学储罐
-OBJECTIVE 1: DESTROY NOD MISSILE COMPLEX.	目标一: 摧毁Nod导弹阵列
 OBJECTIVE 1: DESTROY THE SUPPLY BASE.	目标一: 摧毁补给基地
 OBJECTIVE 1: ESTABLISH A BASE.	目标一: 建立基地
 OBJECTIVE 1: FIND AND RESCUE OXANNA.	目标一: 找到并营救奥克斯安娜
-OBJECTIVE 1: LOCATE AND FREE THE MUTANTS.	目标一: 定位并释放突变体
 OBJECTIVE 1: LOCATE AND SECURE THE CRASH SITE.	目标一: 定位并保护坠机现场
-OBJECTIVE 1: LOCATE THE OLD TEMPLE OF NOD.	目标一: 找到Nod的旧神殿
 OBJECTIVE 1: LOCATE THE TOXIN TRUCKS.	目标一: 找到毒素卡车
-OBJECTIVE 1: PROTECT THE KODIAK AT ALL COSTS.	目标一: 不惜一切代价保护科迪亚克
 OBJECTIVE 2 COMPLETE	任务2完成
 OBJECTIVE 2 COMPLETE.	目标二完成
-OBJECTIVE 2: BUILD THE TEMPLE OF NOD.	目标二: 建造Nod神殿
-OBJECTIVE 2: CAPTURE NOD TECHNOLOGY CENTER.	目标二: 占领Nod技术中心
 OBJECTIVE 2: CAPTURE VEGA'S PYRAMID.	目标二: 占领维加的金字塔
 OBJECTIVE 2: COMMANDEER A TRANSPORT TO ESCAPE.	目标二: 抢占一辆运输车以逃离
-OBJECTIVE 2: DESTROY ALL FIVE NOD SAM SITES.	目标二: 摧毁所有防空导弹发射台
-OBJECTIVE 2: DESTROY ALL NOD FORCES.	目标二: 摧毁所有Nod部队
 OBJECTIVE 2: DESTROY HASSAN'S ELITE GUARD BASE.	目标二: 摧毁哈桑的精英卫队基地
-OBJECTIVE 2: DESTROY THE GDI BASE.	目标二: 摧毁GDI基地
-OBJECTIVE 2: DESTROY THE NOD BASE.	目标二: 摧毁Nod基地
 OBJECTIVE 2: EVACUATE THE CHAMELEON SPY.	目标二: 撤离变色龙间谍
-OBJECTIVE 2: EVACUATE THE MUTANTS.	目标二: 撤离变种人
-OBJECTIVE 2: REMOVE THE GDI TRESPASSERS.	目的二: 清除GDI入侵者
 OBJECTIVE 2: RETRIEVE THE CARGO FROM THE TRAIN.	目标二: 从火车上取回货物
 OBJECTIVE 3 COMPLETE	目标三完成
-OBJECTIVE 3: DESTROY ALL NOD FORCES IN THE AREA.	目标三: 摧毁该地区的所有Nod部队
-OBJECTIVE 3: DESTROY ALL NOD FORCES.	目标三: 摧毁所有Nod部队
 OBJECTIVE 4: DESTROY THE RESEARCH FACILITY.	目标四: 摧毁研究设施
 OBJECTIVE FAILED.  STAVROS HAS ESCAPED.	任务失败，斯塔夫罗斯已经逃脱。
 OBJECTIVE FOUR: DESTROY THE RESEARCH FACILITY.	目标四: 摧毁研究设施
 OBJECTIVE ONE COMPLETE.	目标一完成
-OBJECTIVE ONE: DESTROY ALL NOD STRUCTURES.	目标一: 摧毁所有Nod建筑
 OBJECTIVE ONE: DESTROY ALL THE CHEMICAL TANKS.	目标一: 摧毁所有毒素罐
-OBJECTIVE ONE: DESTROY NOD MISSILE COMPLEX.	目标一: 摧毁Nod导弹基地
 OBJECTIVE ONE: DESTROY THE SUPPLY BASE.	目标一: 摧毁补给基地
 OBJECTIVE ONE: ESTABLISH A BASE.	目标一: 建立基地
 OBJECTIVE ONE: FIND AND RESCUE OXANNA.	目标一: 找到并营救奥克斯安娜
-OBJECTIVE ONE: LOCATE AND FREE THE MUTANTS.	目标一: 找到并释放变种人
 OBJECTIVE ONE: LOCATE AND SECURE THE CRASH SITE.	目标一: 找到并保护坠机现场
-OBJECTIVE ONE: LOCATE THE OLD TEMPLE OF NOD.	目标一: 寻找Nod神庙
 OBJECTIVE ONE: LOCATE THE TOXIN TRUCKS.	目标一: 找到运送毒素的卡车
-OBJECTIVE ONE: PROTECT THE KODIAK AT ALL COSTS.	目标一: 不惜一切代价保护科迪亚克
 OBJECTIVE REACHED: CIVILIANS EVACUATED.	目标达成: 撤离平民
-OBJECTIVE REACHED: MUTANTS FREED.	目标达成: 释放变种人
 OBJECTIVE REACHED: SITE SECURE	目标达成: 清除发射台
 OBJECTIVE REACHED: TECHNOLOGY CENTER CAPTURED.	目标达成: 占领技术中心
-OBJECTIVE THREE: DESTROY ALL NOD FORCES.	目标三: 摧毁所有Nod部队
 OBJECTIVE TWO COMPLETE.	目标二已完成
-OBJECTIVE TWO: BUILD THE TEMPLE OF NOD.	目标二: 建造Nod神殿
-OBJECTIVE TWO: CAPTURE NOD TECHNOLOGY CENTER.	目标二: 捕捉结节技术中心
 OBJECTIVE TWO: CAPTURE VEGA'S PYRAMID.	目标二: 占领维加的金字塔
 OBJECTIVE TWO: COMMANDEER A TRANSPORT TO ESCAPE.	目标二: 征用运输工具撤离
-OBJECTIVE TWO: DESTROY ALL FIVE NOD SAM SITES.	目标二: 摧毁所有五个防空导弹基地.
-OBJECTIVE TWO: DESTROY ALL NOD FORCES.	目标二: 摧毁所有Nod部队
-OBJECTIVE TWO: DESTROY THE GDI BASE.	目标二: 摧毁GDI基地
-OBJECTIVE TWO: DESTROY THE NOD BASE.	目标二: 摧毁Nod基地
 OBJECTIVE TWO: EVACUATE THE CHAMELEON SPY.	目标二: 撤离变色龙间谍
-OBJECTIVE TWO: EVACUATE THE MUTANTS.	目标二: 撤离变种人
-OBJECTIVE TWO: REMOVE THE GDI TRESPASSERS.	目的二: 清除GDI侵入物
 OBSERVATION TOWER	观测塔
 OBSOLETE SAVED GAME.	存档版本过旧。
 OCTOBER	十月
@@ -2824,132 +2358,67 @@ OTHER SYSTEM NOT RESPONDING!	其他系统没有响应!
 OUM HADJER	乌姆哈杰尔
 OVERWRITE EXISTING SAVE GAME?	覆盖已保存的游戏?
 OXANNA	奥克斯安娜
-OXANNA IS BEING MOVED TO THE MAIN GDI BASE.	奥克斯安娜正在被转移到GDI的主要基地
 OXANNA LOCATED.	已找到奥克斯安娜
-Obelisk Guard Tower	方尖塔
-Obelisk of Darkness	黑暗方尖碑
-Obelisk of Light	光明方尖碑
 Objective %d Complete	任务 %d 完成
 Objective 1 Complete	目标一完成
 Objective 1 complete.	目标一完成
-Objective 1: Build a Tiberium Refinery and begin harvesting the Tiberium to the southeast.	目标一: 建造一座泰矿精炼厂, 并开始在东南方开采泰矿
 Objective 1: Capture Hassan's T.V. station to the east.	目标一: 占领东部哈桑的电视台
-Objective 1: Capture the GDI base before McNeil arrives.	目标一: 在麦克尼尔到达之前占领GDI基地
-Objective 1: Capture the remaining GDI structures within this base to build a force to capture Tratos.	目标一: 占领这个基地内剩余的GDI建筑, 并建立一支部队来抓捕特拉托斯
-Objective 1: Contact the mutants - try searching near the local hospital.	目标一: 与变种人取得联系 - 尝试在当地医院附近搜索
 Objective 1: Deploy the ICBM launchers near the beacons.	目标一: 在信标附近部署洲际弹道导弹发射器
-Objective 1: Destroy Nod missile complex.	目标一: 摧毁Nod导弹阵列
-Objective 1: Destroy all Nod structures.	目标一: 摧毁所有Nod建筑
 Objective 1: Destroy all chemical missile launch sites.	目标一: 摧毁所有化学导弹发射台
 Objective 1: Destroy all of Hassan's elite guard.	目标一: 摧毁哈桑所有的精锐卫队
 Objective 1: Destroy all the chemical tanks.	目标一: 摧毁所有的化学储罐
 Objective 1: Destroy the supply base.	目标一: 摧毁补给基地
-Objective 1: Establish a base and build a Tiberium Waste Facility.	目标一: 建造泰矿物质回收厂
 Objective 1: Establish a base.	目标一: 建立基地
 Objective 1: Find and rescue Oxanna.	目标一: 找到并营救奥克斯安娜
-Objective 1: Infiltrate the GDI Communication Upgrade Centers.	目标一: 渗透GDI通讯中心
-Objective 1: Locate and free the mutants.	目标一: 定位并释放突变体
 Objective 1: Locate and secure the crash site.	目标一: 定位并保护坠机现场
-Objective 1: Locate the abandoned Nod base to the north.	目标一: 找到北部废弃的Nod基地
-Objective 1: Locate the crashed UFO and retrieve Kane's artifacts from inside.	目标一: 找到坠毁的不明飞行物, 并从内部取回凯恩想要的东西
-Objective 1: Locate the old Temple of Nod.	目标一: 找到Nod的旧神殿
 Objective 1: Locate the toxin trucks.	目标一: 找到毒素卡车
-Objective 1: Plant C4 on all ten Nod power plants.	目标一: 在所有Nod发电厂安装C4
-Objective 1: Protect the Kodiak at all costs.	目标一: 不惜一切代价保护科迪亚克
-Objective 1: Remove all Nod presence from the area.	目标一: 清除该区域内所有Nod部队
-Objective 1: Spy on GDI comm center to learn the location of the weapons test.	目标一: 潜入GDI通讯中心, 获取武器试验地点
-Objective 1: Stop the launch of the Tiberium Missile.	目标一: 阻止泰伯利亚导弹发射
 Objective 2 Complete	任务2完成
 Objective 2 complete.	目标二完成
 Objective 2: Build a Barracks to create more infantry.	目标二: 建造兵营来制造更多步兵
-Objective 2: Build the Temple of Nod.	目标二: 建造Nod神殿
-Objective 2: Capture Nod Technology Center.	目标二: 占领Nod技术中心
 Objective 2: Capture Vega's Pyramid.	目标二: 占领维加的金字塔
 Objective 2: Capture the train station. DO NOT DESTROY IT!	目标二: 占领火车站, 不要毁了它!
 Objective 2: Clear both ends of the tunnel to the west.	目标二: 清除西边隧道的两头
 Objective 2: Commandeer a transport to escape.	目标二: 抢占一辆运输车以逃离
 Objective 2: Destroy Hassan's elite guard base.	目标二: 摧毁哈桑的精英卫队基地
-Objective 2: Destroy all Nod forces.	目标二: 摧毁所有Nod部队
-Objective 2: Destroy all five Nod SAM sites.	目标二: 摧毁所有防空导弹发射台
-Objective 2: Destroy the GDI base.	目标二: 摧毁GDI基地
 Objective 2: Destroy the ICBMs targeted at the Philidephia.	目标二: 摧毁针对费城空间站的洲际弹道导弹
 Objective 2: Destroy the Mammoth Mark II prototype.	目标二: 摧毁猛犸机甲原型
-Objective 2: Destroy the Nod base.	目标二: 摧毁Nod基地
-Objective 2: Escort the toxin trucks past the GDI checkpoint to the east.	目标二: 护送毒素卡车通过东部的GDI检查站
 Objective 2: Evacuate the Chameleon Spy.	目标二: 撤离变色龙间谍
-Objective 2: Evacuate the mutants.	目标二: 撤离变种人
-Objective 2: Now find the Mutant Headquarters and knock on their door (attack it!). This should convince Tratos to be sympathetic to our cause.	目标二: 找到变种人总部并敲敲他们的门(攻击它!).这应该能说服特拉托斯加入我们的事业
-Objective 2: Remove the GDI trespassers.	目的二: 清除GDI入侵者
 Objective 2: Retrieve the cargo from the train.	目标二: 从火车上取回货物
-Objective 2: To get production online build a Tiberium Refinery.	目标二: 建设泰矿精炼厂, 使生产上线
 Objective 2: Use Toxin Soldiers to "convince" McNeil to join us.	目标二: 利用毒素步兵"说服"麦克尼尔加入我们
 Objective 3 Complete	目标三完成
-Objective 3: Destroy all Nod forces in the area.	目标三: 摧毁该地区的所有Nod部队
-Objective 3: Destroy all Nod forces.	目标三: 摧毁所有Nod部队
 Objective 3: Get McNeil into the APC at the extraction point.	目标三: 让麦克尼尔进入撤离点的运兵车
 Objective 3: Locate the research facility to the north.	目标三: 找到北方的研究设施
 Objective 4: Destroy the research facility.	目标四: 摧毁研究设施
 Objective Failed.  Stavros has escaped.	任务失败，斯塔夫罗斯已经逃脱。
 Objective Four: Destroy the research facility.	目标四: 摧毁研究设施
-Objective One: Build a Tiberium Refinery and begin harvesting the Tiberium to the southeast.	目标一: 建造一座泰矿精炼厂, 并开始在东南方开采泰矿
 Objective One: Capture Hassan's T.V. station to the east.	目标一: 占领东部哈桑的电视台
-Objective One: Capture the GDI base before McNeil arrives.	目标一: 在麦克尼尔到达之前占领GDI基地
-Objective One: Capture the remaining GDI structures within this base to build a force to capture Tratos.	目标一: 占领基地内剩余的GDI建筑, 组建一支部队占领特拉托斯
-Objective One: Contact the mutants - try searching near the local hospital.	目标一: 与变种人取得联系 - 尝试在当地医院附近搜索
 Objective One: Deploy the ICBM launchers near the beacons.	目标一: 在信标附近部署洲际弹道导弹发射器
-Objective One: Destroy Nod missile complex.	目标一: 摧毁Nod导弹基地
 Objective One: Destroy all of Hassan's elite guard.	目标一: 摧毁哈桑的所有精锐卫队
 Objective One: Destroy the supply base.	目标一: 摧毁补给基地
-Objective One: Establish a base and build a Tiberium Waste Facility.	目标一: 建造泰矿物质回收厂
 Objective One: Establish a base.	目标一: 建立基地
 Objective One: Find and rescue Oxanna.	目标一: 找到并营救奥克斯安娜
-Objective One: Infiltrate the GDI Communication Upgrade Centers.	目标一: 渗透GDI通信中心
-Objective One: Locate and free the mutants.	目标一: 找到并释放变种人
 Objective One: Locate and secure the crash site.	目标一: 找到并保护坠机现场
-Objective One: Locate the abandoned Nod base to the north.	目标一: 废弃的Nod基地在此处的北方
-Objective One: Locate the crashed UFO and retrieve Kane's artifacts from inside.	目标一: 找到坠毁的不明飞行物, 并从里面取回凯恩的文物
-Objective One: Locate the old Temple of Nod.	目标一: 寻找Nod神庙
 Objective One: Locate the toxin trucks.	目标一: 找到运送毒素的卡车
-Objective One: Plant C4 on all ten Nod power plants.	目标一: 在所有十座Nod发电厂安装C4
-Objective One: Protect the Kodiak at all costs.	目标一: 不惜一切代价保护科迪亚克
-Objective One: Stop the launch of the Tiberium Missile.	目标一: 阻止泰矿导弹发射
 Objective Reached: Civilians evacuated.	目标达成: 撤离平民
-Objective Reached: Mutants freed.	目标达成: 释放变种人
 Objective Reached: Site secure	目标达成: 清除发射台
 Objective Reached: Technology Center captured.	目标达成: 占领技术中心
-Objective Three: Destroy all Nod forces in the area.	目标三: 摧毁区域内所有Nod部队
-Objective Three: Destroy all Nod forces.	目标三: 摧毁所有Nod部队
 Objective Three: Get McNeil into the APC at the extraction point.	目的三: 在撤离点让麦克尼尔进入APC
 Objective Three: Locate the research facility to the north.	目标三: 找到北方的研究设施
 Objective Two: Build a Barracks to create more infantry.	目标二: 建立一个兵营, 以培养更多的步兵
-Objective Two: Build the Temple of Nod.	目标二: 建造Nod神殿
-Objective Two: Capture Nod Technology Center.	目标二: 捕捉结节技术中心
 Objective Two: Clear both ends of the tunnel to the west.	目标二: 清除隧道西面的两端
 Objective Two: Commandeer a transport to escape.	目标二: 征用运输工具撤离
 Objective Two: Destroy Hassan's elite guard base.	目标二: 摧毁哈桑的精英卫队基地
-Objective Two: Destroy all Nod forces.	目标二: 摧毁所有Nod部队
-Objective Two: Destroy all five Nod SAM sites.	目标二: 摧毁所有五个防空导弹基地.
-Objective Two: Destroy the GDI base.	目标二: 摧毁GDI基地
 Objective Two: Destroy the ICBMs targeted at the Philidephia.	目标二: 摧毁瞄准费城的洲际弹道导弹
-Objective Two: Escort the toxin trucks past the GDI checkpoint to the east.	目标二: 护送毒素卡车通过GDI检查站向东
 Objective Two: Evacuate the Chameleon Spy.	目标二: 撤离变色龙间谍
-Objective Two: Evacuate the mutants.	目标二: 撤离变种人
-Objective Two: Now find the Mutant Headquarters and knock on their door (attack it!). This should convince Tratos to be sympathetic to our cause.	目标二: 现在找到变种人总部并敲他们的门（攻击它!）.这应该能说服特拉托斯同情我们的事业
-Objective Two: Remove the GDI trespassers.	目的二: 清除GDI侵入物
 Objective Two: Retrieve the cargo from the train.	目标二: 从火车上取回货物
-Objective Two: To get production online build a Tiberium Refinery.	目标二: 建设提矿精炼厂, 实现生产线上化
 Objective Two: Use Toxin Soldiers to "convince" McNeil to join us.	目标二: 利用毒素步兵"说服"麦克尼尔加入我们
 Objective one complete.	目标一完成
-Objective one: Destroy all Nod structures.	目标一: 摧毁所有Nod建筑
 Objective one: Destroy all chemical missile launch sites.	目标一: 摧毁所有化学导弹发射场
 Objective one: Destroy all the chemical tanks.	目标一: 摧毁所有毒素罐
-Objective one: Remove all Nod presence from the area.	目标一: 清除该区域内的所有Nod势力
-Objective one: Spy on GDI comm center to learn the location of the weapons test.	目的一: 潜入GDI通信中心, 获取试验场的位置
 Objective two complete.	目标二已完成
 Objective two: Capture Vega's Pyramid.	目标二: 占领维加的金字塔
 Objective two: Capture the train station. DO NOT DESTROY IT!	目标二: 占领火车站.不要毁了它!
 Objective two: Destroy the Mammoth Mark II prototype.	目标二: 摧毁猛犸机甲原型机
-Objective two: Destroy the Nod base.	目标二: 摧毁Nod基地
 Objective: Rescue captives from the prison to the east.	目标: 营救东部监狱中的俘虏
 Observation Tower	观测塔
 Obsolete saved game.	存档版本过旧。
@@ -2975,8 +2444,6 @@ One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His 
 One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We wish to "extract" him from the Riga compound, where he is stationed. @@Use a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, get him back to your base any way you can.	斯大林首席核战略家弗拉基米尔·柯西金有意\n叛逃。他掌握的斯大林核战略情报对我们极为\n宝贵。我们要把他从驻地里加营地「转移」\n出来。派间谍潜入苏军指挥中心与柯西金接触；\n他离开大楼后，不惜一切把他带回我方基地。
 One of Stalin's top atomic strategists,\rVladimir Kosygin, wishes to defect. His\rknowledge of Stalin's atomic strategies is\rinvaluable to us. We will extract him from\rthe Riga compound where he is stationed.\r\r\rUse a spy to infiltrate the Soviet\rcommand center and contact Kosygin.\rOnce he is out of the building, guide him\rback to your base any way you can.	敌军的原子武器战略专家，弗拉基米尔 \r科西金想叛变，他掌握有敌方核武器的情\r况，这对盟军非常有用，必须把他从敌\r人的基地解救出来。派间谍进入敌人指挥\r中心与科西金取得联系，当他出来后，用\r尽一切方法带他回到你方基地。
 One of our key European command centers had been sabotaged. The Saboteur has planted charges in key structures, and can detonate them at will. @@If the charges are detonated, our base will be rendered defenseless to the Allied presence in the area, and our command center will fall. You must prevent this.@@Track down the saboteur and eliminate him. Once done, remove the nearby Allied threat and ensure our command center remains intact.	我方一处重要欧洲指挥中心遭到破坏。\n破坏者已在关键建筑安放炸药，可随时引爆。@@一旦引爆，我方基地将在盟军面前失去防御，\n指挥中心也会陷落。必须阻止此事。@@追捕并消灭破坏者，随后清除附近盟军威胁，\n确保指挥中心完好。
-One of two possible locations for the fighter production facility.  Use the mutants to locate its whereabouts while remaining undetected.  If detected, Nod will cloak the factory and deploy more troops.  Hide the mutants, and Nod will once again uncloak their base.  After the base location is recorded, GDI dropships will immediately arrive with reinforcements.	战斗机工厂有两个可能的地点. 利用变种人定位它的位置, 同时不被发现. 如果被发现, Nod将隐藏工厂并部署更多部队, 此时隐蔽变种人, 等待Nod暴露工厂. 在工厂位置被记录下来后, GDI运输船将立即带着增援部队抵达.
-One of two possible locations of the Prototype Manufacturing Facility. Use the mutants to locate the position of the production facility. The mutants must remain undetected. If Nod suspects enemy forces in the area, they will cloak the facility and deploy troops to destroy them. If the mutants can hide from the Nod troops for a short period, the base will assume the area is clear and uncloak. Once we record the location of the base, GDI Dropships will arrive with reinforcements.@@Objective One: Using mutants you must locate the Prototype Manufacturing Facility.@@Objective Two: Once the facility is located, reinforcements will be sent in to help construct a base. You are to destroy the Manufacturing Facility at this time.	原型制造工厂的两个可能地点之一. 利用变种人定位工厂的位置. 变种人必须不被发现. 如果Nod怀疑该地区有敌军, 他们会隐形设施并派兵摧毁敌人. 如果变种人能躲过Nod的部队一段时间, 基地就会认为这片区域已安全并解除隐形. 一旦我们得到基地的位置, GDI的援军就会到达. @@目标一: 利用变种人定位原型制造设施.@@目标二: 摧毁原型制造工厂.
 Only 11 miles to Zydeko's cafe!	只有11英里到Zydeko的咖啡馆!
 Only one player?	只有一个玩家?
 Only the host can modify this option.	只有房主可以修改此选项.
@@ -3015,7 +2482,6 @@ Our latest technology, the Chronosphere,\ris housed in this research station. Th
 Our spy has informed us of a new technology the Allied forces are developing. Stalin wishes to acquire it.@@Use Volkov to steal this prototype vehicle, and make sure they will not be able to reproduce it. Destroy the production facility after stealing the plans for the vehicle, and then bring Stalin his new toy.@@Do not fail us.	间谍报告盟军正在研发一项新技术，\n斯大林想据为己有。@@派沃尔科夫盗取该原型载具，并确保他们无法\n复制。窃取设计图后摧毁生产设施，\n然后把斯大林的新玩具带回来。@@不要让我们失望。
 Overwrite existing save game?	覆盖已保存的游戏?
 Oxanna	奥克斯安娜
-Oxanna is being moved to the main GDI base.	奥克斯安娜正在被转移到GDI的主要基地
 Oxanna located.	已找到奥克斯安娜
 PABLO'S WICKED PUB	巴勃罗酒馆
 PACKET RECEIVED TOO LATE!	收到数据包太晚了!
@@ -3114,20 +2580,16 @@ PREVIOUS OBJECT	上一个对象
 PRI.	主.
 PRIEST	牧师
 PRIEST: BLESSED ARE THE BEASTS!	牧师: 野兽们有福了!
-PRIEST: KILL THE MUTANT INVADER!	牧师: 杀了那个顽固的入侵者!
-PRIEST: KILL THE MUTANT!	牧师: 杀死变种人!
 PRIEST: PRAISE THIS PLANT!	牧师: 赞美这棵植物!
 PRIEST: STOP! THIEF!	牧师: 站住! 小偷!
 PRIMARY	主要
 PRISON	监狱
 PRISONERS FREED.	战俘已获救。
-PROCEED WITH TIBERIUM MISSILE DESTRUCTION.	继续执行泰伯利亚导弹摧毁任务
 PROCEEDING WITH AUDIO DISABLED.	关闭音频继续.
 PROF. EINSTEIN	爱因斯坦教授
 PROGRAMMED. DESTROY HIM AND ALL ALLIES!	编程。消灭他和所有盟军！
 PROGRESS1	进度1
 PROTECT COMMAND CENTER AT ALL COSTS!!!	不惜一切代价保护指挥中心！！！
-PROTECT WASTE CONVOYS	NOD 09B: 保护泰矿物质运输车
 PULL OVER FOR INSPECTION!	靠边接受检查!
 PULSE DIAL	脉冲拨号
 PULSE DIALING	脉冲拨号
@@ -3200,7 +2662,6 @@ Please insert CD 1 (RED ALERT DISK 1) into the CD-ROM drive.	请将第一张CD1(
 Please insert CD 2 (RED ALERT DISK 2) into the CD-ROM drive.	请将第二张CD 2(RED ALERT CD#2）放入光驱中
 Please insert a Command &	请插入《命令与征服》
 Please insert a Red Alert CD into the CD-ROM drive.	请将《红色警戒》光盘放入光驱。
-Please insert a Tiberian Sun CD into the CD-ROM drive.	请在CD-ROM驱动器中插入《泰伯利亚之日》的光盘.
 Please insert the Covert	请插入《隐秘行动》
 Please select 'Settings' to	请选择「设置」以
 Please select 'Settings' to setup default configuration	请选择"设置"以还原默认配置
@@ -3237,13 +2698,10 @@ Previous Object	上一个对象
 Pri.	主.
 Priest	牧师
 Priest: Blessed are the beasts!	牧师: 野兽们有福了!
-Priest: Kill the MUTANT invader!	牧师: 杀了那个顽固的入侵者!
-Priest: Kill the Mutant!	牧师: 杀死变种人!
 Priest: Mortimer predicted the coming of these creatures.	牧师: 摩梯末预言了这些生物的到来
 Priest: Praise this plant!	牧师: 赞美这棵植物!
 Priest: STOP! THIEF!	牧师: 站住! 小偷!
 Primary	主要
-Prior to our main assault on CABAL, we need to slow down his production capabilities. CABAL is harvesting Tiberium heavily in Eastern Africa. Proceed there and eliminate CABAL's harvesting facilities. Our forces are scattered at this time and we can only afford to provide you with a small strike force.@@Use the new Fist of Nod mobile production facility to build up an effective strike force and crush them.@DATA LINK CLOSED.@@First Objective: Save the Civilians and their town from CABAL's siege.@@Second Objective: Disrupt and prevent CABAL's Tiberium harvesting.	在我们对CABAL发动主攻之前, 必须先削弱他的生产能力. CABAL正在非洲东部大规模开采泰伯利亚. 前往该地区并摧毁CABAL的采集设施. 目前我方兵力分散, 只能为你提供一支小型突击部队. @@使用新的Nod之拳移动工厂来组建有效的打击力量并将其摧毁. @数据链接关闭.@@目标一: 从CABAL的围攻中解救平民及其城镇. @@目标二: 破坏并阻止CABAL采集泰伯利亚.
 
 
 Priority One is to establish a base and get your spy into one of the Soviet tech centers in the base across the gulf. Data on the Iron Curtain is in there and we need it. Once you get the data complete your mission... wipe out everything.	首要任务是建立基地，派间谍潜入海湾对岸的\n苏军科技中心。铁幕资料就在那里，\n必须取得。拿到资料后即完成任务——把所有\n东西夷为平地。
@@ -3252,12 +2710,10 @@ Priority One is to establish a base and\rget your spy into one of the Soviet tec
 Prison	监狱
 Prisoners freed.	战俘已获救。
 Proceed to the next Communication Upgrade Center.	前往下一个通信升级中心
-Proceed with Tiberium Missile destruction.	继续执行泰伯利亚导弹摧毁任务
 Proceeding with audio disabled.	关闭音频继续.
 Prof. Einstein	爱因斯坦教授
 Progress1	进度1
 Protect Command Center at all costs!!!	不惜一切代价保护指挥中心！！！
-Protect Waste Convoys	NOD 09B: 保护泰矿物质运输车
 Pull over for inspection!	靠边接受检查!
 Pulse Dial	脉冲拨号
 Pulse Dialing	脉冲拨号
@@ -3301,15 +2757,12 @@ RED ALERT! CIVILIAN HEAVY WEAPONRY	红色警报！发现平民重武器，
 RED LIGHT POST	红色灯柱
 REDEPLOYABLE MCV	可重新部署MCV
 REDIRECTING BADGER BOMBERS.	獾式轰炸机正在改变航向。
-REENTERING ION STORM, CAUTION IS ADVISED.	重新进入离子风暴区域，建议小心行事
-REESTABLISH NOD PRESENCE	NOD 09A: 建立Nod驻防队
 REFINERIES, AND SILOS.	炼油厂和筒仓
 REFINERIES, and SILOS.	炼油厂和筒仓
 REFRESH CHANNEL LIST	刷新频道列表
 REFRESH CHANNELS	刷新频道
 REGISTER	注册
 REGULATOR STATION	调节站
-REINFORCE PHOENIX BASE	GDI 01: 增援费城基地
 REINFORCEMENTS ARRIVE IN 10 MINUTES.	增援部队将在10分钟后到达。
 REINFORCEMENTS ARRIVE IN 30 MINUTES	增援部队将在30分钟后到达
 REINFORCEMENTS ARRIVING TO THE NORTHEAST	增援部队正从东北方向赶来
@@ -3330,11 +2783,7 @@ REPUBLIC	共和制
 REQUEST DENIED.	请求被拒绝.
 REQUESTING CHANNEL LIST	请求频道列表
 REQUESTING NEW LOGIN...	正在请求新登录...
-RESCUE PRISONERS	GDI 09A: 营救被遗忘者囚犯
 RESCUE THE SCIENTISTS.	营救科学家。
-RESCUE TRATOS	GDI 05B/C: 营救特拉托斯
-RESCUE TRATOS (EASIER)	GDI 05B: 营救特拉托斯 (更简单)
-RESCUE TRATOS (HARDER)	GDI 05C: 营救特拉托斯 (更困难)
 RESEARCH FACILITY	研究设施
 RESET ALL	全部重置
 RESET VALUES	重置数值
@@ -3348,9 +2797,7 @@ RESTORE FULL POWER	恢复完整的能量供给
 RESUME	继续
 RESUME GAME	继续游戏
 RESUME MISSION	恢复任务
-RETALIATION	NOD 02: 报复
 RETRIEVAL FAILED! VOLKOV HAS BEEN RE-	回收失败！沃尔科夫已被重新
-RETRIEVE DISRUPTER CRYSTALS	GDI 08: 夺回声波晶体
 RETURN TO GAME	返回游戏
 RICKTOR'S HOUSE	里克托家
 RIDE OF THE VALKYRIES	女武神的骑行
@@ -3412,13 +2859,10 @@ Red Alert! Civilian heavy weaponry	红色警报！发现平民重武器，
 Red Light Post	红色灯柱
 Redeployable MCV	可重新部署MCV
 Redirecting Badger Bombers.	獾式轰炸机正在改变航向。
-Reentering ion storm, caution is advised.	重新进入离子风暴区域，建议小心行事
-Reestablish Nod Presence	NOD 09A: 建立Nod驻防队
 Refresh Channel List	刷新频道列表
 Refresh Channels	刷新频道
 Register	注册
 Regulator Station	调节站
-Reinforce Phoenix Base	GDI 01: 增援费城基地
 Reinforcements arrive in 10 minutes.	增援部队将在10分钟后到达。
 Reinforcements arrive in 30 minutes	增援部队将在30分钟后到达
 Reinforcements arriving to the northeast	增援部队正从东北方向赶来
@@ -3440,12 +2884,8 @@ Requesting channel list	请求频道列表
 Requesting new login...	正在请求新登录...
 Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
 Rescue Einstein from the Headquarters\rinside this Soviet complex. Once found,\revacuate him via the helicopter at the\rsignal flare. Einstein and Tanya must be\rkept alive at all costs. Beware the\rSoviet's Tesla Coils. Direct Tanya to\rdestroy the westmost power plants to\rtake them off-line.	从这座苏军设施内的总部救出爱因斯坦。找到他后，\r用信号弹处标记的直升机将他撤出。爱因斯坦和谭雅\r必须不惜一切代价保全。当心苏军的磁暴线圈，指挥\r谭雅摧毁最西侧的发电厂，使其断电。
-Rescue Prisoners	GDI 09A: 营救被遗忘者囚犯
 Rescue Tanya. Your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet Base where he will hijack a truck and free Tanya. With Tanya's help, take out the air defenses on the island and a Chinook will arrive to rescue her. Then destroy all remaining Soviet buildings and units.	营救谭雅。你的间谍可以绕过除军犬外的任何\n敌方单位而不被发现。让他潜入附近苏军\n基地的兵工厂，劫持一辆卡车并救出谭雅。\n在谭雅协助下摧毁岛上的防空设施，\n随后会有支奴干直升机前来接应。之后摧毁\n所有剩余的苏军建筑与单位。
 Rescue Tanya. Your spy can move past\rany enemy unit, except dogs, without\rbeing detected. Direct him into the\rweapons factory located at a nearby\rSoviet Base where he will hijack a truck\rand free Tanya. With Tanya's help, take\rout the air defenses on the island and a\rChinook will arrive to rescue her. Then\rdestroy all remaining Soviet buildings and\runits.	解救谭雅。除了狗以外，你的间谍不会被\r敌人发现。引导他进入苏联基地附近的武\r器库。在那儿截持一辆卡车并解救谭雅。\r在她的帮助下，得到该岛空防图，会有\r一架运输直升机来带走她。摧毁剩下的红\r方设施。
-Rescue Tratos	GDI 05B/C: 营救特拉托斯
-Rescue Tratos (Easier)	GDI 05B: 营救特拉托斯 (更简单)
-Rescue Tratos (Harder)	GDI 05C: 营救特拉托斯 (更困难)
 Rescue the plebes then take care of those harvesters.	营救平民, 然后照顾那些收割者
 Rescue the scientists.	营救科学家。
 Research Facility	研究设施
@@ -3460,9 +2900,7 @@ Restore full power	恢复完整的能量供给
 Resume	继续
 Resume Game	继续游戏
 Resume Mission	恢复任务
-Retaliation	NOD 02: 报复
 Retrieval Failed! Volkov has been re-	回收失败！沃尔科夫已被重新
-Retrieve Disrupter Crystals	GDI 08: 夺回声波晶体
 Return to game	返回游戏
 Ricktor's House	里克托家
 Ride of the Valkyries	女武神的骑行
@@ -3491,7 +2929,6 @@ S.S.M. LAUNCHER	地对地导弹发射器
 S.S.M. Launcher	地对地导弹发射器
 SABOTEUR	破坏者
 SALA'S HOUSE	萨拉家
-SALVAGE OPERATION	NOD 05: 打捞作业
 SALZBURG	萨尔茨堡
 SAM	萨姆飞弹
 SAM SITE	萨姆导弹阵地
@@ -3511,7 +2948,6 @@ SAVE GAME...	保存游戏
 SAVE MAP	保存地图
 SAVE MISSION	保存任务
 SCARCE	稀缺
-SCARCE TIBERIUM	稀缺的泰矿
 SCARCE WATER	稀缺的水
 SCATTER	分散
 SCATTER SELECTED OBJECT(S).	分散选定对象.
@@ -3550,14 +2986,11 @@ SEARCH	搜索:
 SEARCH:	搜索:
 SEARCHING...	正在搜索...
 SECOND LAUNCHER DEPLOYED.	第二个发射器已部署
-SECOND OBJECTIVE: DESTROY CABAL'S BASE.	目标二: 摧毁CABAL的基地
 SECOND OBJECTIVE: REPAIR THE ARRAY.	目标二: 修复阵列
 SECOND OBJECTIVE: RESCUE THE CIVILIANS.	目标二: 营救平民
 SECONDARY	副武器
 SECONDARY CHECK OF COMBAT ZONE...	作战区域二次检查...
-SECURE CRASH SITE	GDI 03A: 清空坠毁现场
 SECURE THE MIDDLE ISLAND	占领中间的那个小岛
-SECURE THE REGION	GDI 02: 确保区域安全
 SEEKER CONTROL	猎人导引头
 SELECT	选择
 SELECT A TARGET	选择目标
@@ -3600,7 +3033,6 @@ SET VIEW BOOKMARK MAP POSITION 3.	设置视图书签地图位置3 .
 SET VIEW BOOKMARK MAP POSITION 4.	设置视图书签地图位置 4.
 SETTINGS	设置
 SETTINGS:	设置:
-SHEEP'S CLOTHING	NOD 06A: 披着羊皮的狼
 SHELLY	雪莉
 SHKODER	斯库台
 SHOCK TROOPER	磁暴步兵
@@ -3679,7 +3111,6 @@ SPY KILLED	间谍被击毙
 SPY PLANE	侦察机
 SQUAD	分组
 SQUISH MARK	压痕
-STAND AND IDENTIFY YOURSELF IN THE NAME OF KANE.	以凯恩之名, 停下并表明你的身份
 STAND FORWARD AND BE RECOGNIZED!	站过来, 接受身份识别!
 STANDARD	标准
 START NEW GAME	开始新游戏
@@ -3703,7 +3134,6 @@ STOP THE SELECTED OBJECT(S).	停止所选对象.
 STOP THEM!	拦住他们！
 STORE LOGIN	登录店铺
 STORM ABATES.	暴风雨减弱了
-STORM ABATING. COMMENCE ATTACK ON NOD FORCES.	风暴减弱, 开始攻击Nod部队
 STRETCH MOVIES TO FIT RESOLUTION	拉伸电影以适应分辨率
 STRUCTURE LIST DOWN	建筑列表向下
 STRUCTURE LIST PAGEDOWN	建筑列表向下翻页
@@ -3721,7 +3151,6 @@ SURPRISE ME	随机生成
 SURRENDER	投降
 Saboteur	破坏者
 Sala's House	萨拉家
-Salvage Operation	NOD 05: 打捞作业
 Sam	萨姆飞弹
 Sand Rock #1	1号砂岩
 Sand Rock #2	2号砂岩
@@ -3740,7 +3169,6 @@ Save Mission	保存任务
 Save game options are not	存档选项不可用
 Save game options are not allowed during a multiplayer session.	联机对战中不能使用存档功能。
 Scarce	稀缺
-Scarce Tiberium	稀缺的泰矿
 Scarce Water	稀缺的水
 Scatter	分散
 Scatter selected object(s).	分散选定对象.
@@ -3752,7 +3180,6 @@ Scenes	场景
 School Bus	校车
 Scientist	科学家
 Scorch Mark	焦痕
-Scorched earth, plain and simple. Locate and destroy all cybernetic forces in the area. The base has a web of laser fences protecting it and CABAL's computer core.@DATA LINK CLOSED.@@First Objective: Repair the bridges to allow for reinforcements.@@Second Objective: Capture the command station to shut down the laser fencing surrounding CABAL's core.@@Third Objective: Destroy CABAL's base and all defenses.	焦土战略, 找到并消灭该区域内的所有生化人部队. 该基地布满了激光围栏, 用以保护CABAL的计算核心.@数据链接关闭.@@目标一: 修复桥梁以便增援部队通行. @@目标二: 占领指挥站以关闭围绕CABAL核心的激光围栏. @@目标三: 摧毁CABAL的基地及其所有防御.
 Score	得分
 Score Theme	结算主题曲
 Score: %d	得分：%d
@@ -3781,22 +3208,15 @@ Search	搜索:
 Search:	搜索:
 Searching for %s....	正在搜索 %s ....
 Second Objective: "Persuade" the civilians to assist our goal with the Toxin Soldiers.	目标二: “说服”平民用毒素步兵协助我们实现目标
-Second Objective: Deactivate the firestorm defenses and neutralize the sensor arrays.	目标二: 关闭火风暴防御系统并使传感器阵列失效
-Second Objective: Destroy CABAL's base.	目标二: 摧毁CABAL的基地
-Second Objective: Destroy the cyborg production plant.	目标二: 摧毁生化人生产工厂
-Second Objective: Determine if the Kodiak can be salvaged.	目标二: 确定科迪亚克号是否可以打捞
 Second Objective: Get Dr. Boudreau to the landing pad.	目标二: 把Boudreau医生送到着陆台
 Second Objective: Maintain ALL factories until reinforcements arrive.	目标二: 维持所有工厂运作直到援军到达
 Second Objective: Protect food and water processors at all costs.	目标二: 不惜一切代价保护食品和水加工商
 Second Objective: Repair the array.	目标二: 修复阵列
 Second Objective: Rescue the CIVILIANS.	目标二: 营救平民
-Second Objective: Retrieve a section of CABAL's core from the storage yard.	目标二: 从堆场取回CABAL岩芯的一部分
 Second Objective: Return the truck containing the Tacitus to the beacon.	目标二: 把装有塔西佗的卡车送到信标处
 Second launcher deployed.	第二个发射器已部署
 Secondary	副武器
 Secondary check of combat zone...	作战区域二次检查...
-Secure Crash Site	GDI 03A: 清空坠毁现场
-Secure The Region	GDI 02: 确保区域安全
 Secure the middle island	占领中间的那个小岛
 Seeker Control	猎人导引头
 Select	选择
@@ -3844,8 +3264,6 @@ Set view bookmark map position 3.	设置视图书签地图位置3 .
 Set view bookmark map position 4.	设置视图书签地图位置 4.
 Settings	设置
 Settings:	设置:
-She is boarding a train bound for the GDI base in the south.	她正在登上开往南部GDI基地的火车
-Sheep's Clothing	NOD 06A: 披着羊皮的狼
 Shelly	雪莉
 Shock Trooper	磁暴步兵
 Shore	海岸
@@ -3868,9 +3286,7 @@ Sidebar Up	侧边栏向上
 Signal for reinforcements	发出增援信号
 Signal for reinforcements!	发出增援信号！
 Signing off - Please Wait...	结束广播 - 请稍候...
-Since CABAL has turned on us we are suffering a communications blackout. We are forced to try and obtain GDI's EVA technology. There is a small GDI airbase in this sector. Get your engineer into their radar facility to steal an EVA unit. Create a distraction to occupy GDI air units while you steal the EVA unit.@@We also have a new unit for you: the Mobile Stealth Generator is now operational. Use it wisely.@DATA LINK CLOSED.@@First Objective: Reconnoiter the area to find the GDI base and civilian towns.@@Second Objective: Create distractions to draw away the GDI base's air support.@@Third Objective: Get an engineer into GDI's radar facility to steal the EVA unit.	由于CABAL的背叛, 我们的通讯中断了. 我们被迫试图获取GDI的EVA技术. 这个区域有一个小型GDI空军基地, 派遣你的工程师潜入雷达设施, 制造干扰以牵制GDI空中单位, 同时窃取EVA单元. @@我们为你准备了一种新单位: 移动隐形发生器. @数据链接关闭.@@目标一: 侦察区域, 找到GDI基地及平民城镇. @@目标二: 制造干扰, 牵制GDI基地的空中支援.@@目标三: 派工程师潜入GDI雷达设施, 窃取EVA单元.
 Since you are under the age of 13 our privacy policy requires that you send us a parental consent form to continue.  Press 'yes' to open your web browser to this page.	由于您未满13岁, 我们的隐私政策要求您发送家长同意书才能继续. 点击"是"以打开浏览器.
-Sir! I believe there is an old GDI base near. It could be worth looking into.	长官! 我发现附近有一个废弃的GDI基地, 可能值得调查
 Sir! The Tacitus is gone. Vega's men must've grabbed it.	长官! 塔西佗不见了, 肯定被维加的人抢走了
 Skirmish	遭遇战
 Sky Blue	天蓝色
@@ -3931,7 +3347,6 @@ Spy killed	间谍被击毙
 Squad	分组
 Squish mark	压痕
 Stalin wishes to field-test a newly acquired vehicle against the Allied dogs. This vehicle is capable of bending light around it's hull, "phasing" out of the visible spectrum.@@Take this vehicle, and infiltrate the Allied base. For this test, destroy their radar dome and tech center, bringing their communications down. Once you have done this, reinforcements will be sent in to wipe out the base.@@If you do not return with the vehicle intact, do not return at all.	斯大林想用新获得的载具对抗盟军军犬，\n进行实战测试。该载具能使光线绕过车身，\n从可见光谱中“消失”。@@驾驶它潜入盟军基地，摧毁雷达站和科技中心，\n切断其通讯。完成后援军将进入消灭基地。@@若载具不能完好带回，就别回来了。
-Stand and Identify yourself in the name of Kane.	以凯恩之名, 停下并表明你的身份
 Stand forward and be recognized!	站过来, 接受身份识别!
 Standard	标准
 Start New Game	开始新游戏
@@ -3953,7 +3368,6 @@ Stop the patrol from alerting the base!
 Stop the selected object(s).	停止所选对象.
 Stop! Don't Shoot! I was forced to work for them.	停下! 不要开枪! 我是被迫为他们工作的
 Store login	登录店铺
-Storm abating. Commence attack on Nod forces.	风暴减弱, 开始攻击Nod部队
 Stretch movies to fit resolution	拉伸电影以适应分辨率
 Structure List Down	建筑列表向下
 Structure List PageDown	建筑列表向下翻页
@@ -3993,7 +3407,6 @@ TECHNICIAN LABORATORY	技术员实验室
 TECHNOLOGY CENTER	科技中心
 TEMP HOUSING	临时住房
 TEMPERATE	温和的
-TEMPLE OF NOD	NOD 神殿
 TERMINATE	终结
 TESLA COIL	磁暴线圈
 TESLA TANK	磁暴坦克
@@ -4010,7 +3423,6 @@ THE BASE AND ALL ENEMY UNITS!	敌方部队！
 THE CHURCH WAS DESTROYED.	教堂被摧毁。
 THE HOST HAS SELECTED	主机已选择
 THE JUGGERNAUT. DO NOT WASTE IT.	神像.不要浪费它
-THE MESSIAH RETURNS	NOD 01: 弥赛亚归来
 THE ORDERS WERE CLEAR COMMANDER - NO DEATHS!	命令很明确, 指挥官——没有死亡!
 THE OTHER SYSTEM HUNG UP.	对方系统已挂断。
 THE OTHER SYSTEM IS NOT RESPONDING.	对方系统无响应。
@@ -4027,9 +3439,6 @@ THEY ARE SENDING A TRANSMISSION TO SARAJEVO NOW.	他们正在向萨拉热窝发�
 THEY'RE ASKING FOR MORE INFORMATION.	他们要求提供更多情报。
 THIEF	盗贼
 THIRD LAUNCHER DEPLOYED. OBJECTIVE COMPLETE.	第三个发射装置已经部署. 目标完成
-THIRD OBJECTIVE: ASSASSINATE TRATOS.	目标三: 刺杀特拉托斯
-THIRD OBJECTIVE: DESTROY ALL MUTANT FORCES.	目标三: 摧毁所有变种人部队
-THIRD OBJECTIVE: DESTROY ALL OF CABAL'S FORCES.	目标三: 摧毁CABAL的所有部队
 THIRD OBJECTIVE: RETREAT TO THE MONTAUK.	目标三: 撤退到蒙托克
 THIS CAN'T BE GOOD.	这不可能是好事
 THIS MAP IS UNDER REDESIGN.	这张地图正在重新设计中
@@ -4039,47 +3448,6 @@ THIS SOMEWHERE A BIT MORE PRIVATE. COME.	更隐蔽的地方谈。跟我来。
 THIS WAR IS WRONG! DOWN WITH STALIN!	这场战争是错误的！打倒斯大林！
 THREAT RATING NODE	威胁等级节点
 THREATEN CIVILIANS	威胁平民
-TIBERIAN FIEND	泰伯野兽
-TIBERIAN SUN	泰伯利亚之日
-TIBERIAN SUN (ORIGINAL)	泰伯利亚之日 (原版)
-TIBERIAN SUN - FIRESTORM	泰伯利亚之日 - 火焰风暴
-TIBERIAN SUN -- OFFICIAL RULES OF ENGAGEMENT	泰伯利亚之日 -- 官方交战规则
-TIBERIAN SUN BATTLECLANS	泰伯利亚之日BattleClans
-TIBERIAN SUN GAME CHANNELS	泰伯利亚之日游戏频道
-TIBERIAN SUN HAS ENCOUNTERED AN INTERNAL ERROR	泰伯利亚之日遇到了一个内部错误
-TIBERIAN SUN HAS ENCOUNTERED DIFFICULTY	泰伯利亚之日遇到了问题
-TIBERIAN SUN PLAYERS	泰伯利亚之日玩家
-TIBERIAN SUN WILL NOW RESTART TO UPDATE ITSELF.	泰伯利亚之日现在将重新启动以进行自我更新.
-TIBERIUM	泰伯利亚矿
-TIBERIUM (BLUE)	泰伯利亚 (蓝色)
-TIBERIUM (GREEN)	泰伯利亚 (绿色)
-TIBERIUM (LARGE)	泰伯利亚 (大)
-TIBERIUM ABOREUS	红色泰矿
-TIBERIUM AMOUNT:	泰矿数量:
-TIBERIUM CRUENTUS	巨型泰矿
-TIBERIUM FIELDS:	泰矿田:
-TIBERIUM FLOATER	泰伯利亚漂浮物
-TIBERIUM GROWS QUICKLY.	泰伯利亚矿快速生长。
-TIBERIUM HARVESTED BY	泰伯利亚矿采集方
-TIBERIUM LIFEFORM DETECTED.	检测到泰伯生命体
-TIBERIUM LIFEFORMS	泰伯生命体
-TIBERIUM MISSILE LAUNCHED.	泰伯利亚导弹已发射
-TIBERIUM OFF	泰伯利亚矿：关
-TIBERIUM ON	泰伯利亚矿：开
-TIBERIUM REFINERY	泰矿精炼厂
-TIBERIUM RIPARIUS	绿色泰矿
-TIBERIUM SILO	泰矿储存仓
-TIBERIUM TREE	泰伯利亚树
-TIBERIUM VEINS	泰伯利亚脉络
-TIBERIUM VINIFERA	蓝色泰矿
-TIBERIUM WASTE CONVOY APPROACHING.	泰矿物质运输车正在靠近
-TIBERIUM WASTE FACILITY	泰矿物质回收厂
-TIBERIUM WILL GROW.	泰伯利亚矿会生长。
-TIBERIUM WILL SPREAD.	泰伯利亚矿会扩散。
-TIBERIUM:	泰伯利亚
-TIBERIUMCRYSTAL01	泰伯利亚水晶01
-TIBERIUMCRYSTAL02	泰伯利亚水晶02
-TIBERIUMSHARD	泰伯利亚碎片
 TICK TANK	蜱虫坦克
 TIDJIKDJA	提吉克贾
 TILE OBJECT	地块物件
@@ -4114,7 +3482,6 @@ TOGGLE WAYPOINT PLACEMENT MODE ON / OFF.	打开/关闭路径点放置模式.
 TONE DIAL	按键式拨号
 TONE DIALING	音频拨号
 TOO MANY CIVILIAN STRUCTURES HAVE BEEN LOST.	失去了太多的民用建筑
-TOO MANY MUTANT STRUCTURES HAVE BEEN LOST.	太多的突变结构已经丢失
 TOOLTIPS	工具提示
 TOP SCORES	最高分
 TOTAL SCORE:	总得分：
@@ -4138,7 +3505,6 @@ TRANSPORT	运输艇
 TRANSPORT HAS ARRIVED.	运输机已抵达
 TRANSPORT HELICOPTER	运输直升机
 TRANSPORT LOST.	失去运输机
-TRATOS	特拉托斯
 TREE	树
 TRENCHES	战壕
 TRICERATOPS	三角龙
@@ -4160,11 +3526,7 @@ Tacitus recovered and loaded on the truck. Proceed to the beacon.	塔西佗恢�
 TacticX games rock!	战术X游戏摇滚!
 Taiga	针叶林
 Take 'em Out	干掉他们
-Take a snapshot of the game screen. (Saved as 'SCRNxxxx.PCX' file in Tiberian Sun run directory.)	拍摄游戏屏幕的快照 .(另存为泰伯利亚之日目录中的"SCRNxxxxx.PCX"文件.)
 Take out this sentry post and I will show you their nearby base.	摧毁这个哨兵岗, 我会带你去他们附近的基地
-Taking out this weak GDI position will allow us to reclaim our Sarajevo temple without interruption.  Move in under the cover of an ion storm when GDI's communications will be down.  Take out the comm center before the storm subsides.	消灭这个脆弱的GDI据点将使我们能够不受干扰地夺回我们的萨拉热窝神殿. 趁GDI通讯中断时, 在离子风暴的掩护下行动. 在风暴平息前摧毁通讯中心.
-Taking out this weak GDI position will allow us to reclaim our Sarajevo temple without interruption.  Move to an open area and build your base.  GDI patrols are known to be in the area.  Do not mar the brotherhood's name any further.	消灭这个脆弱的GDI据点将使我们能够不受干扰地夺回我们的萨拉热窝神殿. 前往开阔的地方建立你的基地. 已知GDI巡逻队在该地区, 不要再玷污兄弟会的荣耀了.
-Taking out this weak position of GDI forces will allow us to reclaim our Sarajevo temple without interruption. Move in under the cover of an ion storm - while GDI's communications will be down. Take out the Radar Facility before the storm abates.@@Objective One: Locate and destroy the GDI Radar Facility before the ion storm ends.	摧毁GDI这一薄弱据点, 将使我们能够顺利收复萨拉热窝神殿. 利用离子风暴作为掩护行动 - 此时GDI的通讯将中断. 在风暴结束前摧毁雷达设施.@@目标一: 在离子风暴结束前找到并摧毁GDI雷达设施.
 Tall & Narrow Map	高窄地图
 Tall's Residence	塔尔的住宅
 Tan	
@@ -4184,8 +3546,6 @@ Technicians:  We can shut that fencing down for you, just get us into one of the
 Technology Center	科技中心
 Temp Housing	临时住房
 Temperate	温和的
-Temple of NOD	NOD 神殿
-Temple of Nod	NOD 神殿
 Terminate	终结
 Tesla Coil	磁暴线圈
 Tesla Tank	磁暴坦克
@@ -4193,7 +3553,6 @@ Text to send:	要发送的文本:
 Thank you for playing	感谢游玩
 Thanks for the help!	谢谢你的帮助!
 Thanks! We can use the supplies.  I'll go gather my people.	谢谢! 我们正需要这些补给, 我去叫我的人来
-Thanks! We saw something crash to the east. We also spotted a Nod MCV.  Be careful.	感谢! 我们看到东边有东西坠落. 我们还发现了一辆Nod基地车. 小心些
 That channel is full	那个频道已经满了
 That game channel has closed	那个游戏频道已经关闭了
 That login is already being used.	该登录已被使用.
@@ -4209,15 +3568,7 @@ The Allies have infiltrated one of our nuclear reactors! They have tampered with
 The Allies have infiltrated one of our\rnuclear reactors! They have tampered with\rthe core so that a meltdown is imminent\rwithin 30 minutes. They must not\rsucceed! Enter the base and find any\rremaining technicians. Guide them to the 4\rcoolant stations so they can activate\rthem, then activate the main computer.\rThe security systems have been armed so\rbeware. Kill any Allies you find.	盟军已潜入我方一座核反应堆！他们破坏了堆芯，30分钟\r内就会发生核熔毁，绝不能让他们得逞！进入基地，找到\r所有剩余的技术员，带他们启动4座冷却站，然后启动主\r计算机。安全系统已经启动，务必当心，遇到盟军一律消灭。
 The Allies have stolen a new armor plating from us. With it, they can make structures nearly invulnerable. Their processing plant must be destroyed. @@For this critical a mission, we are allowing you access to Soldier Volkov. Use him and his cybernetic dog to sabotage the Allied control center, allowing our units in the southeast access to the alloy facility.@@The mission is a success when Volkov destroys the control center, and our units destroy the alloy facility.	盟军偷走了我们的新型装甲板，有了它他们能\n让建筑近乎无敌。必须摧毁其加工厂。@@这次关键任务准许你使用沃尔科夫。\n派他和他的机械犬破坏盟军控制中心，\n让我方东南部队能进入合金设施。@@沃尔科夫摧毁控制中心、我方部队摧毁合金\n设施后，任务即告成功。
 The Barn	谷仓
-The Cyborg Commando has been sent in to retrieve you. Once free, rendezvous with your rescue team to the south. Use them to locate and free Oxanna. She will soon be transported to the main GDI facility, optimal chances for success rely on obtaining her before she is transported. After she has been freed, commandeer a GDI transport to make your escape.@@Objective One: Locate and free Oxanna.@@Objective Two: Steal a GDI transport to make an escape.	生化尖兵前去营救你. 获救后, 与救援队会合. 利用他们寻找并救出奥克斯安娜. 她很快将被送往GDI主基地, 成功的关键是要在她被转移前救出她. 救出后, 夺取一辆GDI运输机逃离. @@目标一: 找到并救出奥克斯安娜.@@目标二: 夺取GDI运输机进行撤离.
-The GDI defense perimeter is located here.  Do not destroy any GDI factories during your assault - you will need them to build GDI units under our control.  Once Jake McNeil's inspection detail is in our converted base, attack!  Kill all but McNeil.  Use the special toxin soldiers provided to control McNeil.  Once he has been "persuaded" to help us in our cause, EVAC him as directed.  If he detects the trap, capture him before he can flee the sector.   	GDI哨所位于这里, 你在进攻时不要摧毁任何GDI工厂 - 你需要利用它们建造GDI的单位. 一旦确认杰克·麦克尼尔到达被我们改建的基地, 就发动攻击! 杀了除麦克尼尔的所有人. 使用特殊的毒素步兵来控制麦克尼尔, 当他被"说服"加入我们的事业后, 就按照计划撤离他, 如果他发现这是陷阱, 那就在他逃跑之前抓住他.
-The Infidel, Hassan, has been tracked to this region of Cairo. Build a base and eliminate this would-be pharaoh, the pretender to Kane's throne.@@Objective One: Cross the bridge and destroy the enemies on the far side.@@Objective Two: Deploy your MCV and begin building a base.@@Objective Three: Locate and destroy Hassan's Temple.	异教徒哈桑已被追踪到开罗的这一地区. 建立基地, 消灭这个妄图篡夺凯恩王位的冒牌货.@@目标一: 穿过桥梁, 消灭桥对岸的敌人.@@目标二: 部署你的基地车并开始建设基地.@@目标三: 找到并摧毁哈桑的神殿.
-The Kodiak was lost en route to the Philadelphia. We believe it has crashed somewhere in the area. The Kodiak was carrying the recently recovered Tacitus when it went down. Take a small team and locate the crash site and determine if the Kodiak can be repaired. Recover the Tacitus at all costs. Be advised, there are reports that NOD forces and hostile Tiberian life forms have been sighted in the area. The ion storm is still in full force, so advanced units cannot be used.@END TRANSMISSION.@@First Objective: Find the Kodiak and determine if it can be salvaged.@@Second Objective: Recover the Tacitus and return it to the pickup zone.	科迪亚克号在前往费城的途中失联. 我们知道它在该区域某处坠毁了. 科迪亚克号坠毁时携带了最近回收的塔西佗. 带领一支小队找到坠毁地点, 评估科迪亚克是否还能修复. 无论代价如何, 都要回收塔西佗. 注意, 有报告称该区域出现了Nod部队和敌对的泰伯生命体. 离子风暴仍在持续发生, 故无法使用高级单位. @通讯结束.@@目标一: 找到科迪亚克并评估是否可回收. @@目标二: 回收塔西佗并送回接收区.
-The Messiah Returns	NOD 01: 弥赛亚归来
 The Molotov brothers, prominent arms dealers for our comrades in foreign lands, are suspected of having dealings with the Allies. Such an idea is preposterous, but the Molotov brothers have access to sensitive information, and we must know the truth of the matter.@@Use your spy to infiltrate the compound and observe the brothers activities.@@If they are indeed involved with the Allies, return to your drop-off point, signal for reinforcements, and deal with them as all traitors are. Kill them.	莫洛托夫兄弟是我国海外同志的重要军火商，\n涉嫌与盟军有来往。这种想法荒谬，\n但他们掌握敏感情报，我们必须查明真相。@@派间谍潜入庄园，观察兄弟俩的活动。@@若他们确实与盟军勾结，返回空投点呼叫援军，\n按叛徒的下场处置他们。杀了他们。
-The Nod base in this sector has been overrun by Tiberium life forms. Weedeaters have proven to be effective against the Tiberium creatures, but we must move reinforcements in quickly before the base is completely destroyed. Once the situation has been stabilized, the GDI base in the area must be eliminated.@@Objective One: Locate and secure the old base.@@Objective Two: Destroy the GDI base.	该地区的Nod基地已被泰伯生命体占领, 回收者对它们效果显著, 但我们必须在基地被完全摧毁之前迅速派遣增援部队. 局势稳定下来后, 必须消除该地区的GDI基地.@@目标一: 找到并保护旧基地.@@目标二: 摧毁GDI基地.
-The Nod forces that attacked Phoenix Base have been traced back to a small base in this sector. Orders received from GDI Command state that the Nod base must be destroyed. However, there is a significant civilian population in the immediate area that must be evacuated by ORCA Transport before the fighting gets too heavy. Before the Transports can safely land, all seven SAM sites must be destroyed. Once the civilians have been evacuated, the Nod base can be destroyed.@@Objective One: Deploy the M.C.V. and begin building a base.@@Objective Two: Destroy all Nod SAM sites.@@Objective Three: Destroy the Nod base.	袭击费城基地的Nod部队已经追溯到这个区域的一个小基地. GDI指挥部下令必须摧毁该Nod基地. 但该区域内有大量平民, 必须在战斗加剧前由奥卡运输机撤离. 在运输机能够安全着陆之前, 必须摧毁七个萨姆飞弹发射阵地. 平民被疏散后, 就可以放心地摧毁Nod基地.@@目标一: 部署基地车开始建造基地.@@目标二: 摧毁所有萨姆飞弹发射台. @@目标三: 摧毁Nod基地.
-The Nod forces that attacked our Phoenix base are in this sector.  Their base must be destroyed in order to secure the region.  However, there is a significant civilian population requiring evacuation.  GDI transports will evacuate the civilians once all Nod SAM sites are destroyed.  The Nod base can then be safely terminated.	袭击费城基地的Nod部队就在这个区域. 他们的基地必须被摧毁, 以确保该地区的安全. 但是, 有大量平民需要撤离. 当所有Nod导弹基地被摧毁后, GDI运输车就会撤离平民, 之后就可以安全地清除Nod基地.
 The Philadelphia has been destroyed!	费城空间站被摧毁了!
 The Philidelphia has left ICBM range.	费城空间站已脱离洲际弹道导弹的射程
 The Philidelphia is passing within ICBM Range.	费城空间站正进入洲际弹道导弹射程内
@@ -4229,41 +3580,25 @@ The Temple is under attack!	神殿遭到攻击!
 The Westwood online support library is either missing or invalid. Please reinstall the shared internet components from your CD.	Westwood在线支持库缺失或无效. 请从CD重新安装共享的internet组件.
 The World Domination Tour information was either not downloaded or is corrupt.	世界统治之旅信息未下载或已损坏.
 The active World Domination Tour territories have changed.  Relocating to new front line...	世界统治之旅的活跃地区已经发生了变化, 搬迁到新的前线...
-The alien craft is located in this region - find it!  You must utilize your stealth advantage, as the area is infested with GDI.  Once the craft is located, get an engineer inside to retrieve the Tacitus.  Should you encounter Vega's forces, consider them expendable.	外星飞船就在这个地区 - 找到它! 你必须利用你的隐形优势, 因为这个地区到处都是GDI. 一旦找到飞船, 派一名工程师进去取回塔西佗. 如果你找到维加的部队, 别怕浪费, 他们是可以牺牲的.
-The alien craft is located in this region. FIND IT! The area is infested with GDI, so stealth would be to your advantage. Once the craft is located get an engineer inside to retrieve the Tacitus. And, should you encounter Vega's forces - consider them expendable.@@Objective One: Locate the crashed UFO and retrieve Kane's artifacts.@@Objective Two: Stop the transport of the Tacitus at all costs.	外星飞船位于这个地区, 找到它! 这个地区到处都是GDI, 所以隐形对你十分有利. 一旦找到飞船, 让一名工程师进去取回塔西佗. 另外, 如果你遇到维加的部队, 放心用, 他们是可以牺牲的.@@目标一: 找到坠毁的不明飞行物并为凯恩取回塔西佗.@@目标二: 不惜一切代价阻止塔西佗的运输.
 The allied pigs have developed a new weapon called the Chronotank. This weapon appears to share tehnology with their despised Chronosphere, allowing it to chronoshift by itself.@@They are testing this new weapon on an island that rightfully belongs to the Soviet Empire. New weapon or not, this island will be ours.@@Establish a base and deploy your troops accordingly. The allies have the advantage of a natural ridge barrier, but do not let it stop you. Let no trace of the allies remain on our island.	盟军研制出一种名为超时空坦克的新武器，\n似乎沿用其臭名昭著的超时空技术，\n可自行传送。@@他们正在本属于苏维埃帝国的岛屿上测试。\n不管是不是新武器，这座岛必须归我们。@@建立基地并相应部署部队。盟军占据天然山脊，\n但别被它挡住。岛上不能留下任何盟军痕迹。
 The channel ban on %s has been removed	对 %s 的频道禁令已被移除
 The church was destroyed.	教堂被摧毁。
 The convoys have been traced back to a Soviet atomic processing station. We need this facility destroyed, and all of the nuclear cargo safely neutralized.@@Establish your base, and destroy the Soviet processing center. In addition, no Soviet convoy trucks must be allowed to leave the area -- we can't have our operations into Moscow threatened by nuclear attack.	车队行踪已追溯到一座苏军核材料加工站。\n必须摧毁该设施，并安全处置所有核货物。@@建立基地，摧毁苏军加工中心。同时不能让\n任何苏军卡车离开——我们的莫斯科行动不能\n受到核打击威胁。
-The death of Tratos has caused open revolt among the mutant population. They believe the local food and water supplies have been poisoned and are attacking the local supply depot. This has aggravated civilian tensions in the area causing armed conflict between the two factions.@@Deploy your squad and quell the rioting.  Prevent casualties and damage on BOTH sides of the conflict. To this end we have equipped your infantry with non-lethal weaponry. In addition, you must prevent the destruction of the depot as it supplies all of the relocated civilians and mutants in the area.@END TRANSMISSION.@@First Objective: Neutralize the four riot leaders without killing any of the civilians or mutants.@@Second Objective: Prevent the Supply Depot from being destroyed.	特拉托斯的死引发了变种人群体的公开暴动. 他们认为当地的食物和水源被下了毒, 正在攻击当地的补给仓库. 这加剧了该地区民众的紧张局势, 导致双方发生武装冲突. @@派遣你的队伍平息骚乱. 防止冲突双方人员伤亡和财产损失. 为此, 我们为你的步兵配备了非致命武器. 此外, 你必须防止补给仓库被毁, 因为它为该地区所有被安置的平民和变种人提供补给.@通讯结束.@@目标一: 制服四名暴乱头目, 且不得伤害任何平民或变种人.@@目标二: 防止补给仓库被毁.
 The display mode will be changed. If there is a problem with the new display mode then wait and the old mode will be restored.	显示模式将更改. 如果新显示模式有问题, 请等待恢复旧模式.
 The download failed, please check your connection and try again later.	下载失败, 请检查您的连接, 稍后重试.
-The first step in our Tiberium evolution requires the fertilization of the land with new indigenous life forms. We will use this new life to educate those who wish to interfere with its progress. Locate and repair the bridge leading to the Genesis Pit before using the Toxin Soldiers to "persuade" the nearby civilians to aid us in our cause.@DATA LINK CLOSED.@@First Objective: Remain hidden from the GDI forces in the area.@@Second Objective: Use drugged civilians to lure life forms out of the Genesis Pit to cleanse the region.	泰伯利亚进化的第一步是用新的本土生命体来肥沃土地. 我们将利用这些新的生命体"教育"那些试图干涉其进展的人. 在使用毒素步兵"说服"附近平民协助我们之前, 先找到并修复通往创世纪坑的桥梁. @数据链接关闭.@@目标一: 避免被GDI部队发现.@@目标二: 利用被下药的平民诱导生命体走出创世纪坑, 以净化该区域.
 The host has changed game options, press accept if you're ready.	房主已更改游戏选项, 如果您准备好了, 请点击接受.
 The host has selected	主机已选择
-The hydroelectric dams in this area provide Vega's island fortress with almost limitless power. Destroying the dams will seriously cripple Vega's perimeter defenses and allow GDI to bring more weapons to bear against Vega's base.@@The dams are heavily fortified, so attacking them directly is not the best option. Surveillance indicates the key to destroying the dams lies in the destruction of two regulator stations. Without them, the dams' generators will overload and the dams will self destruct.@@Objective One: Destroy the dams any way possible.	该地区的水力发电大坝为维加岛的堡垒提供了几乎无限的电力. 摧毁水坝将严重削弱维加的周边防御, 使GDI能动用更多武器攻击维加基地.@@大坝防御严密, 因此直接攻击它们不是最好的选择. 侦察显示, 摧毁大坝的关键在于摧毁两个调节站. 没有它们, 大坝的发电机将会过载, 导致大坝自毁.@@目标一: 尽一切可能摧毁水坝.
 The infidel Hassan has been tracked to this region of Cairo.  Build a base and remove the usurper.	异教徒哈桑被追踪到开罗的这个地区. 建立一个基地, 除掉这个篡位者.
-The informant must make contact with the mutants south of the GDI base.  Use the mutants to protect the informant and to eliminate GDI patrols.  Reinforcements will arrive after you have secured the railway tunnel here.  Use them to locate and destroy the research facility.  The mutants, of course, are expendable.	线人必须与GDI基地以南的变种人取得联系. 利用变种人来保护线人, 并消灭GDI巡逻队. 等你把这里的铁路隧道修好后, 援军就会到达. 用它们来摧毁研究设施. 当然, 变种人也是可以牺牲的.
 The installed version of the Westwood Online support library is too old. Please reinstall the shared internet components from your CD.	Westwood Online支持库的安装版本太旧. 请从CD重新安装共享的internet组件.
-The large dams that power Vega's base lie in this sector.  Destroying them will temporarily drain power from his base.  To aid you in your objective, attack his island facility before he can bring new generators online.  The dam can be destroyed by disabling the two regulator stations in this sector.  GDI air support will be available if you can find a way to contact them and confirm your target. 	为维加的基地供电的大型水坝就在这个区域. 摧毁它们会暂时中断敌人基地的能源. 为了帮助你完成目标, 在他把新的发电机上线之前攻击他的岛上设施. 大坝可以通过关闭该区域的两个调节站而被摧毁. 如果你能找到与GDI空军联系的方法, 那么你可以得到他们的空中支援.
 The last of the Soviet's Siberian forces have wandered out onto the ice wastes, where they've established a base. Finish off their fortifications so our Allied forces will have no trouble moving through this area on their way to Moscow.@@The mission is complete when all Soviet forces and structures are destroyed.	苏军西伯利亚残部已流窜到冰原并建立基地。\n摧毁其防御工事，让盟军能顺利穿过此地向\n莫斯科推进。@@消灭所有苏军部队和建筑即完成任务。
-The life forms are located in a tiberium accelerated staging area called the Genesis Pit.	这些生命体位于一个被称为创世坑的泰矿加速集结地
-The mutant female may be trying to reach the underground railway system located in New Detroit.  Move in and control the station before she arrives.  If she boards the train, you must stop it immediately.  This may be our last chance of capturing the abomination.	这个女变种人可能正试图到达位于新底特律的地下铁路系统, 我们要在她到达之前控制车站. 如果她登上了火车, 你必须立即将其拦截, 这可能是我们抓住这可憎之物的最后机会.
-The mutant female may be trying to reach the underground railway system located in New Detroit. Move in and control the station before she arrives. If she boards the train then it must be stopped. This may be our last chance at capturing the abomination.@@Objective One: Locate the train station in the area and capture it before Umagon flies in and boards the train to escape into the underground.@Objective Two: If Umagon boards the train before you have captured the station then you must stop the train before it leaves the region. Destroy the locomotive and we will be able to capture Umagon.	那名女性变种人可能正试图前往新底特律的地下铁路系统. 在她抵达之前, 赶往并控制车站. 如果她登上火车，必须将其拦下. 这也许是我们抓住这个异类的最后机会. @@目标一: 在乌玛贡登上火车之前, 找到该区域的火车站并将其占领. @@目标二: 如果在你占领车站之前乌玛贡已登上火车, 则必须在火车离开该地区前将其拦截并抓捕乌玛贡.
-The mutant vermin have once again made themselves known to us. They have stolen the Tacitus that I...we have worked so hard to obtain. If Kane's vision is to be fulfilled, we must find the mutant encampment and recover the Tacitus. Once it is safely removed, terminate any mutants who decide to remain in the area. Perhaps this will teach them not to interfere with us ever again.@DATA LINK CLOSED.@@First Objective: Locate the mutant encampment.@@Second Objective: Recover the Tacitus and return it to the drop zone.@@Third Objective: Destroy all remaining mutant forces.	变种害兽再次现身. 他们偷走了我...我们费尽心力获得的塔西佗. 若要实现凯恩的愿景, 我们必须找到变种人营地并夺回塔西佗. 安全取回塔西佗后, 消灭任何选择留在该区域的变种人. 也许这能教训他们以后不要再来挑衅我们. @数据链接关闭.@@目标一: 找到变种人营地. @@目标二: 夺回塔西佗并送回空投区. @@目标三: 消灭所有剩余的变种人部队.
-The mutants are being held on an island in this sector.  We can spare a small force to attempt a rescue.  The area leading to the island is heavily guarded.  If you are detected, more Nod forces will arrive.  Avoiding Nod patrols is advised.  You must rescue all ten mutants and lead them to the dust-off zone.  Periodic airstrikes will be available.	变种人被关押在这里的一个岛上, 我们可以抽出一小部分力量去营救. 通往该岛的区域戒备森严, 如果你被发现, 更多的Nod部队将会到达. 建议避免与Nod巡逻队接触. 你必须营救所有变种人, 并将他们带到撤离区, 同时我们将定期对敌人进行空袭.
 The orders were clear commander - NO DEATHS!	命令很明确, 指挥官——没有死亡!
 The other system hung up.	对方系统已挂断。
 The other system is not responding.	对方系统无响应。
 The requested color is already taken.	请求的颜色已采用.
-The research facility in this sector must be destroyed before the GDI scientists perfect their Tiberium reduction technology. If Nod forces are to establish a base in the area, the GDI patrols must be eliminated. The mutants may prove to be useful allies.@@Objective One: Contact the mutants@@Objective Two: Clear GDI forces away from the tunnel and main road.@@Objective Three: Locate the research facility.@Objective Four: Destroy the research facility.	在GDI科学家完善他们的泰伯利亚清除技术之前, 必须摧毁本区域的研究设施. 若Nod部队要在此地建立基地, 必须清除GDI的巡逻部队. 变种人或许能成为有用的盟友. @@目标一: 与变种人接触. @@目标二: 清除隧道和主干道上的GDI部队. @@目标三: 找到研究设施.@@目标四: 摧毁研究设施.
-The road through this sector is a vital supply link. If a foothold is firmly established and a Tiberium Waste Facility is built, Nod chemical missiles can be launched from the region. The GDI base in the area has no defense against the missiles, and can be destroyed at your leisure once the waste convoys start arriving.@@Objective One: Establish a base and build a Tiberium Waste Facility@@Objective Two: Destroy the GDI base.	本区域是至关重要的补给通道. 如果能在此牢牢建立据点并建造一座泰矿物质回收厂, Nod就能从该地区发射化学导弹. 该区域的GDI基地对此毫无防御, 一旦运输车抵达, 你可以随时将GDI摧毁.@@目标一: 建立基地并建造一座泰矿物质回收厂. @@目标二：摧毁GDI基地.
 The second piece of the Tacitus is rumored to be held inside an ancient temple outside of La Paz, Bolivia. Ghoststalker and one of our archaeologists will assist you in locating the temple and retrieving the Tacitus.@We also have a new unit for you to test: it's called the Juggernaut and is our new long-range artillery unit. Be advised: this area is completely uncharted.@END TRANSMISSION.@@First Objective: Reconnoiter the area and identify the Temple of the Tacitus.@@Second Objective: Recover the Tacitus from the temple and proceed to the designated airlift zone.	据传塔西佗的第二块碎片被藏在玻利维亚拉巴斯外的一座古老神殿中. 幽灵行者和我们的考古学家将协助你找到该神殿并取回塔西佗. @我们还为你准备了一种新单位供测试: 它被称为"巨兽", 是我们的新型远程火炮单位. 请注意: 该区域是完全未知的. @通讯结束.@@目标一: 侦察区域并确认塔西佗神殿的位置.@@目标二: 从神殿中回收塔西佗并前往空投区.
 The serum within the tranquilizers they use will make them more accommodating to our plans.	他们使用的镇静剂中的血清会使他们更适应我们的计划
 The situation is critical! The Soviets have taken over a small research base in the north. During the conflict, a chronosphere was badly damaged. We fear it could explode.@@Inside the base is a group of scientists that were captured during the takeover. They must be rescued before the chronosphere explodes. Fight your way back into the base and retrieve them.@@Be careful -- there is only one way in and out of the base, a lone bridge. It must be protected to ensure evacuation.	情况危急！苏军占领了北方一座小型研究基地，\n交火中一台超时空传送仪严重受损，\n恐有爆炸危险。@@基地内有一批被俘科学家，必须在爆炸前救出。\n打回基地，把他们带出来。@@小心——基地只有一座桥进出，必须守住它以\n保障撤离。
 The source of the ant's activity has been pinpointed in this area. We suspect that their nests are in this area -- they must be destroyed @@A team of civilian specialists are en-route to your location. Use them to gas all the ant nests in the area. In addition, destroy all ants that you encounter.@@Be careful -- these things can chew through anything. Good luck.	蚂蚁活动的源头已在本地区锁定。我们怀疑\n它们的巢穴就在这里——必须将其彻底摧毁。@@一支平民专家小队正前往你的位置。\n用他们向所有蚁巢施放毒气。此外，\n消灭你遇到的所有蚂蚁。@@小心——这些东西能啃穿任何障碍。\n祝你好运。
-The temple has been discovered, NOW DESTROY the GDI trespassers.	神殿已被发现, 现在摧毁所有GDI入侵者
-The train transporting the mutants is headed to this power grid.  The grid powers the missile complex.  Merely destroying the grid is inadequate: Nod will compensate by building more power plants at the base.  Use all the mutants to plant C4 charges on all the power plants.  We'll detonate the C4 when we attack the missile complex.	运送变种人的火车正驶向这个电网. 这个电网为导弹阵列供电力. 但仅仅摧毁电网是不够的: Nod将通过在基地建造更多的发电厂来弥补. 派遣变种人在所有发电厂上安装C4炸药, 当我们向导弹系统发动攻击时再引爆.
 The traitors are coming, destroy the bridge!	叛徒来了, 摧毁这座桥!
 There are already 2 players with your serial# in that game.	游戏中已有2名玩家使用与你相同的序列号.
 There are no more free slots in that game for your side	你方在那场比赛中没有更多的免费槽位了
@@ -4274,19 +3609,13 @@ They are getting too demanding!	他们越来越贪心了！
 They are sending a transmission to Sarajevo now.	他们正在向萨拉热窝发送信号
 They're asking for more information.	他们要求提供更多情报。
 Thief	盗贼
-Third Objective: Assassinate Tratos.	目标三: 刺杀特拉托斯
-Third Objective: Destroy all GDI and civilian structures in the region.	目标三: 摧毁该地区的所有GDI和民用建筑
-Third Objective: Destroy all Mutant forces.	目标三: 摧毁所有变种人部队
-Third Objective: Destroy all of CABAL's forces.	目标三: 摧毁CABAL的所有部队
 Third Objective: Prevent transportation of the last section of the core.	目标三: 阻止最后一段核心的运输
 Third Objective: Retreat to the Montauk.	目标三: 撤退到蒙托克
 Third Objective: Return the Tacitus to the drop zone beacon.	目标三: 将塔西佗返回下降区信标
 Third launcher deployed. Objective complete.	第三个发射装置已经部署. 目标完成
 This can't be good.	这不可能是好事
-This chemical supply station is providing vast quantities of Tiberium toxins to a number of Nod research programs in the area. Destroying this site will seriously hinder further Nod research, and prevent this base from transporting reinforcements to others in the sector.@@Intelligence reports advise caution when near any of the chemical tanks and facilities, as the toxins contained within are highly corrosive and equally deadly to soldiers and vehicles.@@Objective One: Find a suitable location for a base. Objective Two: Destroy the Nod Chemical station.	该化学补给站正向本区域多个Nod研究项目提供大量泰伯利亚毒素. 摧毁此地将严重阻碍Nod的后续研究, 并阻止该基地向本区其他地点输送援军. @@情报提醒: 靠近任何化学罐体或设施时务必小心, 其中的毒素具有极强腐蚀性, 对士兵和载具都同样致命.@@目标一: 寻找合适地点建立基地.@@目标二: 摧毁Nod化学补给站.
 This is it -- the final confrontation! The Soviets have no where to run now. The only thing that remains is topple the Soviet seat of power. Destroy everything to make sure that no one takes Stalin's place. No sorrow. No pity. No remorse.	决战时刻到了！苏军已无处可逃，只剩推翻其\n权力核心。摧毁一切，别让任何人取代斯大林。\n不悲伤，不怜悯，不留情。
 This is it -- the final confrontation! The\rSoviets have nowhere to run now. The\ronly thing that remains is to topple the\rSoviet seat of power. Destroy everything\rto make sure that no one takes Stalin's\rplace. No sorrow. No pity. No remorse.	最终的决战到了！敌军已无处可逃。你唯一要\r做的是推翻敌人的政权，摧毁所有的东西，不\r能让任何人取代其首脑而同盟军作对。无须哀\r惜，怜悯，自责。
-This is it Commander! Take out CABAL fast and hard: No mercy and no surrender. Find a way to get inside his defenses and take out the core. GDI forces are distracting CABAL and now is the perfect time to crush CABAL once and for all.@DATA LINK CLOSED.@@First Objective: Build your base and survive the initial onslaught from CABAL.@@Second Objective: Capture the 3 control stations to shut down the laser fences and firestorm defense system protecting CABAL.@@Third Objective: Destroy CABAL’s core.	就是现在, 指挥官! 猛烈地痛击CABAL, 毫不留情, 绝不手软.找到进入防线的途径, 摧毁CABAL核心. GDI部队正在牵制CABAL, 现在正是彻底粉碎他的最佳时机. @数据链接关闭.@@目标一: 建立基地并挺过CABAL的首次猛攻. @@目标二: 占领3个控制站以关闭保护CABAL的激光围栏和火风暴防御系统. @@目标三: 摧毁CABAL的核心.
 This map has a %d player max.  The max includes human and AI players.	这张地图有%d玩家上限. 上限包括人类和电脑玩家.
 This map is under redesign.	这张地图正在重新设计中
 This may give the host	这可能会交给主机
@@ -4294,49 +3623,6 @@ This product requires a 16bit pixel depth!	此产品需要16位像素深度!
 This war is wrong! Down with Stalin!	这场战争是错误的！打倒斯大林！
 Threat Rating Node	威胁等级节点
 Threaten Civilians	威胁平民
-Tiberian Fiend	泰伯野兽
-Tiberian Sun	泰伯利亚之日
-Tiberian Sun (Original)	泰伯利亚之日 (原版)
-Tiberian Sun - Firestorm	泰伯利亚之日 - 火焰风暴
-Tiberian Sun -- Official Rules of Engagement	泰伯利亚之日 -- 官方交战规则
-Tiberian Sun BattleClans	泰伯利亚之日BattleClans
-Tiberian Sun Disk %d	泰伯利亚之日光盘 %d
-Tiberian Sun Has Encountered Difficulty	泰伯利亚之日遇到了问题
-Tiberian Sun Players	泰伯利亚之日玩家
-Tiberian Sun game channels	泰伯利亚之日游戏频道
-Tiberian Sun has encountered an internal error	泰伯利亚之日遇到了一个内部错误
-Tiberian Sun is unable to detect your CD ROM drive.	泰伯利亚之日无法检测到您的CD ROM驱动器.
-Tiberian Sun will now restart to update itself.	泰伯利亚之日现在将重新启动以进行自我更新.
-Tiberium	泰伯利亚矿
-Tiberium (Blue)	泰伯利亚 (蓝色)
-Tiberium (Green)	泰伯利亚 (绿色)
-Tiberium (Large)	泰伯利亚 (大)
-Tiberium Aboreus	红色泰矿
-Tiberium Amount:	泰矿数量:
-Tiberium Cruentus	巨型泰矿
-Tiberium Fields:	泰矿田:
-Tiberium Floater	泰伯利亚漂浮物
-Tiberium Harvested By	泰伯利亚矿采集方
-Tiberium Lifeforms	泰伯生命体
-Tiberium Missile launched.	泰伯利亚导弹已发射
-Tiberium Off	泰伯利亚矿：关
-Tiberium On	泰伯利亚矿：开
-Tiberium Refinery	泰矿精炼厂
-Tiberium Riparius	绿色泰矿
-Tiberium Silo	泰矿储存仓
-Tiberium Tree	泰伯利亚树
-Tiberium Veins	泰伯利亚脉络
-Tiberium Vinifera	蓝色泰矿
-Tiberium Waste Facility	泰矿物质回收厂
-Tiberium grows quickly.	泰伯利亚矿快速生长。
-Tiberium lifeform detected.	检测到泰伯生命体
-Tiberium waste convoy approaching.	泰矿物质运输车正在靠近
-Tiberium will grow.	泰伯利亚矿会生长。
-Tiberium will spread.	泰伯利亚矿会扩散。
-Tiberium:	泰伯利亚
-TiberiumCrystal01	泰伯利亚水晶01
-TiberiumCrystal02	泰伯利亚水晶02
-TiberiumShard	泰伯利亚碎片
 Tick Tank	蜱虫坦克
 Tile Object	地块物件
 Time	时间
@@ -4358,7 +3644,6 @@ Titan	泰坦
 Title Movie	片头影片
 To %s:	致 %s:
 To All:	致所有人:
-To bait the Tiberium life forms, lure them out with the drugged civilians.	通过激怒泰矿生物, 把他们和被麻醉的平民一起引诱出来
 To build or train left-click on the icons located in the sidebar.	要建造或生产, 请左键点击侧边栏中的图标
 To deploy a vehicle select it, place the cursor over the vehicle and left-click on it.	要部署载具, 先选择它, 然后将光标移至载具上, 最后左键点击
 To gain access to the Genesis Pit repair the bridge to the north of your location.	要进入创世坑, 请修复您所在位置以北的桥梁
@@ -4380,7 +3665,6 @@ Tomorrow, the attack on Germany begins,\rbut today, we must protect our facility
 Tone Dial	按键式拨号
 Tone Dialing	音频拨号
 Too many civilian structures have been lost.	失去了太多的民用建筑
-Too many mutant structures have been lost.	太多的突变结构已经丢失
 Tooltips	工具提示
 Tournament	锦标赛
 Tournament Game	锦标赛游戏
@@ -4402,10 +3686,6 @@ Transport	运输艇
 Transport Helicopter	运输直升机
 Transport has arrived.	运输机已抵达
 Transport lost.	失去运输机
-Tratos	特拉托斯
-Tratos is being held in a hospital prison facility within this sector.  Avoid detection and rescue Tratos from the facility.  Once he is out, a transport will be sent in to evacuate him.  Once Tratos is clear, destroy all Nod forces in the area to prevent further experimentation.	特拉托斯被藏在本区的一所监狱设施中, 潜入并救出他. 他出来之后, 我们会派一辆运输车来带他撤离. 特拉托斯安全之后, 摧毁该地区所有Nod部队以阻止他们继续实验.
-Tratos: Fight them my children, for the fate of our people.	特拉托斯: 族人们, 为了我们种族的命运, 与他们战斗
-Tratos: You have killed enough of my children, take me and be done with this violence.	特拉托斯: 你们已经杀了我太多族人, 带我走吧, 结束这暴力
 Tree	树
 Trenches	战壕
 Triceratops	三角龙
@@ -4470,14 +3750,12 @@ USER SIGNED OFF!	用户已签名:
 USERS:	用户:
 Ukraine	乌克兰
 Umagon	乌玛贡
-Umagon has requested help to rescue her people from a Nod prison. The prison is located on an island to the east. Nod has a strong force in the area, both in outposts and spread through the nearby city. We have limited resources and no reinforcements are available, so avoiding patrols is vital to your success. Umagon has a team in the area already - if you can find them, they may assist you. Make your way to the prison and release the hostages. Once the prison is secure, we will send a transport to evacuate Umagon's people. There may be SAM sites nearby, so make sure the way is clear for the transport.@@Objective One: Locate the Nod prison.@@Objective Two: Release and evacuate the prisoners.	乌玛贡请求协助营救她的族人, 他们被关押在东边的一座Nod监狱中. Nod在该区域部署了大量兵力, 无论是在前哨还是在附近的市区, 我们的资源有限, 且没有增援部队, 因此需要尽可能避开巡逻队. 乌玛贡已有一支小队在该区域, 如果你能找到他们, 他们可能会提供帮助. 前往监狱并释放人质. 一旦监狱被控制, 我们将派遣运输机撤离乌玛贡的族人. 附近可能存在地对空导弹阵地, 请确保运输路径安全. @@目标一: 找到Nod监狱.@@目标二: 释放并撤离人质.
 Umagon: My people are nearby.	乌玛贡: 我的人就在附近
 Umagon: My people are waiting somewhere to the north.	乌玛贡: 我的族人在北方某处等着
 Unable to find modem. Check	找不到调制解调器，请检查
 Unable to find modem. Check power and cables.	找不到调制解调器. 检查电源和电缆.
 Unable to initialize	无法初始化
 Unable to initialize network!	无法初始化网络！
-Unable to join original Tiberian Sun game with Firestorm enabled.	无法在火焰风暴开启的情况下加入原版泰伯利亚之日的游戏.
 Unable to play Direct Sound primary buffer.	无法播放Direct Sound主缓冲区.
 Unable to play; scenario	无法进行游戏；任务
 Unable to play; scenario not found.	无法继续; 未找到场景.
@@ -4509,14 +3787,9 @@ Use engineers to operate computers	让工程师去使计算机运转起来
 Use main terminal to shut down core	用主终端关闭反应堆核心
 Use the ARCHAEOLOGIST to retrieve the Tacitus.	使用考古学家检索塔西佗
 Use the LST to the north.	使用北方的登陆艇。
-Use the Mobile EM-Pulse tanks to stop any mutant vehicles.	使用移动电磁脉冲坦克阻止所有变种人载具
 Use the Toxin soldiers to capture civilians.	使用毒素步兵抓捕平民
-Use the Weedeater units to harvest the Tiberium veins.	使用除草机单位采集泰伯利亚矿脉
-Use the cyborg commando and his team to locate the bio-toxin tanker trucks.  Both trucks must reach the convoy point here if they are to arrive in time to aid you in your assault against the research facility.  GDI patrols are known to be in the area.	使用生化尖兵来定位生物毒素油罐车. 两辆卡车必须到达护送点才能一起出发, 并引导你攻击研究设施. 情报显示, 在该地区附近还有GDI的巡逻队.
-Use the riot troops to force civilians and mutants to retreat.	使用防暴部队迫使平民和变种人撤退
 Use the truck to transport the Tacitus when you locate it.	找到塔西佗后, 用卡车运输
 Use three point turn logic.	使用三点转向逻辑。
-Use your ENGINEER to steal an EVA unit from GDI's RADAR FACILITY.	让你的工程师从GDI的雷达设施里窃取一个EVA单位
 User %s was kicked out of channel %s by %s	用户 %s 被 %s 踢出频道%s
 User chat channels	用户聊天频道
 User has find disabled	用户已禁用查找
@@ -4541,13 +3814,11 @@ VEINHOLES	脉络孔
 VEINHOLES:	脉络孔:
 VELOCIRAPTOR	迅猛龙
 VERY ABUNDANT	非常丰富
-VERY ABUNDANT TIBERIUM	非常丰富的泰矿
 VERY ABUNDANT WATER	非常丰富的水
 VERY FEW	非常少
 VERY FEW CITIES	非常少的城市
 VERY FEW CLIFFS	非常少的悬崖
 VERY FEW HILLS	非常少的山丘
-VERY FEW TIBERIUM FIELDS	非常少的泰矿
 VERY HEAVY	非常厚重
 VERY HEAVY VEGETATION	非常厚重的植被
 VERY HIGH	非常高
@@ -4556,7 +3827,6 @@ VERY LOW	非常低
 VERY LOW ACCESSIBILITY	非常低的可访问性
 VERY MANY	非常多
 VERY SCARCE	非常稀缺
-VERY SCARCE TIBERIUM	非常稀缺的泰矿
 VERY SCARCE WATER	非常稀缺的水
 VERY SPARSE	非常稀疏
 VERY SPARSE VEGETATION	非常稀疏的植被
@@ -4575,7 +3845,6 @@ VIEW THE TOURNAMENT LADDER	查看锦标赛天梯
 VILLAGE WELL	村中水井
 VILLAGER: MY GOD! MEN ARM YOURSELVES!	村民:我的天啊!男人武装自己!
 VILLAGER: THANKS FOR THE WARNING.  HERE'S	村民: 谢谢你的提醒. 这是
-VILLAINESS IN DISTRESS	NOD 08: 困境中的恶兽
 VISCEROID	器官兽
 VISIT SCENIC LAS VEGAS	游览拉斯维加斯风景区
 VISUAL CONTROLS	画面设置
@@ -4591,7 +3860,6 @@ Valuable Minerals	贵重矿物
 Vector	矢量
 Vega's Pyramid	维加的金字塔
 Vega's base is secreted on an island in this sector.  Reaching it will be difficult, as there is only one overland access.  Your best chance of success lies in the use of amphibious APCs to land on the island and penetrate Vega's defenses.  Once on the island, destroy Vega's facility and command center.	维加的基地在这里一个岛上. 要从陆上到达那里会很困难, 因为只有一条通道. 而你最好选择使用运兵车登陆岛屿并穿过维加的防御. 上岛之后, 立即摧毁维加的设施和指挥中心.
-Vega's base of operations is in the area. It is heavily guarded by SAM sites, and a secondary outpost provides reinforcements. Destroy all Nod forces in the area, but capture Vega's Pyramid intact - there is information there that we can use. You will have only limited troops until the SAM sites are neutralized one way or another.@@Objective One: Destroy the Nod base.@@Objective Two: Capture Vega's Pyramid.	维加的作战基地位于此区域, 受到地对空导弹阵地的严密防护, 另有一个次级前哨提供增援. 消灭该区域内所有Nod部队, 但要完整地占领维加的金字塔 - 其中包含我们可利用的重要情报. 在地对空导弹阵地被清除之前, 你只能使用有限的部队.@@目标一: 摧毁Nod基地.@@目标二: 夺取维加的金字塔.
 Vegetation:	植被:
 Veinhole Monster	脉络孔怪物
 Veinhole Monster Dummy	脉络孔假人
@@ -4600,13 +3868,11 @@ Veinholes	脉络孔
 Veinholes:	脉络孔:
 Velociraptor	迅猛龙
 Very Abundant	非常丰富
-Very Abundant Tiberium	非常丰富的泰矿
 Very Abundant Water	非常丰富的水
 Very Few	非常少
 Very Few Cities	非常少的城市
 Very Few Cliffs	非常少的悬崖
 Very Few Hills	非常少的山丘
-Very Few Tiberium Fields	非常少的泰矿
 Very Heavy	非常厚重
 Very Heavy Vegetation	非常厚重的植被
 Very High	非常高
@@ -4615,7 +3881,6 @@ Very Low	非常低
 Very Low Accessibility	非常低的可访问性
 Very Many	非常多
 Very Scarce	非常稀缺
-Very Scarce Tiberium	非常稀缺的泰矿
 Very Scarce Water	非常稀缺的水
 Very Sparse	非常稀疏
 Very Sparse Vegetation	非常稀疏的植被
@@ -4633,7 +3898,6 @@ View the tournament ladder	查看锦标赛天梯
 Village Well	村中水井
 Villager: My God! Men arm yourselves!	村民:我的天啊!男人武装自己!
 Villager: Thanks for the warning.  Here's	村民: 谢谢你的提醒. 这是
-Villainess in Distress	NOD 08: 困境中的恶兽
 Visceroid	器官兽
 Visit Scenic Las Vegas	游览拉斯维加斯风景区
 Visual Controls	画面设置
@@ -4657,9 +3921,6 @@ WAREHOUSE	仓库
 WARFARE	战争
 WARNING	警告
 WARNING - UNABLE TO CREATE DIRECT SOUND OBJECT.	警告 - 无法创建Direct Sound对象.
-WARNING: DO NOT KILL CIVILIANS OR MUTANTS!	警告: 不要伤害平民或变种人!
-WARNING: ION STORM APPROACHING.	警告: 离子风暴即将来临.
-WARNING: ION STORM HERE!	警告: 离子风暴来了!
 WARNING: MISSION CRITICAL UNIT UNDER ATTACK.	警告: 关键任务单位受到攻击
 WARSAW	华沙
 WASTELAND	荒原
@@ -4671,15 +3932,9 @@ WATER:	水体:
 WAYPOINT MODE	路径点模式
 WAYSTATION	中转站
 WCHAT NOT INSTALLED. PLEASE	未安装 Wchat，请
-WDT GDI PLAYERS	WDT GDI 玩家
-WDT GDI Players	WDT GDI 玩家
-WDT NOD PLAYERS	WDT Nod 玩家
-WDT Nod Players	WDT Nod 玩家
-WE HAVE TO GET THIS TO TRATOS IMMEDIATELY.	我们必须马上把这个交给特拉托斯
 WE WILL HELP.	我们会提供帮助
 WE WISH FREEDOM FROM THE REGIME!	我们要摆脱政权的统治，争取自由！
 WEAPONS FACTORY	兵工厂
-WEATHER THE STORM	GDI 11: 挺过风暴
 WEB PAGE	网页
 WEED EATER	回收者
 WELCOME STRANGER! SURELY THE DIVINE ONE	
@@ -4718,13 +3973,8 @@ Warning - Unable to create Direct Sound primary buffer.	警告 - 无法创建Dir
 Warning - Unable to set Direct Sound cooperative level.	警告 - 无法设置Direct Sound合作级别.
 Warning - Your sound card does not meet the product's audio requirements.	警告 - 您的声卡不符合产品的音频要求.
 Warning - you are critically low on free disk space for saving games.	警告 - 你的可用磁盘空间不足以保存游戏.
-Warning - you are critically low on free disk space for saving games. Do you want to play Tiberian Sun anyway?	警告 - 用于保存游戏的可用磁盘空间严重不足. 你仍想继续玩泰伯利亚之日吗?
-Warning: Do not kill civilians or mutants!	警告: 不要伤害平民或变种人!
-Warning: Ion Storm approaching.	警告: 离子风暴即将来临.
-Warning: Ion Storm here!	警告: 离子风暴来了!
 Warning: Mission critical structure under attack.	警告: 关键任务建造受到攻击
 Warning: Mission critical unit under attack.	警告: 关键任务单位受到攻击
-Warning: Prevent the destruction of mutant and civilian structures.	警告:防止破坏变种人和民用建筑
 Wasteland	荒原
 Water	水体:
 Water Crate	水上补给箱
@@ -4739,36 +3989,26 @@ We have Hassan pinned and ready to be brought in Commander Slavick. Orders are c
 We have another chance to capture the Chronosphere. Take out the Radar Domes to cut the link between them and the Chronosphere. Then capture it!	我们又有机会夺取超时空传送仪。先摧毁雷达\n穹顶，切断它们与传送仪之间的联系，\n然后占领它！
 We have another chance to capture the\rChronosphere. Take out the Radar Domes\rto cut the link between them and the\rChronosphere. Then capture it!	我们有另一个机会捕获超时空传送仪。摧毁\r敌人的雷达站，切断他们与超时空传送仪的\r联系，然后捕获他！
 We have become aware of an imprisoned commander in this region who WAS loyal to Hassan.  Free him and his forces and they should be sympathetic to our cause -- and help in the capture of Hassan.  The commander may have information vital to my.......your movement.	我们得知在这个地区有一个被囚禁的指挥官, 他曾忠于哈桑. 释放他和他的军队并加以利用, 这应该能帮助我们抓住哈桑. 这位指挥官可能有对我...你的事业至关重要.
-We have become aware of an imprisoned commander in this region who WAS loyal to Hassan. Free him and his forces and they should be sympathetic to our cause - and help in the capture of Hassan. The commander may have information vital to Hassan's movement.@@Objective One: Locate and free the Rebel Nod Commander.	我们得知该区域中关押着一名曾效忠于哈桑的指挥官. 释放他和他的部队, 他们应该会支持我们的事业, 并协助我们逮捕哈桑. 该指挥官可能掌握关于哈桑行动的重要情报.@@目标一: 找到并释放指挥官.
 We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire. You must ensure that the island ceases to be under Allied control.@@Destroy all Allied units on and around the island. The local population has been aiding the Allies as well. There is only one punishment for helping the enemy - Death.	我们侦测到盟军在厄尔巴岛上的活动。\n盟军计划以该岛为跳板进攻苏维埃帝国。\n你必须确保这座岛不再受盟军控制。@@消灭岛上及周边所有盟军单位。当地居民也在\n协助盟军。帮助敌人的下场只有一个——死亡。
 We have detected Allied activity on Elba\risland. The Allies plan to use this island\rto stage an attack on the Soviet Empire.\rYou must ensure that the island ceases to\rbe under Allied control.\r\rDestroy all Allied units on and around the\risland. The local population has been\raiding the Allies as well. There is only\rone punishment for helping the enemy -\rDeath.	我们已经查明敌军在Elba岛的行动，敌军\r计划利用这个岛进攻我方。必须控制这个岛，\r消灭所有在岛上及附近海域的敌人作战部队和\r建筑。岛上的居民也会帮助敌军行动，对于他\r们唯一的惩罚就是让他们去死。
 We have infiltrated the Soviet's Sarin facility. However, the main entrance is guarded by a wall of Tesla coils. We can't move a large force in until they are taken down.@@Infiltrate the power grid to the east and destroy the power plants. Once done, reinforcements will arrive. @@Destroy the Soviet compound, but capture all of the Sarin processor buildings intact -- we can't have a chemical spill.	我们已渗透苏军沙林设施，但正门被一排磁暴\n线圈封锁。必须先摧毁它们，大部队才能进入。@@破坏东侧电网，摧毁发电厂，随后援军抵达。@@摧毁苏军基地，但必须完整占领所有沙林加工\n建筑——不能发生化学品泄漏。
 We have learned the location of the Chronosphere weapon, and we want to capture it. @The Allies have boobytrapped the Chronosphere to explode if approached. Capturing the tech centers BEFORE taking the Chronosphere may allow you to defuse any traps. Use extreme caution.	我们已获知超时空传送仪的位置，打算将其\n夺取。盟军在传送仪上动了手脚，一旦靠近\n就会爆炸。先占领技术中心，再夺取传送仪，\n或许能拆除陷阱。务必万分小心。
 We have learned the location of the\rChronosphere weapon, and we want to\rcapture it. \rThe Allies have boobytrapped the\rChronosphere to explode if approached.\rCapturing the tech centers BEFORE taking\rthe Chronosphere may allow you to defuse\rany traps. Use extreme caution.	我们已获知超时空传送仪的位置，打算将其夺取。盟军\r在传送仪上动了手脚，一旦靠近就会爆炸。先占领技术\r中心，再夺取传送仪，或许能拆除陷阱。务必万分小心。
 We have lost communication with a small civilian settlement nearby. Incoming messages from our remote base indicate an attack from unidentified life forms. Investigate these sightings and protect the civilians at all costs. Escort as many civilians as possible to the pickup zone for immediate evacuation.@END TRANSMISSION.@@First Objective: Protect the small clusters of civilians and escort them to the designated airlift zone.@@Second Objective: Defend the base from attacks until reinforcements arrive.	我们与附近一个小型平民定居点失去了联系. 远程基地传来消息, 称受到不明生命体的袭击. 调查这些目击事件, 并不惜一切代价保护平民. 护送尽可能多的平民到接送区进行紧急撤离.@通讯结束.@@目标一: 保护小型平民聚居点并护送他们到指定区域. @@目标二: 在援军到达前防御基地.
-We have lost communication with our base outside of Trondheim. Scout the area and determine the cause of this interruption. We have no tactical data on CABAL's forces in that area and we need information.@END TRANSMISSION.@@First Objective: Warn the local civilians of the CABAL threat.@@Second Objective: Establish a base and destroy CABAL’s forces.	我们与特隆赫姆外的基地失去了联系. 侦察该区域, 查明通讯中断的原因. 另外, 我们没有该区域内CABAL部队的情报. @通讯结束.@@目标一: 警告当地平民CABAL的威胁.@@目标二: 建立基地并摧毁CABAL部队.
-We have to get this to Tratos immediately.	我们必须马上把这个交给特拉托斯
-We must destroy GDI's new weapon.  They will, of course, build more in the future but it will buy us valuable time.  We know GDI is testing the Mammoth somewhere in this sector.  Use a chameleon spy to infiltrate a GDI comm center and locate the test site.  Your fighter prototype should be all you need to obliterate the nuisance.	我们必须摧毁GDI的新武器. 虽然他们将来还会建造更多, 但这将为我们争取宝贵的时间. 我们知道GDI正在这个领域的某个地方测试猛犸机甲. 使用变色龙间谍渗透GDI通信中心并定位测试地点. 你的原型战斗机就是你消除麻烦所需要的一切.
 We should rendezvous with the rescue team to the south.	我们应该和南方的救援队会合
-We suggest that the brotherhood should not suffer the indignations of the past.  In order to prevent history from repeating itself, you must steal the firing codes for GDI's ion cannon.    Paranoid security measures prevent GDI from storing the entire code in one place.  Therefore, use a chameleon spy to infiltrate three different comm centers.  Once we have the codes and the spy is safely evacuated, we will be able to use GDI's ion cannon against them in the final assault.  Unfortunately GDI will have to use the ion cannon once before we can use the codes.	我们建议兄弟会不要再忍受过去的屈辱了. 为了防止历史重演, 你必须窃取GDI离子炮的发射代码. 以GDI的安全意识, 他们不会将代码存储在一个地方. 因此, 使用变色龙间谍渗透到三个不同的通信中心. 找到代码后立刻撤离间谍, 我们就可以在最后的攻击中使用GDI的离子炮来对付他们. 不幸的是, 必须先让GDI发射一次离子炮我们才能够使用代码.
 We will help.	我们会提供帮助
 We wish freedom from the Regime!	我们要摆脱政权的统治，争取自由！
-We've been touched by the spirit hand of Kane, and are ready to serve the technology of peace.	我们已接受凯恩神灵之手的感召, 准备为和平科技效力
 We've discovered a series of tunnels underneath the ruined base. Now that we've cut off their escape routes, the ants have nowhere left to run to.@@Perform a sweep and clear of all the tunnels, and find the cause of these abominations. Destroy anything that isn't human!@@The power to the tunnel lights has been knocked out, which will limit visibility. Find the generator controls, and you can re-activate the lights.	我们在废墟基地下发现一系列隧道。\n退路已被切断，蚂蚁无处可逃。@@清扫所有隧道，查明这些怪物的根源。\n凡非人类者，一概消灭！@@隧道照明电源已被破坏，视野受限。\n找到发电机开关即可恢复照明。
 We've lost contact with one of our outposts. Before it went off-line, we recieved a brief communique about giant ants. We're unsure what to make of this report, so we want you to investigate.@@Scout the area, bring the outpost back on-line, and report your findings. If there is a threat, reinforcements will be sent in to help you.@@Keep the base functional and radio contact open -- we don't want to lose the outpost again.	我们与一处前哨站失去了联系。它断线前发来\n一份关于巨型蚂蚁的简短通报。我们无法判断\n这份报告的可靠性，希望你前往调查。@@侦察周边区域，恢复前哨站运转，并汇报你的\n发现。若确实存在威胁，我们会派增援协助你。@@保持基地运作、无线电畅通——我们不想再次\n失去这座前哨站。
 We've traced the convoy's route to this underground facility. We suspect that this is a hidden access to the Soviet's main Sarin plant. @@Lead your troops through the tunnels and remove any opposition you may find. Be careful -- the Soviets are conducting all kinds of research in this facility, and we don't know what they may throw at you.@@Use spies to scout and infiltrate factories where they can steal vehicles.@@The mission is complete when your forces reach the far exit of the facility.	我们已追踪运输车队的路线，发现这条通往地下设施的秘密通道。这里很可能暗藏着苏联主要的沙林毒气工厂。@@率部队穿过隧道，消灭沿途遇到的所有抵抗。小心——苏联正在此地进行各种研究，谁也不知道他们会拿出什么武器对付你。@@派间谍侦察并潜入工厂，伺机盗取车辆。@@部队抵达设施另一端的出口后即完成任务。
-We've tracked down CABAL and are ready to engage his forces on all fronts. This is an all-out assault. Nod forces have reluctantly agreed to a temporary cease-fire and are launching their own simultaneous offensive against CABAL. Destruction of the core is essential to our victory.@END TRANSMISSION.@@First Objective: Build a base and repel initial attacks.@@Second Objective: Capture the 3 control stations to shut down the laser fences and firestorm defense system protecting CABAL.@@Third Objective: Destroy CABAL’s Core.@	我们已追踪到CABAL, 准备在各个战线发起攻击. 这是一场全面进攻. Nod部队勉强同意暂时停火, 并对CABAL发起协同进攻. 摧毁核心对我们的胜利至关重要. @通讯结束.@@目标一: 建立基地并抵御初期攻击. @@目标二: 占领3个控制站以关闭保护CABAL的激光围栏和火风暴防御系统.@@目标三: 摧毁CABAL的核心.@
 Weapons Factory	兵工厂
-Weather the Storm	GDI 11: 挺过风暴
 Web Page	网页
 Weed Eater	回收者
 Welcome stranger! Surely the divine one	
 Westwood Online options	Westwood在线选项
 Westwood Stock Exchange	Westwood证券交易所
 What's the E.T.A. on that M.C.V.? This UFO gives me the creeps.	那台基地车还有多久到? 这个飞船让我毛骨悚然
-Whatever is contained in this craft, it is apparent that Nod doesn't want GDI to have it. Protect the crashed UFO until GDI reinforcements can arrive to fortify the area.@@Objective One: Survive until reinforcements can arrive.@@Objective Two: Prevent Nod from destroying the UFO.	无论这艘飞船中装载着什么, 很明显Nod不希望GDI得到它. 在GDI援军抵达并加固该区域之前, 保护这艘坠毁的UFO.@@目标一: 坚持战线直到援军抵达.@@目标二: 阻止Nod摧毁UFO.
 Wheat Field	麦田
-While GDI forces have been diverted to defend civilians, you are to lead an elite strike force to assassinate the mutant leader Tratos. Our new limpet mines will help you locate Tratos within his fortified base. Once located you must devise a way to reach him. GDI will have considerable protection for Tratos as he is their last hope at countering the Tiberium onslaught. Destroying their power supply should neutralize the firestorm defense system, and an effective air strike should deal with the sensor arrays.@@Do not fail: this mission is integral to the future of the Brotherhood of Nod.@DATA LINK CLOSED.@@First Objective: Attach limpet mines to GDI units to penetrate the base and locate Tratos.@@Second Objective: Deactivate the firestorm defense system and neutralize the sensor arrays.@@Third Objective: Assassinate Tratos.	当GDI部队被调往保护平民时, 你将率领一支精英突击队刺杀变种人首领特拉托斯. 我们新型的磁吸地雷将帮助你在其设防基地内定位特拉托斯. 找到目标后, 你必须想办法接近他. GDI将为特拉托斯提供强力保护, 因为他是抵御泰伯利亚攻击的最后希望. 摧毁其电力来源应该可以使火风暴防御系统失效, 空袭则应该能摧毁传感器阵列. @@绝不能失败: 此任务关系兄弟会的未来. @数据链接关闭.@@目标一: 将磁吸地雷附着于GDI单位, 以渗透基地并定位特拉托斯.@@目标二: 关闭火风暴防御系统并摧毁传感器阵列. @@目标三: 刺杀特拉托斯.
 Who would've believed it -- Giant Ants.@@Now that your MCV has arrived, we must evacuate the civilians in the area -- they don't stand a chance against these ants.@@There are two villages in your immediate area. Locate them and evacuate the civilians to the island in the northwest. You'll also have to take out all the bridges in this area to stop the ants from completely overrunning you.@@You must destroy the bridges, and evac at least one civilian from each town for the mission to be a success.	谁会相信——巨型蚂蚁。@@既然你的基地车已经抵达，我们必须疏散当地\n平民——他们根本不是这些蚂蚁的对手。@@你附近有两座村庄。找到它们，把平民撤往\n西北方向的岛屿。你还必须摧毁该地区所有\n桥梁，阻止蚂蚁彻底淹没你的部队。@@摧毁所有桥梁，并从每座城镇至少救出一名\n平民，任务即告成功。
 Wins	获胜
 Witch Doctor's Hut	巫医小屋
@@ -4795,7 +4035,6 @@ YEO-CA Cola Corp.	YEO-CA 可乐公司
 YES	是
 YES. THEY'RE GETTING NERVOUS ABOUT THE	是的。他们对你方在东部边境的
 YOU A MCV.	你一个基地车
-YOU ARE NOT IN A TIBERIAN SUN SQUAD.	你不属于泰伯利亚之日小队.
 YOU ARE VICTORIOUS!	你胜利了!
 YOU CAN'T REJECT YOURSELF!	你不能拒绝自己!
 YOU CANNOT CREATE THIS CHANNEL.	您无法创建此频道.
@@ -4839,7 +4078,6 @@ Yes	是
 Yes, EA/Westwood can share the information I have provided with other companies so they can notify me of new products and special offers.	是的, EA/Westwood可以与其他公司分享我提供的信息, 以便他们通知我新产品和促销.
 Yes. They're getting nervous about the	是的。他们对你方在东部边境的
 You Are Victorious!	你胜利了!
-You are not in a Tiberian Sun squad.	你不属于泰伯利亚之日小队.
 You can't make a channel with this name.  Try removing spaces and other punctuation.	你不能用这个名字创建频道. 试着去掉空格和其他标点符号.
 You can't make a channel with this password. Try removing spaces and other punctuation.	您无法使用此密码创建频道. 尝试删除空格和其他标点符号.
 You can't propose removing yourself. Click cancel to leave the game.	你不能提议自己离开. 单击"取消"退出游戏.
@@ -4864,9 +4102,6 @@ You must enter a description!	您必须输入描述!
 You must enter a name!	你必须输入一个名称!
 You must have %d megabytes	你需要 %d 兆可用空间
 You must have %d megabytes of free disk space.	你需要 %d 兆可用磁盘空间。
-You must have an equal number of GDI and Nod players to start the game.	你必须拥有相同数量的GDI和Nod玩家才能开始游戏.
-You must reach the medical colony in the region without being prematurely detected by GDI and forcing a base evacuation.  To prevent this, consider first destroying the 3 sensor towers protecting the base.  Our new artillery unit should be sufficient for the job, even in your hands.  Once inside the base, the capture of the mutant female should be simple.	你必须在不被GDI过早发现并迫使基地撤离的情况下到达该地区的医疗基地. 为了防止这种情况, 首先考虑破坏保护基座的3个传感器. 我们的新炮兵部队应该足以胜任这项工作. 一旦进入基地, 捕获那个女变种人应该很简单.
-You must reach the medical colony in the region without being prematurely detected by GDI and forcing a base evacuation. To prevent this, consider first destroying the three sensor towers protecting the base. Our new artillery unit should be sufficient for the job. Once inside the base, the capture of the mutant female should be easy.@@Objective One: Find and destroy the GDI sensor towers without getting too close and getting detected by them.@@Objective Two: Once the towers are destroyed, move on the base and capture the medical colony before Umagon, the Mutant, can escape.	你必须在被GDI发现之前到达该地区的医疗殖民地. 为防止被提前发现, 建议优先摧毁保护基地的三座感应塔. 我们新的炮兵单位应该可以完成这项任务. 一旦进入基地, 要捕获那名女性变种人将变得轻而易举. @@目标一: 在不被发现的情况下, 找到并摧毁GDI的感应塔.@@目标二: 在变种人乌玛贡逃脱之前, 向基地推进到并占领医疗殖民地.
 You must select a game!	你必须选择一个游戏!
 You must select a player to	你必须选择一名玩家
 You must select a player to reject.	您必须选择要拒绝的玩家.
@@ -4897,20 +4132,16 @@ Your name must be unique.	你的名字必须是唯一的.
 Your password must be 8 letters long.	您的密码长度必须为8个字母.
 Your password must be exactly 8 letters long.	您的密码必须正好是8个字母长.
 Your player name is blank, please enter a name.	您的玩家名称为空, 请输入一个名称.
-Your serial number is associated with a product other than Tiberian Sun.  You must reinstall the game, specifying a valid Tiberian Sun serial number, to play online.	您的序列号与泰伯利亚之日以外的产品相关联. 您必须重新安装游戏, 指定有效的泰伯利亚之日序列号, 才能游玩在线游戏.
 Your serial number was not found.  This is most likely due to a mistyped serial number during installation.  You must reinstall the game, specifying a valid serial number, to play online.	找不到您的序列号. 这很可能是由于在安装过程中输入了错误的序列号. 您必须重新安装游戏并指定有效的序列号才能游玩在线游戏.
 Your venture has been quite unsuccessful, to state the least.	不委婉地说, 你的行动相当失败
 ZAIRE	扎伊尔
 ZEALOT: EXISTANCE IS FUTILE!	狂热者: 存在是徒劳的!
 ZEALOT: I'M COMING TO JOIN YOU!	狂热者:我来加入你们!
 ZEALOT: KILL THE HERETICS!	狂热者: 杀了异教徒!
-ZEALOT: LOOK! A MUTANT!	狂热者:看!变种人!
 ZEALOT: WHA?! THEY'VE KILLED THE LEADER!	狂热者: 什?! 他们杀了首领!
 Zealot: Existance is futile!	狂热者: 存在是徒劳的!
 Zealot: I'm coming to join you!	狂热者:我来加入你们!
 Zealot: Kill the Heretics!	狂热者: 杀了异教徒!
-Zealot: Look! A Mutant!	狂热者:看!变种人!
-Zealot: Mutant Abomination! How dare you defile the	狂热者:变种人灭绝!你怎么敢玷污
 Zealot: Wha?! They've killed the Leader!	狂热者: 什?! 他们杀了首领!
 [%s's Game]	[%s 的游戏]
 [EMPTY SLOT]	[空槽位]
@@ -4921,7 +4152,6 @@ a reward for your concern.	感谢你的关心
 actively capturing civilians to turn them	积极抓捕平民
 all dead.  Concentrate on those harvesters.	都死了. 集中精力对付那些矿车
 an unfair advantage.	不公平的优势.
-and an MCV will be sent in to you.	CABAL: 届时将派遣MCV支援
 and is unable to continue normally.	并且无法正常继续.
 and we may hit the train before they repair the bridge.	如果我们能在他们修好桥之前拦下火车
 corner of this region. Allied and	平民基地，内有盟军和苏军
@@ -4931,16 +4161,11 @@ disconnected from the network.	与网络断开连接.
 disconnected from your internet service provider.	与您的互联网服务提供商断开连接.
 east immediately for reinforcements!	方向前进领取增援！
 en route.	途中
-evacuate the city immediately!  CABAL is	立即撤离城市! CABAL是
 everyone is evacuated.  Please take this	所有人都被撤离了.请收下这个
-for his Cyborgs. Arm Yourselves!	为了他的机器人.武装自己!
 for reinforcements. Repeat! Head north-	领取增援。重复！立即向东北
 for the latest updates and technical support.	获取最新的更新和技术支持.
 has guided your footsteps to this Holy Land.	指引你的脚步来到这片圣地
-humans into his Cyborg army.	人类加入了他的赛博格军队
-humans to turn them into Cyborgs.	把人类变成变种人
 information on troop movements?	部队调动的情报吗？
-into Cyborgs.	进入Cyborgs
 is so pleased that they have consented to send	很高兴他们同意发送
 off now.  Extraction in T minus two minutes.	
 operations in this sector and is capturing	该领域的业务正在被占领
