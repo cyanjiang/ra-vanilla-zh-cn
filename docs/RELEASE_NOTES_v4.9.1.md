@@ -39,7 +39,12 @@
 - `ra-vanilla-zh-cn-v4.9.1-bin.zip`：单文件启动器 + `i18n/zh-cn/` + 使用说明。
 - `ra-vanilla-zh-cn-v4.9.1-source.zip`：仓库源码快照。
 
-SHA-256 见 Release 页面附件说明。
+| 附件 | 大小 | SHA-256 |
+| --- | --- | --- |
+| `ra-vanilla-zh-cn-v4.9.1-bin.zip` | 1,938,149 B | `38D5CD11768838B1C0E194B1C22D64F4D44AACC5F7A4DC98F264C44672C46615` |
+
+源码包 SHA-256 与单文件启动器 MD5 写在 Release 页面附件列表中，避免自引用。
+单文件启动器 MD5：`f5d98d558f1ecc560861fb7b0e3f1099`。
 
 ## 使用
 
