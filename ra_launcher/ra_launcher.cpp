@@ -291,7 +291,7 @@ static void CheckReady() {
     // dll 已内嵌；译文表按当前选择的语言包校验
     DetectGameExe();
     wchar_t rel[MAX_PATH];
-    swprintf_s(rel, MAX_PATH, L"i18n\\%s\\ui.tsv", g_gameLang);
+    swprintf_s(rel, MAX_PATH, L"i18n\\%s\\strings.tsv", g_gameLang);
     bool ok = g_gameExePath[0] && FileInGame(rel);
     if (ok) {
         swprintf_s(rel, MAX_PATH, L"i18n\\%s\\fnt10.ckf", g_gameLang);

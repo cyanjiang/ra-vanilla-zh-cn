@@ -10,9 +10,11 @@
 
 - **单文件启动器**：内嵌注入器与汉化 DLL，译文/字库独立放在 `i18n/<语言>/`，不打包游戏本体。
 - **图形化目录选择**：手动选择 `vanillara.exe` 所在目录，支持 `vanillara.exe` / `.msvc` / `.gcc` 构建。
-- **多语言框架**：`local.json` + `ui.tsv` / `ra.tsv` / `vc.tsv`，译文优先级 `local.json → ui.tsv → ra.tsv → vc.tsv`。
+- **单一译文表**：所有译文合并为 `i18n/<语言>/strings.tsv` 一个文件，内含
+  `[STRINGS]`（英文原文→中文，含归一化变体）、`[IDS]`（RA 字符串表数字 id）、
+  `[FMV]`（过场字幕）三个分区；不再有多表叠加与优先级覆盖。
 - **过场动画字幕**：hook `VQA_Open` / `VQA_Play`，在 320×200 解码帧缓冲内绘制中文；
-  `fmv_zh-cn.tsv` 共 520 条、覆盖 30 部影片，按帧号查表，可独立更新。
+  字幕位于 `strings.tsv` 的 `[FMV]` 段，共 520 条、覆盖 30 部影片，按帧号查表。
 - **动态符号定位**：启动器运行时解析 PE/.pdata 枚举函数边界，按 RIP 引用与指令语义定位
   `BufferPrint` / `StringPixelWidth` / `ProgEnd` / `ForceCD` / `VQA_Open` / `VQA_Play`，
   生成 `vc_hooks_<ts>_<img>.txt`；内置 profile 仅作兜底。
@@ -35,8 +37,10 @@
 i18n_inject/        汉化 DLL 源码（hook、CJK 引擎、符号解析、CKF 字库）
   engine/            ckf/vc_i18n 引擎与 fnt*.ckf 字库
 ra_launcher/        单文件 GUI 启动器源码（C++/Win32）与动态扫描器
-assets/zh-cn/       发布用译文表与字幕表
+assets/zh-cn/       发布用单一译文表 strings.tsv 与 CKF 字库
 docs/               需求规格、审计报告与复核结论
+tools/make_unified_table.py  由旧表重建 strings.tsv 的脚本
+tools/legacy_tables/ 旧五表的只读归档（仅供重建，不随发布包分发）
 tools/build_inject.bat   DLL 构建脚本（相对路径，可移植）
 translations/       翻译过程表（批次原文/译文）
 ```
@@ -57,8 +61,8 @@ translations/       翻译过程表（批次原文/译文）
   启动器的动态扫描器尚不能定位它们；全新构建需依赖内置地址或人工更新 profile。
 - VQA 字幕依赖 `VQAConfig+0` 的回调槽、帧缓冲句柄 `+0x10` 与 320×200 分辨率；
   非标准分辨率或改过 VQA 实现的构建可能不生效。
-- 当前仅提供 `zh-cn` 语言包；字幕表文件名在引擎内固定为 `fmv_zh-cn.tsv`，
-  增加语言包时需同步调整加载逻辑。
+- 当前仅提供 `zh-cn` 语言包；引擎只读取每个语言包目录中的 `strings.tsv`，
+  增加语言包时只需提供该文件与 CKF 字库，无需改代码。
 - 审计详情与已修复项见 `docs/` 下的审计报告与复核结论。
 
 ## 许可与署名

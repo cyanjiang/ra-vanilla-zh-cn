@@ -25,6 +25,15 @@
 - **构建脚本可移植化**：`build_inject.bat` 改用 `%~dp0` 相对路径；
   DLL 构建改为从仓库内 `assets/zh-cn/` 读取译文表，不再依赖同级
   `Vanilla-Conquer` 源码副本。
+- **统一为单一译文表**：`local.json` / `ui.tsv` / `ra.tsv` / `vc.tsv` /
+  `fmv_zh-cn.tsv` 五张表合并为 `i18n/zh-cn/strings.tsv` 一个文件，分
+  `[STRINGS]` / `[IDS]` / `[FMV]` 三段。引擎改为单文件加载，删除旧的
+  JSON/TSV 分层加载代码；`Init()` 第三参数现在指向统一表。合并精确复现
+  原加载顺序与归一化展开：最终 4,526 条文本 key、542 个 RA 数字 id、
+  520 条字幕，逐项比对差异为 0。五个部署点均已切换到单表，旧表从运行时
+  移除，仅以只读形式归档在 `tools/legacy_tables/` 供重建。
+- 统一表 MD5：`16D0818B2AD5A7B4909C28978554387D`；
+  新 DLL MD5：`6B232741D04B385765019DD29D17910B`。
 
 ## 沿用 v4.9 的功能
 
@@ -52,7 +61,7 @@
 
 | 附件 | 大小 | SHA-256 |
 | --- | --- | --- |
-| `ra-vanilla-zh-cn-v4.9.1-bin.zip` | 1,834,674 B | `05122D4B8111234FE4DB94E8BDBC95CAED03AD12F8B7CA263A3DD14C310B1F5A` |
+| `ra-vanilla-zh-cn-v4.9.1-bin.zip` | 1,783,220 B | `1185D2250948568F6E8583D63701609CE377B998CBAD3275D50E38AFE396985F` |
 
 源码包 SHA-256 与单文件启动器 MD5 写在 Release 页面附件列表中，避免自引用。
 单文件启动器 MD5：`f5d98d558f1ecc560861fb7b0e3f1099`。

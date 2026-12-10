@@ -32,17 +32,10 @@ foreach(f ${CKF_FILES})
     get_filename_component(fname "${f}" NAME)
     configure_file("${f}" "${OUT_DIR}/i18n/zh-cn/${fname}" COPYONLY)
 endforeach()
-# Translation assets from the source tree (Red Alert only).
-file(GLOB TSV_FILES "${CMAKE_CURRENT_SOURCE_DIR}/../assets/zh-cn/*.tsv")
-foreach(f ${TSV_FILES})
-    get_filename_component(fname "${f}" NAME)
-    # Skip the Tiberian Dawn string table: this build targets Red Alert only.
-    if(NOT fname STREQUAL "td.tsv")
-        configure_file("${f}" "${OUT_DIR}/i18n/zh-cn/${fname}" COPYONLY)
-    endif()
-endforeach()
-# Community Chinese dictionary (SUN_I18N_Assets) and movie subtitles.
-set(LOCALJSON "${CMAKE_CURRENT_SOURCE_DIR}/../assets/zh-cn/local.json")
-if(EXISTS "${LOCALJSON}")
-    configure_file("${LOCALJSON}" "${OUT_DIR}/i18n/zh-cn/local.json" COPYONLY)
+# The single unified translation table (strings.tsv). The old ui.tsv /
+# ra.tsv / vc.tsv / local.json / fmv_zh-cn.tsv are no longer shipped or read.
+set(UNIFIED_TABLE "${CMAKE_CURRENT_SOURCE_DIR}/../assets/zh-cn/strings.tsv")
+if(NOT EXISTS "${UNIFIED_TABLE}")
+    message(FATAL_ERROR "Missing unified translation table: ${UNIFIED_TABLE}")
 endif()
+configure_file("${UNIFIED_TABLE}" "${OUT_DIR}/i18n/zh-cn/strings.tsv" COPYONLY)

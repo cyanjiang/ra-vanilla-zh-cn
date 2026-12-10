@@ -139,203 +139,6 @@ void AppendUtf8(std::string& out, uint32_t cp)
     }
 }
 
-void SkipWs(const char*& p, const char* end)
-{
-    while (p < end && (*p == ' ' || *p == '\t' || *p == '\r' || *p == '\n')) {
-        ++p;
-    }
-}
-
-// Reads a JSON string literal, decoding escapes (including \uXXXX and
-// surrogate pairs) into UTF-8. Leaves `p` just past the closing quote.
-bool JsonString(const char*& p, const char* end, std::string& out)
-{
-    if (p >= end || *p != '"') {
-        return false;
-    }
-    ++p;
-    out.clear();
-    while (p < end) {
-        const unsigned char c = static_cast<unsigned char>(*p++);
-        if (c == '"') {
-            return true;
-        }
-        if (c != '\\') {
-            out += static_cast<char>(c);
-            continue;
-        }
-        if (p >= end) {
-            return false;
-        }
-        const char e = *p++;
-        switch (e) {
-        case '"':
-            out += '"';
-            break;
-        case '\\':
-            out += '\\';
-            break;
-        case '/':
-            out += '/';
-            break;
-        case 'b':
-            out += '\b';
-            break;
-        case 'f':
-            out += '\f';
-            break;
-        case 'n':
-            out += '\n';
-            break;
-        case 'r':
-            out += '\r';
-            break;
-        case 't':
-            out += '\t';
-            break;
-        case 'u': {
-            if (p + 4 > end) {
-                return false;
-            }
-            uint32_t cp = Hex4(p);
-            p += 4;
-            if (cp == 0xFFFFFFFFu) {
-                return false;
-            }
-            if (cp >= 0xD800 && cp <= 0xDBFF && p + 6 <= end && p[0] == '\\' && p[1] == 'u') {
-                const uint32_t low = Hex4(p + 2);
-                if (low >= 0xDC00 && low <= 0xDFFF) {
-                    cp = 0x10000 + ((cp - 0xD800) << 10) + (low - 0xDC00);
-                    p += 6;
-                }
-            }
-            AppendUtf8(out, cp);
-            break;
-        }
-        default:
-            out += e;
-            break;
-        }
-    }
-    return false;
-}
-
-void JsonSkipValue(const char*& p, const char* end)
-{
-    SkipWs(p, end);
-    if (p >= end) {
-        return;
-    }
-    if (*p == '"') {
-        std::string tmp;
-        JsonString(p, end, tmp);
-        return;
-    }
-    int depth = 0;
-    while (p < end) {
-        const char c = *p++;
-        if (c == '{' || c == '[') {
-            ++depth;
-        } else if (c == '}' || c == ']') {
-            if (depth == 0) {
-                --p;
-                return;
-            }
-            --depth;
-            if (depth == 0) {
-                return;
-            }
-        } else if (c == ',' && depth == 0) {
-            --p;
-            return;
-        }
-    }
-}
-
-// SUN_I18N_Assets ships local.json as {"<group>": {"props": {...},
-// "trans": {"English": "中文", ...}}}. Collect every `trans` object so the
-// file can be dropped in unchanged.
-size_t LoadJson(const std::string& path, std::unordered_map<std::string, std::string>& out)
-{
-    std::ifstream fi(path.c_str(), std::ios::binary);
-    if (!fi) {
-        return 0;
-    }
-    std::string src((std::istreambuf_iterator<char>(fi)), std::istreambuf_iterator<char>());
-    const char* p = src.c_str();
-    const char* end = p + src.size();
-    const size_t before = out.size();
-
-    while (p < end) {
-        if (*p != '"') {
-            ++p;
-            continue;
-        }
-        const char* save = p;
-        std::string key;
-        if (!JsonString(p, end, key)) {
-            p = save + 1;
-            continue;
-        }
-        if (key != "trans") {
-            continue;
-        }
-        SkipWs(p, end);
-        if (p >= end || *p++ != ':') {
-            continue;
-        }
-        SkipWs(p, end);
-        if (p >= end || *p++ != '{') {
-            continue;
-        }
-        while (p < end) {
-            SkipWs(p, end);
-            if (p >= end || *p == '}') {
-                if (p < end) {
-                    ++p;
-                }
-                break;
-            }
-            if (*p != '"') {
-                break;
-            }
-            std::string k;
-            if (!JsonString(p, end, k)) {
-                break;
-            }
-            SkipWs(p, end);
-            if (p >= end || *p++ != ':') {
-                break;
-            }
-            SkipWs(p, end);
-            if (p < end && *p == '"') {
-                std::string v;
-                if (!JsonString(p, end, v)) {
-                    break;
-                }
-                if (!k.empty() && !v.empty()) {
-                    out[k] = v;
-                }
-            } else {
-                JsonSkipValue(p, end);
-            }
-            SkipWs(p, end);
-            if (p < end && *p == ',') {
-                ++p;
-                continue;
-            }
-            if (p < end && *p == '}') {
-                ++p;
-            }
-            break;
-        }
-        if (p <= save) {
-            p = save + 1;
-        }
-    }
-    return out.size() - before;
-}
-
 // TSV fields are one physical line each, so control characters are written as
 // \r, \n, \t and \\ escapes. Mission briefings need this: the game feeds the
 // blitter a single string whose paragraphs are separated by bare '\r'.
@@ -454,11 +257,30 @@ std::string FlattenKey(const std::string& in)
     return out;
 }
 
-// Vanilla-Conquer specific table: "<numeric TXT_ id>\t中文" for string-table
-// entries, or "<English literal>\t中文" for hard coded strings. '#' comments.
-size_t LoadTsv(const std::string& path,
-               int ns,
-               std::unordered_map<std::string, std::string>& by_text)
+// Strip path and extension, lowercase: matches the bare VQA name that
+// VQA_Open / Play_Movie receive.
+static std::string NormalizeMovieName(const char* name)
+{
+    if (!name || !*name) return std::string();
+    std::string s(name);
+    size_t slash = s.find_last_of("/\\");
+    if (slash != std::string::npos) s.erase(0, slash + 1);
+    size_t dot = s.find_last_of('.');
+    if (dot != std::string::npos) s.erase(dot);
+    for (size_t i = 0; i < s.size(); ++i)
+        s[i] = static_cast<char>(std::tolower(static_cast<unsigned char>(s[i])));
+    return s;
+}
+
+// --- Frame-accurate FMV captions -------------------------------------------
+// Single unified translation table. One file, three sections:
+//   [STRINGS]  <english>\t<chinese>      already-expanded text lookup
+//   [IDS]      <id>\t<chinese>           RA TXT_ numeric ids
+//   [FMV]      movie\tstart\tend\tspeaker\tenglish\tchinese
+// Fields use the same \r \n \t \\ escapes as the old separate tables. The
+// [STRINGS] section is written in final expanded form by the generator, so
+// no NormalizeKey/FlattenKey expansion happens here.
+size_t LoadUnifiedTable(const std::string& path)
 {
     std::ifstream fi(path.c_str(), std::ios::binary);
     if (!fi) {
@@ -466,6 +288,11 @@ size_t LoadTsv(const std::string& path,
     }
     size_t added = 0;
     std::string line;
+    enum Section { SEC_NONE, SEC_STRINGS, SEC_IDS, SEC_FMV } section = SEC_NONE;
+    g_fmvTable.clear();
+    g_fmvCurrentMovie.clear();
+    g_fmvCurrentText.clear();
+
     while (std::getline(fi, line)) {
         if (!line.empty() && line[line.size() - 1] == '\r') {
             line.erase(line.size() - 1);
@@ -473,36 +300,62 @@ size_t LoadTsv(const std::string& path,
         if (line.empty() || line[0] == '#') {
             continue;
         }
-        const size_t tab = line.find('\t');
-        if (tab == std::string::npos) {
+        if (line == "[STRINGS]") { section = SEC_STRINGS; continue; }
+        if (line == "[IDS]")     { section = SEC_IDS; continue; }
+        if (line == "[FMV]")     { section = SEC_FMV; continue; }
+
+        if (section == SEC_STRINGS || section == SEC_IDS) {
+            const size_t tab = line.find('\t');
+            if (tab == std::string::npos) {
+                continue;
+            }
+            const std::string key = UnescapeTsv(line.substr(0, tab));
+            const std::string val = UnescapeTsv(line.substr(tab + 1));
+            if (key.empty() || val.empty()) {
+                continue;
+            }
+            if (section == SEC_STRINGS) {
+                g_by_text[key] = val;
+            } else {
+                bool numeric = true;
+                for (size_t i = 0; i < key.size(); ++i) {
+                    if (key[i] < '0' || key[i] > '9') { numeric = false; break; }
+                }
+                if (numeric) {
+                    g_by_id[NS_RA][std::atoi(key.c_str())] = val;
+                }
+            }
+            ++added;
             continue;
         }
-        std::string key = UnescapeTsv(line.substr(0, tab));
-        std::string val = UnescapeTsv(line.substr(tab + 1));
-        if (key.empty() || val.empty()) {
-            continue;
-        }
-        bool numeric = true;
-        for (size_t i = 0; i < key.size(); ++i) {
-            if (key[i] < '0' || key[i] > '9') {
-                numeric = false;
-                break;
+
+        if (section == SEC_FMV) {
+            if (line.compare(0, 6, "movie\t") == 0) {
+                continue;
             }
-        }
-        if (numeric && ns >= 0 && ns < 2) {
-            g_by_id[ns][std::atoi(key.c_str())] = val;
-        } else if (!numeric) {
-            by_text[key] = val;
-            const std::string normalized = NormalizeKey(key);
-            if (normalized != key && !normalized.empty()) {
-                by_text[normalized] = val;
+            std::string field[6];
+            std::stringstream ss(line);
+            for (int i = 0; i < 6; ++i) {
+                if (!std::getline(ss, field[i], '\t')) field[i].clear();
             }
-            const std::string flattened = FlattenKey(key);
-            if (flattened != key && !flattened.empty() && flattened != normalized) {
-                by_text[flattened] = val;
+            const std::string movie = NormalizeMovieName(field[0].c_str());
+            if (movie.empty() || field[5].empty()) {
+                continue;
             }
+            std::string text = UnescapeTsv(field[5]);
+            for (size_t q = 0; (q = text.find("\\n", q)) != std::string::npos; q += 1) {
+                text.replace(q, 2, "\n");
+            }
+            FrameSubtitle sub;
+            sub.start = std::atoi(field[1].c_str());
+            sub.end = std::atoi(field[2].c_str());
+            sub.text = text;
+            if (sub.end <= sub.start) {
+                continue;
+            }
+            g_fmvTable[movie].push_back(sub);
+            ++added;
         }
-        ++added;
     }
     return added;
 }
@@ -591,11 +444,11 @@ size_t LoadFonts(const std::string& slash)
     return g_fonts.size();
 }
 
-// Loads all bundled assets from one directory. Order matters: the generated
-// ui.tsv is authoritative over local.json (it contains the online dictionary
-// plus RA completions), and a hand-edited vc.tsv is loaded last so users can
-// override individual strings without regenerating anything.
-// Red Alert only; Tiberian Dawn support was intentionally removed.
+// Loads fonts and the single unified translation table from one directory.
+// strings.tsv contains [STRINGS] (already-expanded English-literal map),
+// [IDS] (RA TXT_ numeric ids) and [FMV] (frame subtitles). There is no
+// layering any more: the file is generated in final, authoritative form by
+// tools/make_unified_table.py. Red Alert only.
 bool TryInitFrom(const std::string& dir, std::string& used_dir)
 {
     const std::string slash = dir.empty() ? std::string() : (dir + "/");
@@ -603,21 +456,10 @@ bool TryInitFrom(const std::string& dir, std::string& used_dir)
         return false;
     }
 
-    if (FileExists(slash + "local.json")) {
-        LoadJson(slash + "local.json", g_by_text);
-    }
-    if (FileExists(slash + "ui.tsv")) {
-        LoadTsv(slash + "ui.tsv", NS_NONE, g_by_text);
-    }
-    if (FileExists(slash + "ra.tsv")) {
-        LoadTsv(slash + "ra.tsv", NS_RA, g_by_text);
-    }
-    if (FileExists(slash + "vc.tsv")) {
-        LoadTsv(slash + "vc.tsv", NS_NONE, g_by_text);
-    }
-    // Optional frame-accurate cutscene subtitles. Missing table is not fatal.
-    if (FileExists(slash + "fmv_zh-cn.tsv")) {
-        LoadFmvTable(slash + "fmv_zh-cn.tsv");
+    // The table is mandatory: without it the localisation layer has nothing
+    // to draw, so fail over to the next candidate directory.
+    if (!LoadUnifiedTable(slash + "strings.tsv")) {
+        return false;
     }
     used_dir = dir;
     g_active = true;
@@ -639,12 +481,15 @@ bool TryInitFrom(const std::string& dir, std::string& used_dir)
 
 } // namespace
 
-bool Init(const std::string& font_path, const std::string& json_path, const std::string& tsv_path)
+bool Init(const std::string& font_path, const std::string& /*json_path*/, const std::string& table_path)
 {
     g_active = false;
     g_by_id[0].clear();
     g_by_id[1].clear();
     g_by_text.clear();
+    g_fmvTable.clear();
+    g_fmvCurrentMovie.clear();
+    g_fmvCurrentText.clear();
     if (!font_path.empty()) {
         CKFFont font;
         if (!font.Load(font_path)) {
@@ -658,11 +503,8 @@ bool Init(const std::string& font_path, const std::string& json_path, const std:
     if (g_fonts.empty()) {
         return false;
     }
-    if (!json_path.empty()) {
-        LoadJson(json_path, g_by_text);
-    }
-    if (!tsv_path.empty()) {
-        LoadTsv(tsv_path, NS_NONE, g_by_text);
+    if (!table_path.empty() && !LoadUnifiedTable(table_path)) {
+        return false;
     }
     g_active = CurFont().Valid();
     return g_active;
@@ -1140,57 +982,6 @@ size_t PrevCodepoint(const char* utf8, size_t byte_pos)
         --p;
     }
     return p;
-}
-
-// Strip path and extension, lowercase: matches the bare VQA name that
-// VQA_Open / Play_Movie receive.
-static std::string NormalizeMovieName(const char* name)
-{
-    if (!name || !*name) return std::string();
-    std::string s(name);
-    size_t slash = s.find_last_of("/\\");
-    if (slash != std::string::npos) s.erase(0, slash + 1);
-    size_t dot = s.find_last_of('.');
-    if (dot != std::string::npos) s.erase(dot);
-    for (size_t i = 0; i < s.size(); ++i)
-        s[i] = static_cast<char>(std::tolower(static_cast<unsigned char>(s[i])));
-    return s;
-}
-
-// --- Frame-accurate FMV captions -------------------------------------------
-bool LoadFmvTable(const std::string& path)
-{
-    std::ifstream fi(path.c_str(), std::ios::binary);
-    if (!fi) return false;
-    g_fmvTable.clear();
-    g_fmvCurrentMovie.clear();
-    g_fmvCurrentText.clear();
-
-    std::string line;
-    while (std::getline(fi, line)) {
-        if (!line.empty() && line[line.size() - 1] == '\r') line.erase(line.size() - 1);
-        if (line.empty() || line[0] == '#') continue;
-        std::string field[6];
-        std::stringstream ss(line);
-        for (int i = 0; i < 6; ++i) {
-            if (!std::getline(ss, field[i], '\t')) field[i].clear();
-        }
-        if (field[0] == "movie") continue;
-        const std::string movie = NormalizeMovieName(field[0].c_str());
-        if (movie.empty() || field[5].empty()) continue;
-
-        std::string text = field[5];
-        for (size_t p = 0; (p = text.find("\\n", p)) != std::string::npos; p += 1) {
-            text.replace(p, 2, "\n");
-        }
-        FrameSubtitle sub;
-        sub.start = std::atoi(field[1].c_str());
-        sub.end = std::atoi(field[2].c_str());
-        sub.text = text;
-        if (sub.end <= sub.start) continue;
-        g_fmvTable[movie].push_back(sub);
-    }
-    return !g_fmvTable.empty();
 }
 
 bool LoadFmvMovie(const char* vqa_filename)
