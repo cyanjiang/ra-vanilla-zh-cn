@@ -1,29 +1,47 @@
 # -*- coding: utf-8 -*-
-"""Merge the four RA translation tables + FMV subtitles into one file.
+"""Build the single RA translation table (i18n/<lang>/strings.tsv).
 
-Output: i18n/<lang>/strings.tsv with three sections:
-
-    [STRINGS]   <english>\t<chinese>     -- final, already-expanded text map
-    [IDS]       <numeric id>\t<chinese>  -- RA TXT_ string ids
+Sections:
+    [STRINGS]   <english>\t<chinese>     case-folded, de-duplicated text lookup
+    [IDS]       <numeric id>\t<chinese>  RA TXT_ string ids
     [FMV]       movie\tstart\tend\tspeaker\tenglish\tchinese
 
-The generator reproduces the C++ loader exactly (LoadJson, LoadTsv with
-NormalizeKey/FlattenKey expansion, LoadFmvTable), so the resulting runtime
-lookup tables are byte-for-byte identical to the five original files.
+The generator reads the archived legacy tables, reproduces the old runtime
+lookup map, compacts it by case-folding (keeping distinct translations as
+separate rows), and drops cross-title (TD/TS/RA2/RA3) vocabulary that Red
+Alert 1 never uses. The runtime loader mirrors the compact representation by
+adding a case-insensitive fallback lookup, so every surviving key resolves
+to exactly the same Chinese string as before.
 """
 import io
 import json
 import os
 import sys
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
-# Read the deployed (already de-duplicated) tables; write the merged file to
-# the build source tree consumed by CMake.
-SRC = os.path.join(ROOT, "legacy_tables")
-OUT_DIR = os.path.join(ROOT, os.pardir, "assets", "zh-cn")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ARCHIVE = os.path.join(ROOT, "tools", "legacy_tables")
+SRC = ARCHIVE
+OUT_DIR = os.path.join(ROOT, "assets", "zh-cn")
+
+# Cross-title entities absent from RA1's MIX strings. Kept out of the RA-only
+# table; RA1 has no Tiberian/Dawn/Sun/RA2/RA3 units, buildings or locations.
+CROSS_TITLE = {
+    "adult visceroid", "baby visceroid", "visceroid",
+    "ion cannon", "ion cannon uplink",
+    "mutated", "mutated veinhole tree",
+    "veinhole monster", "veinhole monster dummy",
+    "veinhole tree", "veinholes", "veinholes:",
+    "scrin ship",
+    "subterranean apc", "subterranean dwelling",
+}
 
 
-# --- C++ UnescapeTsv -------------------------------------------------------
+# --- C++ helpers mirrored in Python ----------------------------------------
+def ascii_lower(s):
+    """Same as the engine's AsciiLower: only 0x41..0x5A are folded."""
+    return "".join(chr(ord(c) + 32) if "A" <= c <= "Z" else c for c in s)
+
+
 def unescape_tsv(s):
     if "\\" not in s:
         return s
@@ -44,7 +62,6 @@ def escape_tsv(s):
     return s.replace("\\", "\\\\").replace("\r", "\\r").replace("\n", "\\n").replace("\t", "\\t")
 
 
-# --- C++ NormalizeKey -----------------------------------------------------
 def normalize_key(s):
     out = []
     i = 0
@@ -69,11 +86,9 @@ def normalize_key(s):
             continue
         out.append(c)
         i += 1
-    res = "".join(out)
-    return res.rstrip("\r")
+    return "".join(out).rstrip("\r")
 
 
-# --- C++ FlattenKey -------------------------------------------------------
 def flatten_key(s):
     out = []
     pending = False
@@ -93,38 +108,30 @@ def read_lines(path):
         return f.read().split("\n")
 
 
-def load_tsv(path, ns, by_text, by_id):
-    added = 0
+# --- load the legacy five-table runtime state ------------------------------
+def load_tsv_old(path, by_text, by_id=None, numeric_ns=None):
     for line in read_lines(path):
         if line.endswith("\r"):
             line = line[:-1]
-        if not line or line.startswith("#"):
+        if not line or line.startswith("#") or "\t" not in line:
             continue
-        if "\t" not in line:
-            continue
-        k, v = line.split("\t", 1)
-        k = unescape_tsv(k)
-        v = unescape_tsv(v)
+        k, v = (unescape_tsv(x) for x in line.split("\t", 1))
         if not k or not v:
             continue
-        numeric = all("0" <= c <= "9" for c in k)
-        if numeric and 0 <= ns < 2:
-            by_id.setdefault(ns, {})[int(k)] = v
-        elif not numeric:
-            by_text[k] = v
-            nk = normalize_key(k)
-            if nk != k and nk:
-                by_text[nk] = v
-            fk = flatten_key(k)
-            if fk != k and fk and fk != nk:
-                by_text[fk] = v
-        added += 1
-    return added
+        if k.isdigit() and by_id is not None:
+            by_id[int(k)] = v
+            continue
+        by_text[k] = v
+        nk = normalize_key(k)
+        if nk != k and nk:
+            by_text[nk] = v
+        fk = flatten_key(k)
+        if fk != k and fk and fk != nk:
+            by_text[fk] = v
 
 
-def load_json(path, by_text):
-    with io.open(path, encoding="utf-8-sig") as f:
-        obj = json.load(f)
+def load_json_old(path, by_text):
+    obj = json.load(io.open(path, encoding="utf-8-sig"))
 
     def walk(o):
         if isinstance(o, dict):
@@ -140,7 +147,6 @@ def load_json(path, by_text):
                 walk(v)
 
     walk(obj)
-    return 0
 
 
 def load_fmv(path):
@@ -152,44 +158,93 @@ def load_fmv(path):
             continue
         fields = line.split("\t")
         fields += [""] * (6 - len(fields))
-        if fields[0] == "movie":
-            continue
-        if not fields[0] or not fields[5]:
+        if fields[0] == "movie" or not fields[0] or not fields[5]:
             continue
         rows.append(fields[:6])
     return rows
 
 
-def build():
+def build_old():
     by_text = {}
     by_id = {}
-    counts = {}
-    counts["local.json"] = (load_json(os.path.join(SRC, "local.json"), by_text), len(by_text))
-    before = len(by_text)
-    counts["ui.tsv"] = (load_tsv(os.path.join(SRC, "ui.tsv"), -1, by_text, by_id), len(by_text) - before)
-    before = len(by_text)
-    counts["ra.tsv"] = (load_tsv(os.path.join(SRC, "ra.tsv"), 1, by_text, by_id), len(by_text) - before)
-    before = len(by_text)
-    counts["vc.tsv"] = (load_tsv(os.path.join(SRC, "vc.tsv"), -1, by_text, by_id), len(by_text) - before)
+    load_json_old(os.path.join(SRC, "local.json"), by_text)
+    load_tsv_old(os.path.join(SRC, "ui.tsv"), by_text)
+    load_tsv_old(os.path.join(SRC, "ra.tsv"), by_text, by_id, 1)
+    load_tsv_old(os.path.join(SRC, "vc.tsv"), by_text)
     fmv = load_fmv(os.path.join(SRC, "fmv_zh-cn.tsv"))
-    return by_text, by_id, fmv, counts
+    return by_text, by_id, fmv
 
 
+# --- compaction ------------------------------------------------------------
+def compact(old_text):
+    """Fold case variants into one representative; keep conflicting values."""
+    groups = {}
+    for k, v in old_text.items():
+        groups.setdefault(ascii_lower(k), []).append((k, v))
+    out = {}
+    conflict_groups = 0
+    for folded, items in groups.items():
+        if ascii_lower(folded) in CROSS_TITLE or folded in CROSS_TITLE:
+            continue
+        distinct = {v for _, v in items}
+        if len(distinct) == 1:
+            # Prefer a mixed/normal-cased variant over SHOUTING text for readability.
+            rep = min(items, key=lambda x: (x[0].isupper(), len(x[0]), x[0]))[0]
+            out[rep] = items[0][1]
+        else:
+            conflict_groups += 1
+            for k, v in items:
+                out[k] = v
+    return out, conflict_groups
+
+
+def simulate_runtime(stored):
+    """Mirror the new C++ loader: exact map + case-fold fallback index."""
+    fold = {}
+    for k in stored:
+        fold.setdefault(ascii_lower(k), k)
+
+    def lookup(s):
+        if s in stored:
+            return stored[s]
+        n = normalize_key(s)
+        if n != s and n in stored:
+            return stored[n]
+        f = flatten_key(s)
+        if f != s and f in stored:
+            return stored[f]
+        lk = ascii_lower(s)
+        if lk in fold:
+            return stored[fold[lk]]
+        ln = ascii_lower(n)
+        if ln != lk and ln in fold:
+            return stored[fold[ln]]
+        lf = ascii_lower(f)
+        if lf != lk and lf != ln and lf in fold:
+            return stored[fold[lf]]
+        return None
+
+    return lookup
+
+
+# --- output ----------------------------------------------------------------
 def write_unified(path, by_text, by_id, fmv):
-    lines = []
-    lines.append("# RA Simplified Chinese unified translation table.")
-    lines.append("# Single source for UI strings, string-table ids and cutscene subtitles.")
-    lines.append("# Sections: [STRINGS] <english>\\t<chinese>; [IDS] <id>\\t<chinese>;")
-    lines.append("#           [FMV] movie\\tstart\\tend\\tspeaker\\tenglish\\tchinese")
-    lines.append("# Literal \\r, \\n, \\t and \\\\ are decoded on load. Lines starting with # are comments.")
-    lines.append("[STRINGS]")
+    lines = [
+        "# RA Simplified Chinese unified translation table.",
+        "# Single source for UI strings, string-table ids and cutscene subtitles.",
+        "# [STRINGS] keys are case-folded on lookup: one row replaces all case variants.",
+        "# Sections: [STRINGS] <english>\\t<chinese>; [IDS] <id>\\t<chinese>;",
+        "#           [FMV] movie\\tstart\\tend\\tspeaker\\tenglish\\tchinese",
+        "# Literal \\r, \\n, \\t and \\\\ are decoded on load. Lines starting with # are comments.",
+        "[STRINGS]",
+    ]
     for k in sorted(by_text):
         if not k or k in ("[STRINGS]", "[IDS]", "[FMV]"):
             raise RuntimeError("unsafe STRINGS key: %r" % k[:80])
         lines.append(escape_tsv(k) + "\t" + escape_tsv(by_text[k]))
     lines.append("[IDS]")
-    for i in sorted(by_id.get(1, {})):
-        lines.append(str(i) + "\t" + escape_tsv(by_id[1][i]))
+    for i in sorted(by_id):
+        lines.append(str(i) + "\t" + escape_tsv(by_id[i]))
     lines.append("[FMV]")
     lines.append("movie\tstart_frame\tend_frame\tspeaker\tenglish\tchinese")
     for f in fmv:
@@ -199,10 +254,7 @@ def write_unified(path, by_text, by_id, fmv):
 
 
 def read_unified(path):
-    """Mirror of the new C++ LoadUnifiedTable (no key expansion)."""
-    by_text = {}
-    by_id = {}
-    fmv = []
+    by_text, by_id, fmv = {}, {}, []
     section = ""
     for line in read_lines(path):
         if line.endswith("\r"):
@@ -212,12 +264,10 @@ def read_unified(path):
         if line in ("[STRINGS]", "[IDS]", "[FMV]"):
             section = line[1:-1]
             continue
-        if section == "STRINGS" or section == "IDS":
+        if section in ("STRINGS", "IDS"):
             if "\t" not in line:
                 continue
-            k, v = line.split("\t", 1)
-            k = unescape_tsv(k)
-            v = unescape_tsv(v)
+            k, v = (unescape_tsv(x) for x in line.split("\t", 1))
             if not k or not v:
                 continue
             if section == "STRINGS":
@@ -227,33 +277,39 @@ def read_unified(path):
         elif section == "FMV":
             fields = line.split("\t")
             fields += [""] * (6 - len(fields))
-            if fields[0] == "movie":
-                continue
-            if not fields[0] or not fields[5]:
+            if fields[0] == "movie" or not fields[0] or not fields[5]:
                 continue
             fmv.append([unescape_tsv(x) for x in fields[:6]])
     return by_text, by_id, fmv
 
 
 def main():
-    by_text, by_id, fmv, counts = build()
-    print("source contribution (added rows, cumulative by_text growth):")
-    for k, v in counts.items():
-        print("  %-12s %6d rows, +%d text keys" % (k, v[0], v[1]))
-    print("final: by_text=%d by_id[RA]=%d fmv=%d" % (len(by_text), len(by_id.get(1, {})), len(fmv)))
+    old_text, by_id, fmv = build_old()
+    stored, conflicts = compact(old_text)
+    dropped = sorted(k for k in old_text if ascii_lower(k) in CROSS_TITLE)
+    print("old runtime keys :", len(old_text))
+    print("stored keys      :", len(stored), "(conflict groups kept:", conflicts, ")")
+    print("cross-title rows :", len(dropped))
+
+    lookup = simulate_runtime(stored)
+    surviving = [k for k in old_text if ascii_lower(k) not in CROSS_TITLE]
+    bad = [(k, old_text[k], lookup(k)) for k in surviving if lookup(k) != old_text[k]]
+    print("equivalence check:", len(surviving), "keys,", len(bad), "mismatches")
+    if bad:
+        for k, a, b in bad[:10]:
+            print("  ", repr(k[:80]), repr(a), "->", repr(b))
+        sys.exit(1)
+    for k in dropped:
+        if lookup(k) is not None:
+            print("  cross-title key still resolves:", repr(k), "->", repr(lookup(k)))
+            sys.exit(1)
 
     out = os.path.join(OUT_DIR, "strings.tsv")
-    write_unified(out, by_text, by_id, fmv)
-
+    write_unified(out, stored, by_id, fmv)
     t2, i2, f2 = read_unified(out)
-    ok = (t2 == by_text and i2 == by_id.get(1, {}) and f2 == fmv)
+    ok = (t2 == stored and i2 == by_id and f2 == fmv)
     print("roundtrip identical:", ok)
     if not ok:
-        for name, a, b in (("by_text", by_text, t2), ("by_id", by_id.get(1, {}), i2)):
-            diff = [k for k in set(a) | set(b) if a.get(k) != b.get(k)]
-            print("  %s diffs=%d sample=%s" % (name, len(diff), [(repr(k)[:40], repr(a.get(k))[:30], repr(b.get(k))[:30]) for k in diff[:5]]))
-        if f2 != fmv:
-            print("  fmv rows src=%d out=%d" % (len(fmv), len(f2)))
         sys.exit(1)
     print("wrote", out, os.path.getsize(out), "bytes")
 

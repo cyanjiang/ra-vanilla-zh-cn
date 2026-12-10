@@ -56,6 +56,9 @@ const char* kFontFiles[] = {"fnt8.ckf",
 // game gets its own id map. English-literal lookups are shared.
 std::unordered_map<int, std::string> g_by_id[2];
 std::unordered_map<std::string, std::string> g_by_text;
+// Case-folded lookup index: lowercase key -> canonical key in g_by_text.
+// Lets the table store one row per translation instead of one per case variant.
+std::unordered_map<std::string, std::string> g_by_text_fold;
 bool g_active = false;
 int g_init_attempts = 0;
 
@@ -185,6 +188,21 @@ std::string UnescapeTsv(const std::string& in)
 **	Both sides of the lookup go through this so the table keeps matching no
 **	matter which code path produced the string.
 */
+// Fold only ASCII A-Z: non-ASCII bytes (UTF-8 Chinese, 0x1B/0x80 dipthong
+// markers) must pass through untouched, and the lookup strings come from the
+// game's English text.
+static std::string AsciiLower(const std::string& in)
+{
+    std::string out(in);
+    for (size_t i = 0; i < out.size(); ++i) {
+        const char c = out[i];
+        if (c >= 'A' && c <= 'Z') {
+            out[i] = static_cast<char>(c + ('a' - 'A'));
+        }
+    }
+    return out;
+}
+
 std::string NormalizeKey(const std::string& in)
 {
     std::string out;
@@ -292,6 +310,7 @@ size_t LoadUnifiedTable(const std::string& path)
     g_fmvTable.clear();
     g_fmvCurrentMovie.clear();
     g_fmvCurrentText.clear();
+    g_by_text_fold.clear();
 
     while (std::getline(fi, line)) {
         if (!line.empty() && line[line.size() - 1] == '\r') {
@@ -316,6 +335,7 @@ size_t LoadUnifiedTable(const std::string& path)
             }
             if (section == SEC_STRINGS) {
                 g_by_text[key] = val;
+                g_by_text_fold.insert(std::make_pair(AsciiLower(key), key));
             } else {
                 bool numeric = true;
                 for (size_t i = 0; i < key.size(); ++i) {
@@ -487,6 +507,7 @@ bool Init(const std::string& font_path, const std::string& /*json_path*/, const 
     g_by_id[0].clear();
     g_by_id[1].clear();
     g_by_text.clear();
+    g_by_text_fold.clear();
     g_fmvTable.clear();
     g_fmvCurrentMovie.clear();
     g_fmvCurrentText.clear();
@@ -565,6 +586,7 @@ void Shutdown()
     g_by_id[0].clear();
     g_by_id[1].clear();
     g_by_text.clear();
+    g_by_text_fold.clear();
     g_fmvTable.clear();
     g_fmvCurrentMovie.clear();
     g_fmvCurrentText.clear();
@@ -829,6 +851,27 @@ const char* TranslateNs(int ns, int string_id, const char* english)
             it = g_by_text.find(plain);
             if (it != g_by_text.end()) {
                 return it->second.c_str();
+            }
+        }
+
+        // The table stores one canonical row per translation. Retry every
+        // lookup form with ASCII-only case folding before giving up, so
+        // "AA GUN", "Aa Gun" and "aa gun" all reach the same entry.
+        const std::string* forms[4] = { &normalized, &flattened, 0, 0 };
+        std::string plain_fallback;
+        if (compressed) {
+            plain_fallback = Undipthong(english);
+            forms[2] = &plain_fallback;
+        }
+        for (int k = -1; k < 3; ++k) {
+            const std::string* form = (k < 0) ? 0 : forms[k];
+            const std::string folded = AsciiLower(form ? *form : std::string(english));
+            std::unordered_map<std::string, std::string>::const_iterator fit = g_by_text_fold.find(folded);
+            if (fit != g_by_text_fold.end()) {
+                it = g_by_text.find(fit->second);
+                if (it != g_by_text.end()) {
+                    return it->second.c_str();
+                }
             }
         }
     }

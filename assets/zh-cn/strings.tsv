@@ -1,5 +1,6 @@
 # RA Simplified Chinese unified translation table.
 # Single source for UI strings, string-table ids and cutscene subtitles.
+# [STRINGS] keys are case-folded on lookup: one row replaces all case variants.
 # Sections: [STRINGS] <english>\t<chinese>; [IDS] <id>\t<chinese>;
 #           [FMV] movie\tstart\tend\tspeaker\tenglish\tchinese
 # Literal \r, \n, \t and \\ are decoded on load. Lines starting with # are comments.
@@ -68,16 +69,12 @@ $8.3 BLN	8.3 十亿美元
 %s's Game	%s 的游戏
 %s's game is now in progress.	%s 的游戏正在进行中
 (NOT USED ANYMORE)	(不再使用)
-(OLD)	（旧）
-(USE -1 TO SIGNIFY AN UNLIMITED SUPPLY)	(使用-1表示无限补给)
 (Use -1 to signify an unlimited supply)	(使用-1表示无限补给)
 (old)	（旧）
 ****BATTLEFIELD CONTROL ESTABLISHED****	****作战控制已连接****
 ****BROADCASTING****	****广播中****
 ****ESTABLISHING BATTLEFIELD CONTROL****..........Standby!	****作战控制连接中****  ... 请稍候!
--- MORE --	--更多--
 -- More --	--更多--
-1 ON 1	1 v 1
 1 on 1	1 v 1
 1,106,000	1,106,000
 1,300,000	1,300,000
@@ -98,7 +95,6 @@ $8.3 BLN	8.3 十亿美元
 17,413 SQ. MI.	17,413 平方英里
 18,932 SQ. MI.	18,932 平方英里
 19,741 SQ. MI.	19,741 平方英里
-2 ON 2	2 v 2
 2 on 2	2 v 2
 2,059,000	2,059,000
 2,728,000	2,728,000
@@ -108,7 +104,6 @@ $8.3 BLN	8.3 十亿美元
 24,900 SQ. MI.	24,900 平方英里
 27,791,000	27,791,000
 28,305,000	28,305,000
-2ND NATIONAL BANK	第二国民银行
 2nd National Bank	第二国民银行
 3,029,000	3,029,000
 3,285,000	3,285,000
@@ -138,13 +133,9 @@ $8.3 BLN	8.3 十亿美元
 91,699 SQ. MI.	91,699 平方英里
 < Back	< 返回
 >> NOT FOUND <<	>> 未找到 <<
-A CONVOY TRUCK ESCAPED	一辆运输卡车逃走了
-A MODIFIED MAP.	修改后的地图.
 A Path Beyond (Lg)	另辟蹊径（大）
 A Pattern Of Islands (Large 8 players)	群岛格局（大，8 人）
 A Pattern of Islands (Lg 8 players)	群岛格局（大，8 人）
-A REQUIRED FIELD IS MISSING, OR INVALID.	必填字段缺失或无效.
-A REWARD FOR YOUR CONCERN.	感谢你的关心
 A Soviet convoy of Sarin nerve gas has stopped at a riverside outpost for refuelling. This is a perfect opportunity to destroy the Sarin shipment, and remove the Soviet threat in the area. Use your forces to destroy the convoy trucks and the base. It is imperative that none of the convoy trucks escape. The Soviets keep their convoy information in their radar center. If a spy was to infiltrate the facility, it may help us locate the convoy escape routes.	一支运送沙林毒气的苏军车队停在河岸哨站\n加油。这是摧毁这批毒气、消除当地苏军\n威胁的绝佳机会。@@率部摧毁车队卡车和基地，绝不能让一辆卡车\n逃脱。@@苏军把车队情报存放在雷达中心。派间谍潜入，\n或可找到车队逃跑路线。
 A Soviet convoy of Sarin nerve gas has stopped at a riverside outpost for refuelling. This is a perfect opportunity to destroy the Sarin shipment, and remove the Soviet threat in the area.@@Use your forces to destroy the convoy trucks and the base. It is imperative that none of the convoy trucks escape.@@The Soviets keep their convoy information in their radar center. If a spy was to infiltrate the facility, it may help us locate the convoy escape routes.	一支运送沙林毒气的苏军车队停在河岸哨站\n加油。这是摧毁这批毒气、消除当地苏军\n威胁的绝佳机会。@@率部摧毁车队卡车和基地，绝不能让一辆卡车\n逃脱。@@苏军把车队情报存放在雷达中心。派间谍潜入，\n或可找到车队逃跑路线。
 A Soviet force has holed up in a small town, threatening to kill a hostage every 5 minutes until their demands are met. We do not negotiate with terrorists -- explain this to them. Locate the hostages, free as many of them as you can, and get them safely to a nearby abandoned church. Once done, return to your drop-off point, signal for reinforcements, and finish off the Soviet forces.	一股苏军部队盘踞小镇，威胁每5分钟杀死\n一名人质，直到要求得到满足。我们不与\n恐怖分子谈判——去告诉他们。@@找到人质，尽可能多地解救并安全送到附近\n废弃教堂。完成后返回空投点，呼叫援军，\n消灭苏军部队。
@@ -165,117 +156,25 @@ A required field is missing, or invalid.	必填字段缺失或无效.
 A small border town has been voicing support for the Allied cause. These people are no longer soviets, but enemies to our great empire. As enemies, they must be destroyed. Take Stalin's elite shock troopers and show them the iron might of the Soviet army. No doubt, the rabble will seek help from the minute allied influence in the area. Whatever pathetic support they can muster, it will not be enough. Crush them all -- let nothing stop you.	一座边境小镇一直在为盟军摇旗呐喊。\n这些人已不再是苏维埃公民，而是伟大帝国的\n敌人。作为敌人，必须消灭。@@带上斯大林的精锐突击兵，让他们见识苏军的\n钢铁意志。这群乌合之众定会向附近盟军求援。@@他们能拼凑的支援绝不足以阻止你。\n全部碾碎——畅通无阻。
 A small border town has been voicing support for the Allied cause. These people are no longer soviets, but enemies to our great empire. As enemies, they must be destroyed.@@Take Stalin's elite shock troopers and show them the iron might of the Soviet army. No doubt, the rabble will seek help from the minute allied influence in the area.@@Whatever pathetic support they can muster, it will not be enough. Crush them all -- let nothing stop you.	一座边境小镇一直在为盟军摇旗呐喊。\n这些人已不再是苏维埃公民，而是伟大帝国的\n敌人。作为敌人，必须消灭。@@带上斯大林的精锐突击兵，让他们见识苏军的\n钢铁意志。这群乌合之众定会向附近盟军求援。@@他们能拼凑的支援绝不足以阻止你。\n全部碾碎——畅通无阻。
 A10	A-10 攻击机
-AA GUN	防空炮
 AA Gun	防空炮
-ABANDONED FACTORY	废弃的工厂
-ABANDONED WAREHOUSE	废弃的仓库
-ABANDONED WHAREHOUSE	废弃的仓库
-ABDUL'S HOUSE	阿卜杜勒家
 ABIDJAN	阿比让
-ABORT	放弃
-ABORT MISSION	放弃任务
-ABORT, RETRY, IGNORE? (HA	中止、重试、忽略？（哈
 ABUJA	阿布贾
-ABUNDANT	丰富的
-ABUNDANT WATER	丰富的水
-ACCEPT	接受
-ACCEPTED	已接收
-ACCESSABILITY:	可访问性:
-ACCOMPLISHED	完成
-ACQUIRE MONEY TO BUILD YOUR BASE	筹集资金建立你的基地
-ACT ON INSTINCT	本能行动
-ACTION MESSAGE	动作资讯
-ACTIVATED	已激活
-ACTIVELY CAPTURING CIVILIANS TO TURN THEM	积极抓捕平民
-ADAM'S HOUSE	亚当的房子
-ADD	添加
-ADULT VISCEROID	成年器官兽
-ADVANCED	高级
-ADVANCED COM. CENTER	高级通讯中心
-ADVANCED GUARD TOWER	高级哨戒塔
-ADVANCED POWER PLANT	先进发电厂
-AFTERMATH MISSIONS	余波任务
-AFTERNOON	下午
-AGENT DELPHI	特工德尔斐
-AI LEVEL:	AI级别:
 AI Level:	AI级别:
-AI PLAYERS	电脑玩家
-AI PLAYERS OFF	电脑玩家：关
-AI PLAYERS ON	电脑玩家：开
-AI PLAYERS:	电脑玩家:
 AI Players	电脑玩家
 AI Players Off	电脑玩家：关
 AI Players On	电脑玩家：开
 AI Players:	电脑玩家:
-AIR STRIKE	空袭
-AIRCRAFT	飞行器
-AIRCRAFT APPROACHING.	飞机正在接近
-AIRFIELD	机场
-AIRSTRIP	机场跑道
-AKSUM'S HUT	阿克苏姆小屋
 AL-ALAMYN	阿拉曼
 AL-KHARIJAH	哈里杰
 AL-UBAYYID	欧拜伊德
 ALBANIA	阿尔巴尼亚
-ALERT! PRISON BREAK IN PROGRESS!	警报! 囚犯们正在越狱!
-ALERT!!! ALERT!!!	警报！！！警报！！！
-ALEX-GATORS PETSHOP JUST AHEAD!	前面就是鳄鱼宠物商店!
-ALI'S HOUSE	阿里家
-ALKALINE'S BATTERY SUPERSTORE	碱性电池超市
-ALL DEAD.  CONCENTRATE ON THOSE HARVESTERS.	都死了. 集中精力对付那些矿车
-ALL DEAD. CONCENTRATE ON THOSE HARVESTERS.	都死了. 集中精力对付那些矿车
-ALL ENGINEERS KILLED	所有工程师阵亡
-ALL FAKE STRUCTURES DESTROYED.	所有假建筑都被摧毁。
-ALL HOSTAGES WERE KILLED.	所有人质都被杀害。
-ALL LOCATIONS	所有位置
-ALL SPECIALISTS KILLED	所有专家都被杀
-ALL TRUCKS DESTROYED!	所有卡车都被摧毁！
-ALL USERS MUST ACCEPT BEFORE THE GAME CAN START.	所有玩家必须都接受才能开始游戏.
-ALLIANCE	联盟
-ALLIED TECH CENTER	盟军科技中心
-ALLIES	盟军
-ALLIES ALLOWED	已允许结盟
-ALLOW OTHERS TO FIND ME	允许别人查找我
-ALLOW RUNNING FROM	允许从…撤退
-ALLOW SEPARATE HELIPAD	允许独立直升机坪
-ALLOW TARGETING OF TREES.	允许攻击树木。
-ALLOW UNDEPLOY OF	允许收起
-ALPHALIGHTPOST	灯柱
-AMBROSE LOUNGE	安布罗斯俱乐部
-AMMO CRATES	弹药箱
-AMPHIBIOUS APC	两栖运兵车
-AN UNFAIR ADVANTAGE.	不公平的优势.
 ANALYZING	正在分析
-ANALYZING COMBAT ZONE TOPOGRAPHY...	分析战区地形...
-ANCIENT TEMPLE	古老的寺庙
-AND IS UNABLE TO CONTINUE NORMALLY.	并且无法正常继续.
 ANGOLA	安哥拉
-ANSWER	应答
-ANSWER MODEM	应答
-ANSWERING CANCELED	应答已取消
-ANSWERING...	正在应答...
-ANTI-PERSONNEL MINE	反步兵地雷
-ANTI-VEHICLE MINE	反载具地雷
 APC	装甲运兵车
-APRIL	四月
 ARAD	阿拉德
-ARCHAEOLOGIST	考古学家
-ARCHAEOLOGIST KILLED!	考古学家被杀了!
 ARCHAEOLOGIST killed!	考古学家被杀了!
-ARCHER ASYLUM	阿切尔收容所
-ARTILLERY	榴弹炮
-ASSIGN	分配
 ATHENS	雅典
-ATOM BOMB	原子弹
-ATTACK BUGGY	冲锋车
-ATTACK CYCLE	突击摩托
-ATTACK DOG	军犬
-ATTACK HELICOPTER	攻击直升机
-AUGUST	八月
 AUSTRIA	奥地利
-AUTOMOBILE	汽车
-AVAILABLE SERVERS	可用服务器
-AWAIT	等待
 Abandoned Factory	废弃的工厂
 Abandoned Warehouse	废弃的仓库
 Abandoned Wharehouse	废弃的仓库
@@ -299,7 +198,6 @@ Activated	已激活
 Adam's House	亚当的房子
 Add	添加
 Add Select Team %2d	添加选择队伍 %2d
-Adult Visceroid	成年器官兽
 Advanced	高级
 Advanced Com. Center	高级通讯中心
 Advanced Guard Tower	高级哨戒塔
@@ -331,7 +229,6 @@ Allied free radar (GPS satellite)	盟军免费雷达（GPS 卫星）
 Allied training tent	盟军训练帐篷
 Allies	盟军
 Allies Allowed	已允许结盟
-Allies allowed	已允许结盟
 Allies: Absolut M.A.D.ness	盟军：绝对疯狂
 Allies: Caught In the Act	盟军：当场抓获
 Allies: Fall of Greece 1: Personal War	盟军：希腊陷落 1：个人战争
@@ -392,93 +289,24 @@ August	八月
 Automobile	汽车
 Available Servers	可用服务器
 Await	等待
-BABY VISCEROID	器官兽幼崽
-BACK	返回
-BACKUP POWER ONLINE.	备用电力已接通。
-BAD	坏的
-BADGER BOMBER	獾式轰炸机
-BAN A USER FROM YOUR CHANNEL	禁止一个用户进入你的频道
 BANGASSOU	班加苏
 BANGUI	班吉
-BANSHEE	女妖
-BARBED WIRE	铁丝网
-BARBWIRE FENCE	带刺铁丝网
-BARRACKS	兵营
-BARREL	油桶
-BARRY	巴里
-BASE	基地
-BASE DEFENSE COMPROMISED! MISSION ABORTED!	基地防线失守！任务中止！
-BASE PERIMETER HAS BEEN BREACHED!	基地外围已被攻破!
-BASES	基地
-BASES OFF	基地：关
-BASES ON	基地：开
-BASES:	基地
-BATTLECLAN	BattleClan
-BATTLECLAN GAME	BattleClan 游戏
-BATTLECLAN TOURNAMENT	BattleClan 锦标赛
-BATTLECLAN TOURNAMENT WEBPAGE	BattleClan 锦标赛网页
 BATTLEFIELD CONTROL ESTABLISHED	已建立战场控制
-BATTLES WON:	胜利场次：
-BAUD:	波特率:
-BAZOOKA	火箭兵
-BEAT ME AND I'LL REBOOT!	打我我就重启！
 BELARUS	白俄罗斯
 BELGRADE	贝尔格莱德
-BELIEVER	信徒
 BENIN	贝宁
 BERLIN	柏林
 BERTOUA	贝尔图阿
-BEST SCORES	最佳成绩
-BETTER	更好
-BIGFOOT	大脚怪
-BILL	比尔
-BILLY BOB'S HARVESTER SCHOOL	比利鲍勃的收割者学校
-BIO-RESEARCH LABORATORY	生物研究实验室
-BIRTHDATE	生日
-BLOSSOM TREE	花树
-BLUE	蓝色
-BLUE LIGHT POST	蓝色灯柱
 BOBYRUSK	博布鲁伊斯克
-BOG	沼泽
-BONUS MISSION 1	奖励任务 1
-BONUS MISSION 2	奖励任务 2
-BONUS MISSION 3	奖励任务 3
-BONUS MISSION 4	奖励任务 4
-BONUS MISSION 5	奖励任务 5
-BONUS MISSIONS	奖励任务
 BOSNIA/HERZOGOVINA	波黑
-BOSTIC TOWER	博斯蒂克塔楼
 BOTSWANA	博茨瓦纳
-BOXES	盒子
 BRATISLAVA	布拉迪斯拉发
-BRIDGE	桥梁
-BRIDGE 1	桥梁 1
-BRIDGE 2	桥梁 2
-BRIDGE REPAIR HUT	修桥小屋
-BRIDGES DESTROYABLE	可摧毁桥梁
-BRIEFING	任务简报
-BRIGHTNESS	亮度
 BRIGHTNESS:	亮度：
-BRING DOWN THE ALLIED COMMUNICATIONS.	切断盟军的通讯。
-BRING KOSYGIN BACK TO YOUR BASE	将科西金带回你的基地
-BROTHER! COME HERE! GUARDS REPORT A	兄弟！过来！卫兵报告说
-BRUSH	灌木
 BUCHAREST	布加勒斯特
 BUDAPEST	布达佩斯
-BUILD MORE INFANTRY TO DEFEND THE BASE!	建造更多的步兵来保卫基地!
-BUILD THIS	建造此项
-BUILD YOUR BASE	建立你的基地
-BUILDING	建造中
-BUILDING CONSTRUCTION	建造建筑
-BUILDINGS	建筑
-BUILDINGS DESTROYED BY	建筑摧毁方
 BUILDINGS LOST	建筑损失
 BULGARIA	保加利亚
-BULLET TRAIN DEPARTING.	火车出发了.
-BUSINESS OFFICES	业务办公室
-BUTTON 3	按钮 3
 BYELISTOK	比亚韦斯托克
-Baby Visceroid	器官兽幼崽
 Back	返回
 Backup power online.	备用电力已接通。
 Bad	坏的
@@ -562,175 +390,27 @@ Button 3	按钮 3
 Bytes read: %d / %d.	字节读取: %d / %d.
 Bytes read: %d / %d.    Time left: %d seconds	字节读取: %d / %d.  剩余时间: %d秒
 Bytes read: %d / %d. Time left: %d seconds	字节读取: %d / %d.  剩余时间: %d秒
-C&C 80'S MIX	命令与征服 80 年代混音
 C&C 80's Mix	命令与征服 80 年代混音
-C&C THANG	命令与征服
 C&C Thang	命令与征服
 C17	C-17 运输机
 C4 before building will explode	建筑前放置 C4 将会爆炸
 CAIRO	开罗
 CAIUNDO	卡因多
-CALL WAITING STRING:	呼叫等待字符串：
-CALL WAITING:	等待呼叫:
-CAMEL TRADER	骆驼商贩
-CAMEO TEXT	图标文本
 CAMEROON	喀麦隆
-CAMO. PILLBOX	伪装碉堡
-CAN ANYONE HELP US?	有人能帮帮我们吗?
-CAN I OFFER YOU A TASTY BEVERAGE?	要来杯可口的饮料吗?
-CANCEL	取消
-CANNOT BUILD HERE	无法在此建造
-CANYON CHASE	峡谷追逐
 CAPE TOWN	开普敦
 CAPITAL:	首都：
-CAPTURE ALL TECH CENTERS	占领所有的技术中心
-CAPTURE ALLIED CHRONOSPHERE.	夺取盟军的超时空传送仪。
-CAPTURE ALLIED HELICOPTER	夺取盟军直升机
-CAPTURE RADAR DOME	占领敌人的通讯中心
-CAPTURE SARIN FACILITIES	占领沙林毒气设施
-CAPTURE THE CHRONOSPHERE!	占领超时空传送仪！
-CAPTURE THE COMMAND CENTER!	占领指挥中心！
-CAPTURE THE FLAG	夺旗
-CAPTURE THE FLAG:	夺旗：
-CAPTURE THE OTHER TECH CENTERS	占领其余的技术中心
-CAPTURED COMMANDER	被俘的指挥官
-CARGO CAR	货车
-CARRYALL	吊运直升机
 CASUALTIES	伤亡
 CASUALTIES:	伤亡
-CATEGORY:	类别:
 CAUTION: THIN ICE.	注意: 薄冰
-CELERY FIELD	芹菜地
-CENTER BASE	居中基地
-CENTER THE VIEW ABOUT SELECTED OBJECT(S).	将选定对象的视图居中.
-CENTER THE VIEW ABOUT THE PLAYER'S BASE.	将玩家基地周围的视图居中.
-CENTER VIEW	居中视图
 CENTRAL AFRICAN REPUBLIC	中非
 CHAD	乍得
-CHAIN LINK FENCE	铁丝网
-CHAMELEON SPY	变色龙间谍
-CHANNEL OPERATOR	频道运营商
-CHANNEL PASSWORD:	频道密码:
-CHARGE PLACED ON GENERATOR	把炸弹放到发电机旁
-CHARGING...	填充中...
-CHAT SERVER ERROR	聊天服务器错误
-CHEM LAB	化学实验室
-CHEM SPRAY INFANTRY	毒素步兵
-CHEM-WARRIOR	化学兵
-CHEMICAL MISSILE	毒素导弹
-CHEMICAL TANK	毒素储存罐
-CHINOOK HELICOPTER	支奴干直升机
-CHOOSE YOUR SIDE	选择你的阵营
-CHOOSE YOUR SIDE.	选择你的阵营。
-CHRONO TANK	超时空坦克
-CHRONOSHIFT	超时空转移
-CHRONOSPHERE	超时空传送仪
-CHRONOSPHERE SELF-DESTRUCTED	超时空传送仪自毁
-CHURCH	教堂
-CITIES:	城市:
-CITY HALL	市政厅
-CIVILIAN	平民
-CIVILIAN ARMORY	平民军械库
-CIVILIAN ARRAY	平民设备
-CIVILIAN BASE LOCATED IN NORTHWEST	在区域西北角发现一处
-CIVILIAN BUILDING	民用建筑
 CIVILIAN CASUALTY TOO HIGH!	平民伤亡太高!
-CIVILIAN CITY IS UNDER ATTACK!	平民城市遭到攻击!
-CIVILIAN HOSPITAL	平民医院
-CIVILIAN TOWN IS UNDER ATTACK!	平民城镇遭到攻击！
-CIVILIAN TOWN UNDER ATTACK	平民城镇遭到攻击
-CIVILIAN: HELP! WE ARE UNDER ATTACK!	平民: 救命! 我们受到攻击了!
-CIVILIANS EVACUATED	平民已撤离
-CIVILIANS WERE KILLED	平民被杀害
 CIVILIANS.	平民
-CLEAR	清除
-CLEAR THE AREA OF ALL OPPOSITION.	清除该区域的所有敌人。
-CLEAR THE MAP	清空地图
-CLEAR THE NAVAL CHANNEL	消灭河道上的敌人
-CLEAR THE WAY FOR THE CONVOY	为运输车队清除障碍
-CLEAR THE ZONE FOR M.C.V. DROPSHIP DEPLOYMENT!	为MCV运输机清空区域!
-CLICK TO CONTINUE	点击继续
-CLIFFS:	悬崖:
-CODES LOCATED.	代码已定位
-COLOR:	颜色:
-COME GET SOME!	有种就来！
-COMMAND & CONQUER IS UNABLE	《命令与征服》无法
-COMMAND CENTER DESTROYED	指挥中心被摧毁
-COMMANDER	指挥官
-COMMANDER:	指挥官
-COMMANDO	突击队员
-COMMANDS:	命令:
-COMMUNICATIONS CENTER	通讯中心
-COMMUNICATIONS NETWORK	通信网络
-COMMUNICATIONS RE-ACTIVATED.	通讯已恢复。
-COMPENSATING FOR AMBIENT LIGHT VALUES...	环境光补偿值...
-COMPILING WARTIME CONVENTIONS...	编纂战时公约...
-COMPLETE	完成
-COMPONENT TOWER	炮塔基座
-COMPUTER	电脑
-CONCRETE	混凝土
-CONCRETE WALL	水泥墙
-CONFIRMATION	确认
-CONNECTING TO WESTWOOD ONLINE	连接到Westwood网络
-CONNECTING...	连接...
-CONNECTING... PLEASE WAIT.	正在连接…请稍候。
-CONNECTION	连接
-CONNECTION ERROR! CHECK	连接错误！请检查
-CONNECTION ERROR! REDIALING...	连接错误! 重新拨号...
-CONNECTION ERROR! WAITING	连接错误！正在等待
-CONNECTION ERROR! WAITING FOR CALL...	连接错误! 等待来电...
-CONNELLY COURT APTS.	康纳利法院酒店
 CONST. REPUBLIC	立宪共和国
-CONSTRUCTION	建造中
-CONSTRUCTION YARD	建造厂
-CONTAINMENT TEAM	封控小队
-CONTINUE	继续
-CONTRAST:	对比度：
-CONTROL	控制
-CONVOY APPROACHING	运输队到了
-CONVOY DESTROYED	运输车队被摧毁
-CONVOY DESTROYED.	已摧毁车队
-CONVOY TRUCK ATTEMPTING TO ESCAPE!	运输卡车正试图逃跑！
-CORE DEFENDER	核心守卫
 CORINTH	科林斯
-CORN FIELD	玉米地
-CORNER OF THIS REGION. ALLIED AND	平民基地，内有盟军和苏军
-COULD NOT CREATE THE CHANNEL	无法创建频道
-COULDN'T GET THE SERVER LIST	无法获取服务器列表
-COULDN'T PAGE USER	无法分页用户
-COUNTERSTRIKE MISSIONS	反戈一击任务
-CRASH 1	事故现场 1
-CRASH 2	事故现场 2
-CRASH 3	事故现场 3
-CRASH 4	事故现场 4
-CRASH 5	事故现场 5
-CRATE	板条箱
-CRATER	弹坑
-CRATES	板条箱
-CRATES OFF	补给箱：关
-CRATES ON	补给箱：开
-CRATES:	板条箱
-CREATE A NEW CHAT CHANNEL:	创建新的聊天频道:
-CREATE RANDOM MAP	建立随机地图
-CREATING THEORIES ON LIKELY ENEMY PLAN...	对可能的敌人设定计划...
-CREDITS	制作组
-CREDITS:	资金:
-CREEPING UPON	悄然逼近
-CREMATORIUM	火葬场
 CRITICAL OVERLOAD!! MELTDOWN IN 45 MIN.	严重过载！！45分钟后发生核熔毁。
-CRUISER	巡洋舰
-CRUSH	碾压
-CULT GUARD	邪教守卫
-CULT MEMBER: WELCOME TRAVELER! HAVE YOU COME TO	邪教成员: 欢迎旅行者! 你醒过来了吗?
 CURRENCY	资金
-CURRENT SHORTCUT:	当前快捷键:
-CURRENTLY ASSIGNED TO:	当前分配到:
-CURRENTLY HARVESTING BIOLOGICAL COMPONENTS	目前正在收获生物成分
-CUSTOM	自定义
 CUSTOM -	自定义 -
-CUSTOM SETTINGS	自定义设置
-CUSTOMIZE KEYBOARD	自定义键盘
-CYAN	青色
 CZECH REPUBLIC	捷克
 Call Waiting String:	呼叫等待字符串：
 Call Waiting:	等待呼叫:
@@ -923,122 +603,12 @@ Custom	自定义
 Custom Settings	自定义设置
 Customize Keyboard	自定义键盘
 Cyan	青色
-D'S DOG HOUSE	D的狗屋
 D's Dog House	D的狗屋
-DAILY SUN TIMES	每日太阳时报
-DAM	水坝
-DAMON'S PUB	达蒙酒馆
-DANIEL, YOU IDIOT! YOU KILLED THE DOGS!	丹尼尔，你这个白痴！你把狗杀了！
 DAR-ES-SALAAM	达累斯萨拉姆
-DATA COMPRESSION	数据压缩
-DATA QUEUE OVERFLOW	数据队列溢出
-DATABASE	数据库
-DAVE	戴夫
-DEACTIVATE TECH CENTER	关闭技术中心
-DEBUG	调试
-DECEMBER	十二月
-DECEPTION	欺敌
-DEFAULT	默认
-DEFAULT SETTINGS	默认设置
-DEFEND BASE UNTIL REINFORCEMENTS ARRIVE.	守住基地，等待增援到达。
-DEFEND COMMAND CENTER	守卫指挥中心
-DEFENDER HAS THE ADVANTAGE.	防守方占优。
-DELETE	删除
-DELETE GAME	删除游戏
-DELETE MAP	删除地图
-DELETE MISSION	删除任务
-DELETE SELECTED WAYPOINT.	删除选定的路径点.
-DELETE THIS FILE?	删除此文件?
-DELETE WAYPOINT	删除路径点
-DELUXE ACCOMODATIONS	豪华住宿
 DEMOCRACY	民主制
 DEMOCRATIC STATE	民主国家
-DEMOLISH STRUCTURE	拆除建筑
-DEMOLITION	爆破
-DEMOLITION TRUCK	自爆卡车
-DEMOLITIONER	爆破手
-DENSE	密集
-DENZIL'S LAST CHANCE MOTEL	"登齐尔的最后机会"汽车旅馆
-DEPLOY	部署
-DEPLOY OBJECT	部署对象
-DEPLOY SELECTED OBJECT(S).	部署所选对象.
-DEPLOYED ARTILLERY	已部署的榴弹炮
-DEPLOYED ICBM	已部署的洲际弹道导弹
-DEPLOYED JUGGERNAUT	已部署的神像
-DEPLOYED SENSOR ARRAY	已部署的探测器
-DEPLOYED TICK TANK	已部署的蜱虫坦克
-DEPLOYING FORCES TO COMBAT ZONE...	向战区部署部队...
-DEPTH CHARGE	深水炸弹
-DESCRIPTION	描述
-DESCRIPTION:	描述:
-DESERT	沙漠
-DESTINATION GAME VERSION IS	目标游戏版本为
-DESTINATION GAME VERSION IS OUTDATED.	目标游戏版本已过时.
-DESTINATION NETWORK:	目标网络:
-DESTROY ALL ALLIED UNITS AND STRUCTURES	消灭所有的盟军军队，摧毁所有的盟军建筑
-DESTROY ALL BRIDGES	摧毁所有桥梁
-DESTROY ALL CONVOY TRUCKS	摧毁所有运输卡车
-DESTROY ALL ENEMY UNITS	摧毁所有敌方单位
-DESTROY ALL ENEMY UNITS.	摧毁所有敌方单位.
-DESTROY ALL REMAINING FORCES.	摧毁所有剩余部队。
-DESTROY ALL SAM SITES	摧毁所有防空导弹阵地
-DESTROY ALL SOVIET UNITS AND STRUCTURES	摧毁苏联所有部队和建筑
-DESTROY ALL TECHNOLOGY CENTERS.	摧毁所有技术中心。
-DESTROY ALLIED NAVAL BASE	摧毁盟军的海军基地
-DESTROY CIVILIAN FORCES AND TOWN	消灭所有的反抗力量和城镇
-DESTROY CONVOY TRUCK	摧毁运输卡车
-DESTROY POWER TO TESLA COILS	切断磁暴线圈的电力
-DESTROY RADAR DOMES	摧毁雷达站
-DESTROY SUB PENS	摧毁所有的造船厂
-DESTROY THE IRON CURTAIN	摧毁铁幕
-DESTROY THE MOLOTOV BROTHERS' BASE.	摧毁莫洛托夫兄弟的基地。
 DESTROY THE TOWN! KILL EVERYTHING!	摧毁城镇！杀光一切！
-DESTROYER	驱逐舰
-DETAILS:	细节:
-DETECTED. HEAD NORTHEAST IMMEDIATELY	立即向东北方向前进
-DETONATE C4 WHEN READY.	准备好后引爆C4炸药
-DEVIL'S TONGUE	恶魔火舌
-DIAL	拨号
-DIAL MODEM	拨号
-DIALING CANCELED	拨号已取消
-DIALING...	正在拨号...
-DIE!!	死吧！！
-DIFFICULTY	难度
-DISC THROWER	飞盘掷弹兵
-DISCONNECT	断开连接
-DISCONNECTED FROM THE NETWORK.	与网络断开连接.
-DISCONNECTS	断开连接
-DISPLAY	显示
-DISPLAY GAME OPTIONS DIALOG.	显示游戏选项对话框.
-DISPLAY OPTIONS:	显示选项:
-DISRUPT ALLIED COMMUNICATIONS	破坏盟军的通讯设施
-DISRUPTOR	声波坦克
-DISRUPTOR TURRET	声波坦克炮塔
-DO YOU WANT TO ABORT THE	是否中止此次
-DO YOU WANT TO ABORT THE MISSION?	你想放弃当前任务吗?
-DO YOU WANT TO DELETE THIS	是否删除此项
-DO YOU WANT TO DELETE THIS FILE?	是否删除此文件？
-DO YOU WISH TO SURRENDER?	是否投降？
-DOCTOR BOUDREAU	布德罗医生
-DON.T APPROACH THE CHRONOSPHERE!	不要靠近超时空传送仪！
-DOWN	下
-DOWN WITH HASSAN!!!	打倒哈桑!!!
-DOWNLOADING PATCH	正在下载补丁
-DR. CHAN	陈博士
-DR. MOEBIUS	莫比乌斯博士
 DRESDEN	德累斯顿
-DRILL	操练
-DRINK YEO-CA COLA!	喝YEO-CA可乐!
-DRONE	无人机
-DROP POD	空投
-DROP POD NODE	空投请求
-DROPSHIP	运输船
-DROPSHIP LOADOUT LIMITS	运输船装卸限制
-DROPSHIP UNIT LIMIT	运输船单位限制
-DUPLICATE NAMES ARE NOT	名称不得重复
-DUPLICATE NAMES ARE NOT ALLOWED.	名称不得重复。
-DUSK	黄昏
-DWIGHT	德怀特
 Daily Sun Times	每日太阳时报
 Dam	水坝
 Damnation Alley (Mega 8 players)	诅咒小巷（超大，8 人）
@@ -1169,89 +739,29 @@ Duplicate names are not	名称不得重复
 Duplicate names are not allowed.	名称不得重复。
 Dusk	黄昏
 Dwight	德怀特
-E.M. PULSE	电磁脉冲
 E.M. Pulse	电磁脉冲
-EAST IMMEDIATELY FOR REINFORCEMENTS!	方向前进领取增援！
-EASY	简单
-EAT AT RADE'S ROADHOUSE	在雷德的路边餐厅吃饭
-EAVESDROP ON THE MOLOTOV BROTHERS.	窃听莫洛托夫兄弟的谈话。
-ECONOMY	经济
 ECONOMY:	经济
-EDIT	编辑
 EFFICIENCY:	效率：
 EGYPT	埃及
-EINSTEIN WAS IN TECH CENTER	爱因斯坦在技术中心内
-EINSTEIN WAS KILLED	爱因斯坦被杀
-ELITE CADRE	Elite框架
-EM PULSE	电磁脉冲
 EM Pulse	电磁脉冲
-EMP CANNON	电磁脉冲炮
 EMP Cannon	电磁脉冲炮
-EMPLOY SMARTER SELF DEFENSE	采用更智能的自卫
-EN ROUTE.	途中
-END CREDITS THEME	片尾主题曲
 ENDING CREDITS:	结局积分：
-ENEMIES TO BE FEARED	可畏之敌
-ENEMY	敌方
-ENEMY SOLDIER	敌方步兵
-ENEMY STRUCTURE	敌方建筑
-ENEMY UNIT	敌方单位
-ENEMY VEHICLE	敌方载具
-ENEMY:	敌方：
-ENERGY TRANSFORMER	变压器
-ENGINEER	工程师
-ENGLAND	英国
 ENHANCING IMAGE	正在增强图像
 ENHANCING IMAGE DATA	正在增强图像数据
-ENVIRONMENT:	环境:
-ERIK	埃里克
-ERROR	错误
-ERROR - MODEM DID NOT	错误 - 调制解调器未
-ERROR - MODEM DID NOT RESPOND TO 'ECHO' COMMAND.	错误 - 调制解调器未响应「回显」命令。
-ERROR - MODEM FAILED TO	错误 - 调制解调器未能
-ERROR - MODEM IS NOT RESPONDING.	错误 - 调制解调器无响应。
-ERROR - MODEM RETURNED ERROR STATUS.	调制解调器返回错误状态.
-ERROR - TIME OUT WAITING FOR CONNECT.	错误 - 等待连接超时.
-ERROR - TOO MANY ERRORS	错误 - 错误过多
-ERROR - UNABLE TO ALLOCATE	错误 - 无法分配
-ERROR - UNABLE TO DISABLE	错误 - 无法禁用
-ERROR - UNABLE TO DISABLE MODEM AUTO ANSWER.	错误 - 无法禁用调制解调器自动应答.
-ERROR - UNABLE TO SET THE	错误 - 无法设置
-ERROR - UNABLE TO SET THE VIDEO MODE.	错误 - 无法设置显示模式.
-ERROR CORRECTION	误差修正
-ERROR IN THE INITSTRING	初始化字符串错误
-ERROR LOADING GAME!	加载游戏时出错!
-ERROR SAVING GAME!	保存游戏失败！
-ERROR SAVING MISSION!	保存任务时出错!
-ESCORT STAVROS TO ALLIED BASE	护送斯塔夫罗斯前往盟军基地
-ESTABLISHING BATTLEFIELD CONTROL - STANDBY!	作战控制连接中 - 请稍后!
 ESTABLISHING BATTLEFIELD CONTROL - Standby!	作战控制连接中 - 请稍后!
 ESTABLISHING TRADITIONAL	正在建立传统
 ESTONIA	爱沙尼亚
 EVA: Enemy Bridges may allow for unit reinforcement. Their destruction would be beneficial to this mission.	EVA: 敌人的桥梁可能允许部队增援. 摧毁它们将有利于这次任务
-EVA: GHOSTALKER LOST, MISSION FAILED.	EVA: 失去幽灵行者, 任务失败
 EVA: Ghostalker lost, mission failed.	EVA: 失去幽灵行者, 任务失败
 EVA: Locating fence technicians may help in shutting down the laser fencing. Their probable location is within a civilian outpost to the north.	EVA: 找到围栏技术人员可能有助于关闭激光围栏. 他们可能在北边的一个平民前哨站
-EVA: MAMMOTH MK II HAS ARRIVED.	EVA: 猛犸机甲已经到达
-EVA: MCNEIL LOST, MISSION FAILED.	EVA: 麦克尼尔失败了, 任务失败
 EVA: Mammoth Mk II has arrived.	EVA: 猛犸机甲已经到达
 EVA: Mcneil lost, mission failed.	EVA: 麦克尼尔失败了, 任务失败
 EVA: Penetrate their base, destroy that cargo car and retrieve the crate holding the crystals.	EVA: 穿过他们的基地, 摧毁那辆货车, 取回装水晶的板条箱
 EVA: Proceed to the base and secure it from attack.	EVA: 去基地保护它不受攻击
 EVA: The cargo car of that train contains the crate of crystals that you are to recover.	EVA: 那列火车的货运车厢里有一箱水晶, 需要你去回收
 EVA: The crystals have been retrieved, mission complete.	EVA: 水晶已经找到, 任务完成
-EVA: UMAGON LOST, MISSION FAILED.	EVA: 失去乌玛贡, 任务失败
 EVA: Umagon lost, mission failed.	EVA: 失去乌玛贡, 任务失败
-EVAC CIVILIANS TO ISLAND	把平民撤离到岛上
-EVACUATE THE BASE!	撤离基地！
-EVERYONE IS EVACUATED.  PLEASE TAKE THIS	所有人都被撤离了.请收下这个
-EVERYONE IS EVACUATED. PLEASE TAKE THIS	所有人都被撤离了.请收下这个
-EXERCISE COMPLETE! PROCEED TO...	演习结束！请前往……
-EXIT	退出
-EXIT GAME	退出游戏
 EXPENDABILITY:	可牺牲程度：
-EYDIE	艾迪
-EYE OF THE STORM HAS BEEN ENTERED.	已进入风暴中心
 Easy	简单
 Eat at Rade's Roadhouse	在雷德的路边餐厅吃饭
 Eavesdrop on the Molotov Brothers.	窃听莫洛托夫兄弟的谈话。
@@ -1305,12 +815,10 @@ Error - Unable to set the video mode.	错误 - 无法设置显示模式.
 Error - modem did not	错误 - 调制解调器未
 Error - modem did not respond to 'echo' command.	错误 - 调制解调器未响应「回显」命令。
 Error - modem did not respond to 'verbose' command.	错误 - 调制解调器未响应「详细」命令。
-Error - modem did not respond to initialisation string.	错误 - 调制解调器没有响应初始化字符串.
 Error - modem did not respond to result code enable command.	错误 - 调制解调器未响应结果码启用命令。
 Error - modem is not responding.	错误 - 调制解调器无响应。
 Error - other player does not have this expansion scenario.	错误 - 其他玩家没有这个扩展场景.
 Error - unable to disable	错误 - 无法禁用
-Error - unable to disable modem auto answer.	错误 - 无法禁用调制解调器自动应答.
 Error Correction	误差修正
 Error in the InitString	初始化字符串错误
 Error joining channel %X	加入频道 %X 出错
@@ -1326,76 +834,10 @@ Exit	退出
 Exit Game	退出游戏
 Eydie	艾迪
 Eye of the storm has been entered.	已进入风暴中心
-FACE THE ENEMY 1	直面敌人 1
-FACE THE ENEMY 2	直面敌人 2
-FAILED	失败
-FAILED TO INITIALIZE. PLEASE REINSTALL.	初始化失败, 请重新安装.
-FAKE CONSTRUCTION YARD	假建造厂
-FAKE FACTORY IN THE EAST! LOOK FOR THE	假兵工厂里！寻找信号弹，带上
-FAKE NAVAL YARD	假船坞
-FAKE RADAR DOME	假雷达站
-FAKE SUB PEN	假潜艇基地
-FAKE WAR FACTORY	假战车工厂
-FALLOW FIELD	休耕地
-FAST	快
-FASTER	更快
-FASTEST	最快
-FEBRUARY	二月
 FEDERAL REPUBLIC	联邦共和国
-FENCE POWER ARRAY	围栏电源阵列
-FENCE TECHNICIANS	围栏技术员
-FERBIE'S 4 SALE	冯比斯的小卖部
-FETCHING LADDER INFORMATION	获取梯子信息
-FETCHING SERVER LIST	正在获取服务器列表
-FETCHING SQUAD INFORMATION	获取小队信息
-FETCHING WORLD DOMINATION TOUR INFORMATION	获取世界统治之旅信息
-FEW	少
-FEW CITIES	少量城市
-FEW CLIFFS	少量悬崖
-FEW HILLS	几座小山
-FIELD GENERATOR	场发生器
-FIELD MEDIC	战地医护兵
-FIGHT, WIN, PREVAIL	战而胜之
-FILL'ER UP-PUMP'N'GO	"满了就跑"加油站
-FILTER BAD LANGUAGE	过滤不良语言
-FINAL ANALYSIS OF OUTCOME...	结果的最终分析...
-FIND	查找
-FIND & STEAL THE VEHICLE PLANS.	找到并窃取战车图纸。
-FIND A GAME	查找游戏
-FIND AND RESCUE CAPTURED ENGINEERS	找到并营救被俘的工程师
-FIND FAILED	查找失败
-FIND/PAGE ANOTHER USER	查找/分页其他用户
-FINDING PATCH...	寻找补丁...
-FIRST CONVOY DUE IN 20 MINUTES	第一支运输车队将在20分钟后到达
-FIRST LAUNCHER DEPLOYED.	第一个发射器已经部署
-FIRST OBJECTIVE: LOCATE THE ABANDONED AIRFIELD.	目标一: 找到废弃的机场
-FIRST OBJECTIVE: USE YOUR COMMANDER TO WARN THE	目标一: 使用你的指挥官警告敌
-FLAG LOCATION	旗帜位置
-FLAME TANK	火焰坦克
-FLAME TOWER	火焰塔
-FLAMETHROWER	喷火兵
-FLARES & INFILTRATE IT WITH SCIENTISTS!	科学家潜入那里！
-FLOATING	浮游
-FLYING GAS TANK	飞行油箱
-FLYING TIRE	飞行的轮胎
-FOG OF WAR	战争迷雾
-FOGGER	迷雾
-FOLLOW	跟随
-FOOD PROCESSING PLANT	食品处理厂
-FOR REINFORCEMENTS. REPEAT! HEAD NORTH-	领取增援。重复！立即向东北
-FOR THE LATEST UPDATES AND TECHNICAL SUPPORT.	获取最新的更新和技术支持.
 FOR VISUAL REFERENCE	供视觉参考
-FORMAT ANOTHER? (JUST	再格式化一张？（只
 FORMIDABLE	强悍
-FORWARD COMMAND POST	前沿指挥所
-FOUR PLAYER ONLY	仅限四人
-FRAN'S HOUSE	弗兰家
-FRANCE	法国
 FREE STANDING ARMY	常备军
-FRIENDLY	友方
-FROM COMPUTER:	来自电脑：
-FROM COMPUTER: IT'S JUST	来自电脑：这不过是
-FROM COMPUTER: IT'S JUST YOU AND ME NOW!	来自电脑: 现在只有你和我了!
 Face the Enemy 1	直面敌人 1
 Face the Enemy 2	直面敌人 2
 Failed	失败
@@ -1455,7 +897,6 @@ Floating	浮游
 Flying Gas Tank	飞行油箱
 Flying Tire	飞行的轮胎
 Fog Of War	战争迷雾
-Fog of War	战争迷雾
 Fogger	迷雾
 Follow	跟随
 Follow me!	跟我来！
@@ -1478,81 +919,15 @@ Frozen Valley (Med 6 players)	冰封山谷（中，6 人）
 Frozen Valleys (Medium 6 players)	冰封山谷（中，6 人）
 GABARONE	哈博罗内
 GABON	加蓬
-GAME CONTROLS	游戏控制
-GAME HAS A PASSWORD	游戏有密码
-GAME IS CLOSED.	游戏已关闭.
-GAME IS FULL.	已经满员了.
 GAME OVER	游戏结束了
-GAME SAVED	游戏已保存
-GAME SETTINGS	游戏设置
-GAME SPEED	游戏速度
-GAME SPEED:	游戏速度:
-GAME TYPE	游戏类型
-GAME VERSIONS INCOMPATIBLE.	游戏版本不兼容。
-GAME WAS CANCELLED.	游戏被取消了
-GAMES	游戏
-GAMES ARE OUT OF SYNC!	游戏不同步！
-GAMES:	游戏:
-GAP GENERATOR	裂缝产生器
-GAS PUMP	气泵
-GAS PUMPS	气泵
-GAS STATION	加油站
-GAS STATION SIGN	加油站标志
-GATE	大门
-GATHERING INTEL ON INVOLVED FACTIONS...	收集相关派系的情报...
 GDANSK	格但斯克
-GEMS	宝石
-GENERAL	将军
 GEOGRAPHIC AREA:	地理面积：
-GERMANY	德国
-GET A SPY INTO COMMAND CENTER	让一个间谍进入敌人的指挥中心
-GET A WESTWOOD ONLINE LOGIN	获取Westwood在线登录
-GET EINSTEIN TO THE HELICOPTER	使爱因斯坦登上直升运输机。
-GET ENGINEERS TO CONTROL COMPUTERS	让工程师去控制敌人的计算机
-GET ENGINEERS TO COOLANT STATIONS!	让工程师使冷冻机运转起来！
-GET HOSTAGES TO CHURCH	把人质带到教堂
-GET SPY INTO ENEMY TECH CENTER	让间谍进入敌人的技术中心
-GET SPY INTO WAR FACTORY	使间谍进入战争工厂
-GET STAVROS TO EVAC POINT	把斯塔夫罗斯带到撤离点
-GET TANYA TO THE HELICOPTER	让谭雅登上直升机
-GET THE CONVOY ACROSS THE MAP	让护航队通过地图区域
-GET THE SCIENTISTS TO SAFETY.	把科学家带到安全地带。
-GET TO OTHER SIDE OF FACILITY	到达设施另一端
-GET TRUCKS TO OTHER SHORE	让运输车队到达对面的海岸
-GET YOUR ENGINEER TO THE EVACUATION ZONE.	让你的工程师去撤离区
-GET YOUR PEOPLE TO THE EVACUATION ZONE.	让你的人去撤离区
 GHANZI	甘齐
-GHOST STALKER	幽灵行者
-GLOBAL DEFENSE INITIATIVE	全球防御组织
-GLOOM	阴郁
-GO TO THE BATTLECLAN WEBPAGE	转到BattleClan网页
-GO!	开始!
-GOLD	金色
-GOODIE CRATE	物资板条箱
-GOODIE CRATES	物资板条箱
-GOTO RADAR EVENT	跳转雷达事件
-GOVERNMENT HOUSING	政府住房
 GOVERNMENT:	政体：
 GOVT CORRUPTABILITY:	政府腐败度：
-GPS SATELLITE	GPS 卫星
 GPS Satellite	GPS 卫星
 GPS satelite becomes available	GPS 卫星可用
-GRAY	灰色
-GREAT SHOT!	漂亮一击！
-GREECE	希腊
-GREEN	绿色
-GREEN BUILDING	绿色建筑
-GREEN LIGHT POST	绿色灯柱
-GREENHOUSE	温室
-GRENADIER	掷弹兵
-GRETCHIN'S HOUSE	格雷钦家
 GROSS DOMESTIC PRODUCT:	国内生产总值：
-GROUND WIRE	地线
-GUARD	警戒的
-GUARD TOWER	哨戒塔
-GUN BOAT	炮艇
-GUN TURRET	炮塔
-GUNBOAT	炮艇
 Game Controls	游戏控制
 Game Over	游戏结束
 Game Saved	游戏已保存
@@ -1634,58 +1009,9 @@ Guard Tower	哨戒塔
 Gun Boat	炮艇
 Gun Turret	炮塔
 Gunboat	炮艇
-HALL OF FAME	名人堂
-HAN'S AND GRETEL'S	汉斯与格蕾特之家
-HANGAR TURRET POWERING UP. STANDBY	机库炮塔正在充能，请待命
 HANOVER	汉诺威
-HARD	困难
-HARDER	更难
-HARDWARE FLOW CONTROL	硬件流控制
-HARPY	鸟身女妖
-HARVESTER	采矿车
-HARVESTER TRUCE	采矿车休战
 HARVESTER for your troubles.	采矿车给你添麻烦了。
-HARVESTER.	采矿车。
-HAS GUIDED YOUR FOOTSTEPS TO THIS HOLY LAND.	指引你的脚步来到这片圣地
-HASSAN SOLDIER: HOLD THEM HERE!	哈桑士兵: 把他们挡在这里!
-HAVE YOU HEARD FROM OUR CUSTOMERS?	我们的客户有消息吗？
-HAYSTACK	干草堆
-HAYSTACKS	干草堆群
-HEARTBREAK	心碎
-HEAVY	重
-HEAVY TANK	重型坦克
-HEAVY VEGETATION	厚重的植被
-HELICARRIER	空中航母
-HELICOPTER PAD	直升机坪
-HELIPAD	停机坪
-HELL MARCH	地狱进行曲
-HELP	帮助
-HERE COMMANDER, PLEASE TAKE THESE TWO DISRUPTERS	这里, 指挥官, 请带上这两个声波坦克
-HEWITT HAIR SALON	休伊特美发沙龙
-HEWITT'S MANOR	休伊特庄园
-HEY! WHERE'D ALL THOSE SHINERS COME FROM?	嘿! 这些闪光是从哪来的?
-HEY! WHO'S THAT?! HE'S NOT ONE OF OURS!	嘿！那人是谁？！他不是我们的人！
-HEY, I'M OVER HERE!	嘿，我在这儿！
-HIGH	高
-HIGH ACCESSIBILITY	高可访问性
-HIGHER	更高
-HIGHRISE HOTEL	高层酒店
-HILLS:	山丘:
-HIND	雌鹿直升机
-HMM. YOU MAY BE RIGHT. LET'S DISCUSS	嗯，也许你是对的。我们找个
-HOLDING	待命
-HOSPITAL	医院
-HOST LOCATION	主机位置
-HOST RANK:	房主排名:
-HOST SERIAL GAME	建立串口游戏
-HOVER MLRS	悬浮火箭车
-HOVERCRAFT	气垫船
-HOW ABOUT A BULLET	来颗子弹如何
-HUGE MAP	大地图
-HUM-VEE	悍马车
 HUNGARY	匈牙利
-HUNTER SEEKER	猎人导引头
-HUNTING LODGE	狩猎小屋
 Hades Frozen Over (Sm 4 players)	冰封冥界（小，4 人）
 Hades Frozen Over (Small 4 players)	冰封冥界（小，4 人）
 Hall of Fame	名人堂
@@ -1745,84 +1071,23 @@ Hum-vee	悍马车
 Hunter Seeker	猎人导引头
 Hunting Lodge	狩猎小屋
 Hurry and leave!	赶快离开！
-I AM	我在
-I AM THE POWER AND THE GLORY!	我就是力量和荣耀的化身!
 I Am	我在
-I GOT YOU!	抓到你了！
-I SEE YOU!	我看见你了！
 I am the power and the glory!	我就是力量和荣耀的化身!
 I got you!	抓到你了！
 I see you!	我看见你了！
 I would like to receive the Westwood Online newsletter by Email	我想通过电子邮件接收Westwood网络的时事通讯
-ICBM DESTROYED!	已摧毁洲际弹道导弹!
-ICBM LAUNCH DETECTED.	探测到洲际弹道导弹发射
 ICBM destroyed!	已摧毁洲际弹道导弹!
 ICBM launch detected.	探测到洲际弹道导弹发射
-ICBMS DESTROYED! PHILIDEPHIA OUT OF DANGER.	洲际弹道导弹被摧毁了! 费城空间站脱离了危险
 ICBMs destroyed! Philidephia out of danger.	洲际弹道导弹被摧毁了! 费城空间站脱离了危险
-ICE	冰面
-ICE FLOE	冰川
-IGNORE	忽略
-IGNORE A USER	忽略一个用户
-IGNORE USER	忽略用户
-IN THE LINE OF FIRE	火线之中
 IN TRANSITION	转型期
 INCOMING TRANSMISSION	收到来电
-INCOMING!	来袭！
-INDESTRUCTABLE BRIDGES	不可摧毁的桥梁
-INDUSTRIAL	工业
-INFANTRY	步兵
-INFILTRATE THE RESEARCH CENTER.	潜入研究中心。
-INFORMATION ON TROOP MOVEMENTS?	部队调动的情报吗？
-INHERIT PREVIOUS MAP	沿用上一张地图
-INIT STRING	初始化字符串
-INIT STRING:	初始化字符串
-INITIALIZING MODEM...	正在初始化调制解调器…
-INITIALIZING MODEM...STANDBY	初始化调制解调器...就绪
 INSIGNIFICANT	微不足道
 INSUFFICIENT DISK SPACE TO	磁盘空间不足，无法
-INSUFFICIENT DISK SPACE TO RUN RED ALERT.	磁盘空间不足，无法运行《红色警戒》。
-INSUFFICIENT DISK SPACE TO SAVE A GAME.	磁盘空间不足，无法保存游戏。
-INSUFFICIENT FUNDS	资金不足
-INSUFFICIENT FUNDS.	资金不足。
-INTERFACE	界面
-INTERIOR	室内
-INTERNET	互联网
-INTERNET GAME	互联网游戏
-INTERNET GAME CONTROLS	网络游戏控制
-INTRO	开场
-INTRO & SNEAK PEEK	简介/先睹为快
-INTRO / SNEAK PEEK	简介/先睹为快
-INTRO THEME	开场主题曲
-INVALID OPTION SWITCH.	无效的选项开关.
-INVALID PORT AND/OR IRQ	端口或中断号无效
-INVALID PORT AND/OR IRQ SETTINGS	端口或中断号设置无效
-INVALID PORT OR PORT IS IN USE	端口无效或端口正在使用中
-INVALID PORT/ADDRESS. COM	端口/地址无效。COM
-INVALID PORT/ADDRESS. COM 1-4 OR ADDRESS	COM端口1-4或地址无效.
-INVALID/MISSING	无效/缺失
-INVISIBLE BLUE LIGHT POST	隐形蓝灯柱
-INVISIBLE GREEN LIGHT POST	隐形绿灯柱
-INVISIBLE LIGHT POST	隐形灯柱
-INVISIBLE ORANGE LIGHT POST	隐形橙色灯柱
-INVISIBLE PURPLE LIGHT POST	隐形紫色灯柱
-INVISIBLE RED LIGHT POST	隐形红灯柱
-INVISIBLE YELLOW LIGHT POST	隐形黄色灯柱
-INVULNERABILITY DEVICE	无敌装置
-ION CANNON	离子炮
-ION CANNON UPLINK	离子炮上行
-IPX (LAN)	IPX(局域网)
 IPX (Lan)	IPX(局域网)
-IPX NOT AVAILABLE	IPX不可用
-IPX OPTIONS	IPX 选项
 IPX Options	IPX 选项
 IPX not available	IPX不可用
-IRON CURTAIN	铁幕
-IRON FIST	铁拳
-IRQ ALREADY IN USE	IRQ已在使用中
 IRQ already in use	IRQ已在使用中
 IRQ:	中断号：
-IS SO PLEASED THAT THEY HAVE CONSENTED TO SEND	很高兴他们同意发送
 ISLAMIC REPUBLIC	伊斯兰共和国
 ISLAMIC SOCIALIST	伊斯兰社会主义
 ISOLATING OPERATIONAL	正在分离作战
@@ -1892,8 +1157,6 @@ Invisible Purple Light Post	隐形紫色灯柱
 Invisible Red Light Post	隐形红灯柱
 Invisible Yellow Light Post	隐形黄色灯柱
 Invulnerability Device	无敌装置
-Ion Cannon	离子炮
-Ion Cannon Uplink	离子炮上行
 Iron Curtain	铁幕
 Iron Fist	铁拳
 Island Plateau (Large 4 players)	岛屿高地（大，4 人）
@@ -1905,22 +1168,8 @@ Isle of Fury (Lg)	狂怒之岛（大）
 It came from RA! 2:  Rescue!	它来自红警！2：营救！
 It came from RA! 2: Rescue!	它来自红警！2：营救！
 It's safe to move now. Let's go.	现在可以安全行动了，我们走。
-JAKE MCNEIL	杰克·麦克尼尔
-JANUARY	一月
 JELGAVA	叶尔加瓦
-JOE	乔
-JOIN	加入
-JOIN BATTLE CLAN	加入BattleClan
-JOIN NETWORK GAME	加入联机游戏
-JOIN SERIAL GAME	加入串口游戏
-JOIN US!	加入我们!
-JOINING LOBBY	加入大厅
 JP	JP
-JUGGERNAUT	神像
-JULY	七月
-JUMPJET INFANTRY	喷气飞行兵
-JUNE	六月
-JUST DO IT!	放手一搏！
 Jake McNeil	杰克·麦克尼尔
 January	一月
 Jebediah Smith?	杰迪代亚·史密斯？
@@ -1938,22 +1187,10 @@ Jumpjet Infantry	喷气飞行兵
 June	六月
 Just Do It!	放手一搏！
 KAFIA-KINGI	卡菲亚金吉
-KAREN	凯伦
-KEEP THE BRIDGE INTACT.	保持桥梁完好。
-KEEP THE CHRONOSPHERE ON-LINE	让超时空传送仪保持工作状态
 KEETMANSHOOP	基特曼斯胡普
-KENNEL	犬舍
-KETTLER'S PLACE	凯特勒的位置
-KEYBOARD	键盘
 KHARTOUM	喀土穆
-KICK A USER FROM YOUR CHANNEL	把一个用户踢出你的频道
 KIEV	基辅
-KILL LIMIT	击杀限制
-KILL THE ENEMY SPY	杀死敌人的间谍
-KILLS	击杀
-KILLS:	击杀:
 KINSHASA	金沙萨
-KOSYGIN KILLED	科西金被杀
 KOULA-MOUTOU	库拉穆图
 Karen	凯伦
 Keep off the Grass (Sm)	勿踏草坪（小）
@@ -1976,8 +1213,6 @@ Kosygin has indicated that this is the sight of Stalin's main atomic weapons pla
 Kosygin has indicated that this is the site\rof Stalin's main atomic weapons plant.\rUse extreme care in approaching the\rSoviet base -- we don't know if any\ratomic bombs are armed yet. Take the\rfacility off-line and then destroy any\ratomic weapons that exist.	科西金透露这一地区是敌方最主要的\r核武器制造工厂，接近敌人的基地必须非常小\r心，因为还不知道敌人的核武器是否已经瞄准\r什么目标。切断敌人的能源供应，然后消灭敌\r人的核武器设施。
 Kosygin has indicated that this is the site of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed yet. Take the facility off-line and then destroy any atomic weapons that exist.	科西金透露这一地区是敌方最主要的\r核武器制造工厂，接近敌人的基地必须非常小\r心，因为还不知道敌人的核武器是否已经瞄准\r什么目标。切断敌人的能源供应，然后消灭敌\r人的核武器设施。
 Kosygin killed	科西金被杀
-LADDER RANK OF HOST	房主排名
-LADDER:	阶梯:
 LANDCOM 16 HQS.\rTOP SECRET.\rTO: FIELD COMMANDER A9\r\rCONGRATULATIONS. CAPTURING TECH\rCENTERS HAS REVEALED AN\rUNDERGROUND WEAPONS FACILITY.\rPLACE EXPLOSIVE CHARGES ON ALL\rGENERATORS. RESULTING EXPLOSIONS\rSHOULD DESTROY FACILITY.\rGET OUT BEFORE NERVE GAS IS USED.\r\rTRANSMISSION ENDS.	16号文件最高机密至：\rA9军团\r\r恭喜。占领敌人的技术中心后发现一个\r地下的武器设施。将炸弹放在所有的\r发电机旁，以炸毁整个设施。\r必须抓紧时间在敌人施放神经毒气前出来。
 LANDCOM 16 HQS.\rTOP SECRET.\rTO: FIELD COMMANDER A9\r\rINTELLIGENCE RECON SHOWS HEAVY\rSOVIET MOVEMENT IN YOUR AREA.\rNEARBY BRIDGES ARE KEY TO SOVIET\rADVANCEMENT. DESTROY ALL BRIDGES\rASAP. TANYA WILL ASSIST. KEEP HER\rALIVE AT ALL COSTS.\r\rCONFIRMATION CODE 1612.\r\rTRANSMISSION ENDS.	第16号文件\r最高机密\r至：A9军团\r\r具情报显示将有大量苏联部队在你防区运动。\r附近的桥梁是其前进的关键。尽快摧毁所有桥梁。\r谭雅来完成任务，保证他的生命。\r\r密码1612\r\r传输结束。
 LANDCOM 16 HQS.\rTOP SECRET.\rTO: FIELD COMMANDER A9\r\rINTERCEPTION OF SOVIET COMMUNIQUE\rINDICATES THEIR IRON CURTAIN\rRESEARCH WAS SET BACK BY\rESPIONAGE. EXCELLENT WORK,\rCOMMANDER!\r\rCOMMUNIQUE WAS TRACED BACK TO\rSECRET SOVIET BASE IN BORNHOLM.\rINVESTIGATE POSSIBLE CONNECTION\rWITH IRON CURTAIN RESEARCH.\rCAPTURE RADAR CENTER AND DESTROY\rSUB PRODUCTION CAPABILITY.\r\rCONFIRMATION CODE 1138.\r\rTRANSMISSION ENDS.	16号文件最高机密至：\rA9军团\r\r刚刚截获的情报表明敌军的“特种装甲生\r成器”研究正在进行，性能非常优秀！并\r且在BORNHOLM的敌军秘密基地同\r“铁幕”研究有密切联系。占\r领敌人的雷达中心,然后消灭敌人的陆上潜\r水艇制造工厂。\r\r密码1138，\r传输完毕　。
@@ -1991,63 +1226,18 @@ LANDCOM 16 HQS. TOP SECRET. TO: FIELD COMMANDER A9 INTERCEPTION OF SOVIET COMMUN
 LANDCOM 16 HQS.@TOP SECRET.@TO: FIELD COMMANDER A9@@CONGRATULATIONS. CAPTURING TECH CENTERS HAS REVEALED AN UNDERGROUND WEAPONS FACILITY. PLACE EXPLOSIVE CHARGES ON ALL GENERATORS. RESULTING EXPOSIONS SHOULD DESTROY FACILITY.@GET OUT BEFORE NERVE GAS IS USED.@@TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9@@恭喜你。占领科技中心后，我们发现了一座\n地下武器设施。在所有发电机上安放炸药，\n引发的爆炸应能摧毁整座设施。@在神经毒气\n释放前撤离。@@通讯结束。
 LANDCOM 16 HQS.@TOP SECRET.@TO: FIELD COMMANDER A9@@INTELLIGENCE RECON SHOWS HEAVY SOVIET MOVEMENT IN YOUR AREA. NEARBY BRIDGES ARE KEY TO SOVIET ADVANCEMENT. DESTROY ALL BRIDGES ASAP. TANYA WILL ASSIST. KEEP HER ALIVE AT ALL COSTS.@@CONFIRMATION CODE 1612.@@TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9。@@侦察显示你所在区域苏军调动频繁。\n附近桥梁是苏军推进的关键，立即摧毁所有\n桥梁。谭雅将协助你，必须不惜一切保证她的\n安全。@@确认代码1612。@@通讯结束。
 LANDCOM 16 HQS.@TOP SECRET.@TO: FIELD COMMANDER A9@@INTERCEPTION OF SOVIET COMMUNIQUE INDICATES THEIR IRON CURTAIN RESEARCH WAS SET BACK BY ESPIONAGE. EXCELLENT WORK, COMMANDER!@@COMMUNIQUE WAS TRACED BACK TO SECRET SOVIET BASE IN BORNHOLM. INVESTIGATE POSSIBLE CONNECTION WITH IRON CURTAIN RESEARCH. CAPTURE RADAR CENTER AND DESTROY SUB PRODUCTION CAPABILITY.@@CONFIRMATION CODE 1138.@@TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9。截获的苏军通讯表明，他们的铁幕研究因\n间谍活动受挫。干得漂亮，指挥官！\n通讯溯源至博恩霍尔姆的苏军秘密基地。\n调查其与铁幕研究的关联，占领雷达中心并\n摧毁潜艇生产能力。确认代码1138。\n通讯结束。
-LARGE	大
-LARGE MAP	大地图
-LASER	激光塔
-LASER FENCE POST	激光护栏
-LASER FENCE SECTION	激光围栏组
-LASER TURRETS! RUN FOR IT!	激光炮塔! 离它远点!
 LATVIA	拉脱维亚
 LAUGHABLE	不堪一击
-LAUNCHER DESTROYED.	已摧毁发射器.
 LEADERSHIP:	指挥：
-LEARY TRAVELLER INN	利瑞旅行者旅馆
-LEAVE	离开
 LIBREVILLE	利伯维尔
 LIBYA	利比亚
-LIFEFORMS	生命体
-LIGHT INFANTRY	轻步兵
-LIGHT POST	灯柱
-LIGHT TANK	轻型坦克
-LIGHT TOWER	灯塔
-LIGHTNER'S LUXURY SUITES	莱特纳豪华套房
-LIMPET DRONE	哨兵无人机
-LIMPET MINE	哨兵地雷
-LINE BUSY.	线路繁忙.
 LJUBLJANA	卢布尔雅那
-LOAD	加载
 LOAD GAME	加载游戏
-LOAD MAP	加载地图
-LOAD MISSION	加载任务
-LOADING	载入中
-LOBBY	大厅
-LOCAL INN & LODGING	当地旅馆&住宿
 LOCAL MILITIA	地方民兵
-LOCAL STORE	当地商店
-LOCATE & FREE THE HOSTAGES.	找到并解救人质。
 LOCATING COORDINATES	正在定位坐标
-LOCATION:	地区:
-LOCOMOTIVE	火车头
 LODJA	洛贾
-LOGGING OFF WESTWOOD ONLINE	注销Westwood网络
-LONG'S HOME	隆的家
-LONGBOW HELICOPTER	长弓直升机
-LOOKS LIKE TROUBLE	麻烦来了
-LOSSES	损失
 LOST:	损失：
-LOW	低
-LOW ACCESSIBILITY	低可访问性
-LOW BRIDGE	矮桥
-LOW BRIDGE END 1	矮桥桥端 1
-LOW BRIDGE END 2	矮桥桥端 2
-LOW BRIDGE END 3	矮桥桥端 3
-LOW BRIDGE END 4	矮桥桥端 4
-LOW POWER	电力不足
-LOW POWER.	电力不足。
-LOW POWER: AA-GUNS OFFLINE	电力不足：防空炮离线
-LOW POWER: TESLA COILS OFFLINE	电力不足：磁暴线圈离线
 LUANDA	罗安达
-LUDWIG'S HOUSE	路德维希家
 LUXOR	卢克索
 Ladder Rank of Host	房主排名
 Ladder:	阶梯:
@@ -2110,117 +1300,20 @@ Low Power.	电力不足。
 Low Power: AA-Guns offline	电力不足：防空炮离线
 Low Power: Tesla Coils offline	电力不足：磁暴线圈离线
 Ludwig's House	路德维希家
-M.A.D. TANK	疯狂坦克
 M.A.D. Tank	疯狂坦克
-MAIN MENU	主菜单
-MAMBO'S HUT	曼博小屋
-MAMMOTH MK.II	猛犸机甲
-MAMMOTH TANK	猛犸坦克
-MAMMOTH TANK TURRET	猛犸坦克炮塔
-MANY	许多
-MANY CITIES	许多城市
-MANY CLIFFS	许多悬崖
-MANY HILLS	许多山丘
 MAO	马奥
-MAP	地图
-MAP ERROR!	地图错误!
-MAP HEIGHT:	地图高度:
-MAP SELECTION	地图选择
-MAP WIDTH:	地图宽度:
-MAP:	地图:
 MAPUTO	马普托
-MARCH	三月
-MARCH TO DOOM	走向末日
-MARIA	玛丽亚
 MAURITANIA	毛里塔尼亚
-MAX	最大
-MAX PING TO HOST	到主机的最大Ping
-MAX PLAYERS	最大玩家数
-MAY	五月
-MAYOR: YES, YES. I WILL SEE TO IT THAT	市长: 是的, 是的. 我会注意的
-MCV AND GOOD LUCK.	基地车并祝你好运
-MCV NOT REDEPLOYABLE	MCV不可重新部署
 MCV Not Redeployable	MCV不可重新部署
 MCV and good luck.	基地车并祝你好运
-MECH MAN 2	机械人 2
-MECHANIC	机械师
-MECHANICAL MAN	机械人
-MED. TANK	中型坦克
-MEDIC	医生
-MEDIUM	中
-MEDIUM TANK	中型坦克
-MELTDOWN IMMINENT!	即将发生核熔毁！
-MENELIK'S HOUSE	孟尼利克家
-MESSAGE:	消息:
-METEORITE01	陨石01
-METEORITE02	陨石02
-MIELE MANOR	米勒的庄园
-MIG ATTACK PLANE	米格攻击机
 MILITARY	军政府
 MILITARY POWER:	军事力量：
 MILITARY RESISTANCE:	抵抗能力：
 MILITARY STRENGTH:	军事实力：
-MIN	最小
-MINE LAYER	布雷车
-MINIGUNNER	机枪兵
 MINSK	明斯克
-MISSILE LAUNCHER	导弹发射器
-MISSILE SILO	导弹发射井
-MISSILE SUB	导弹潜艇
-MISSION	任务
-MISSION ACCOMPLISHED	任务完成
-MISSION DESCRIPTION	任务说明
 MISSION EFFICIENCY	任务效率
-MISSION FAILED	任务失败
-MISSION FAILED.	任务失败了
-MISSION IS	任务正在
-MISSION IS LOADING. PLEASE	任务载入中，请稍候
-MISSION IS LOADING. PLEASE WAIT...	正在加载任务.请稍等...
-MISSION IS RESTARTING. PLEASE WAIT...	任务正在重启，请稍候…
-MISSION OBJECTIVE	任务目标
-MISSION SAVED	任务已保存
-MISSION SAVING - PLEASE WAIT...	任务保存中 - 请稍等...
 MISSION TIME LAPSE	任务用时
-MOBILE CONSTRUCTION VEHICLE	移动工程车
-MOBILE CONSTRUCTION YARD	机动建造厂
-MOBILE EM-PULSE	移动电磁脉冲
-MOBILE EM-PULSE (CHARGED)	移动电磁脉冲(已充能)
-MOBILE GAP GENERATOR	机动裂缝产生器
-MOBILE HQ	移动指挥部
-MOBILE REPAIR VEHICLE	移动维修车
-MOBILE SENSOR ARRAY	移动探测器
-MOBILE STEALTH GENERATOR	移动隐形产生器
-MOBILE WAR FACTORY	移动重工
-MODE	模式
-MODEM / SERIAL	调制解调器 / 串口
-MODEM INITIALIZATION	调制解调器初始化
-MODEM/SERIAL	调制解调器 / 串口
-MODERATE PRODUCTION SPEED.	限制生产速度。
-MONTAUK DESTROYED!	已摧毁蒙托克!
-MORNING	早晨
-MORTIMER	莫蒂默
-MOVE QUICKLY, BEFORE THEY SEE US.	在他们看到我们之前, 赶紧行动
-MOVE TO WAYPOINT A. SHOWN BY FLARE.	移动到A路点，信号弹已标示。
-MOVE TO WAYPOINT B. SHOWN BY FLARE.	移动到B路点，信号弹已标示。
-MOVE TO WAYPOINT C. SHOWN BY FLARE.	移动到C路点，信号弹已标示。
-MOVE TO WAYPOINT D. SHOWN BY FLARE.	移动到D路点，信号弹已标示。
-MOVIES	影片
 MOZAMBIQUE	莫桑比克
-MUBASA'S HUT	穆巴萨小屋
-MUD	泥泞
-MULTI ENGINEER	多位工程师
-MULTI-ENGINEERS	多位工程师
-MULTI-MISSILE	分体式导弹
-MULTIPLAY MAP	多人地图
-MULTIPLAYER GAME	多人游戏
-MULTIPLAYER MAP	多人游戏地图
-MUSIC	音乐
-MUSIC FACTORY	音乐工厂
-MUSIC VOLUME	音乐音量:
-MUSIC VOLUME:	音乐音量:
-MUTATED	突变的
-MUTATED VEINHOLE TREE	突变静脉树
-MY AI IS BETTER THAN YOUR	我的 AI 比你的强
 MZUZU	姆祖祖
 Mad Tank detonation imminent!	疯狂坦克即将引爆！
 Main Menu	主菜单
@@ -2319,68 +1412,18 @@ Music	音乐
 Music Factory	音乐工厂
 Music Volume	音乐音量:
 Music Volume:	音乐音量:
-Music volume:	音乐音量:
-Mutated	突变的
-Mutated Veinhole Tree	突变静脉树
 My AI is better than your	我的 AI 比你的强
 N'DJAMENA	恩贾梅纳
-NAME	名称
-NAME:	名称:
 NAMIBIA	纳米比亚
-NARROW MAP	缩小地图
 NATIONAL GUARD	国民卫队
 NATIONAL POWER	国家级力量
-NAVAL YARD	船坞
-NEGATIVE LIGHT POST	负光柱
-NEGATIVE RED LIGHT	负红光
 NEGLIGIBLE	可忽略
-NEST GASSED	巢穴已被毒气覆盖
 NET WORTH:	净资产：
-NETWORK	网络
-NETWORK CARD:	网卡:
-NETWORK GAME SETUP	联机游戏设置
 NEUTRAL:	中立：
-NEW	新建
-NEW ACCOUNT	新帐号
-NEW CAMPAIGN	新战役
-NEW CHAT	新聊天
-NEW GAME	新游戏
-NEW MISSIONS	新任务
-NEXT OBJECT	下一个对象
-NICKNAME:	昵称:
 NIGERIA	尼日利亚
-NIGHT	夜晚
-NIKOOMBA	尼昆巴
 NIS	尼什
-NO	否
-NO CARRIER.	无载波.
-NO DIAL TONE. ENSURE YOUR	无拨号音，请检查
-NO ESCAPE FROM ARCHER'S ASYLUM!	无法逃离阿彻的疯人院!
-NO FILES AVAILABLE	没有可用文件
-NO GOODIE CRATES	没有物资板条箱
-NO MERCY	毫不留情
-NO PREVIEW AVAILABLE.	没有可用的预览.
-NO REGISTERED MODEM	未注册调制解调器
-NO SAVED GAMES AVAILABLE.	没有可用存档。
-NO SOUND CARD DETECTED	没有检测到声卡
-NO STARTING BASES	无起始基地
-NONE	无
-NORMAL	正常
-NORMAL ENGINEERS	普通工程师
 NORTH BY NORTHWEST (4-8)	西北偏北（4-8）
-NORTH LABS	北实验室
-NOT A NULL MODEM CABLE	不是空调制解调器线缆
-NOT ENOUGH AVAILABLE POWER	电力不足
-NOTHING TO JOIN!	没什么可加入!
 NOUAKCHOTT	努瓦克肖特
-NOVEMBER	十一月
-NUCLEAR STRIKE	核打击
-NULL MODEM	调制解调器
-NUMBER INVALID.	号码无效.
-NUMBER:	数量:
-NUMEROUS CITIES	许多城市
-NUMEROUS CLIFFS	大量悬崖
-NUMEROUS HILLS	许多山丘
 Name	名称
 Name:	名称:
 Narrow Map	缩小地图
@@ -2446,98 +1489,11 @@ Number:	数量:
 Numerous Cities	许多城市
 Numerous Cliffs	大量悬崖
 Numerous Hills	许多山丘
-O.K.! YOU'RE CLEAR TO ENTER.	好的! 你可以进去了
 O.K.! You're clear to enter.	好的! 你可以进去了
-OBJECTIVE 1 COMPLETE	目标一完成
-OBJECTIVE 1 COMPLETE.	目标一完成
-OBJECTIVE 1: DESTROY ALL THE CHEMICAL TANKS.	目标一: 摧毁所有的化学储罐
-OBJECTIVE 1: DESTROY THE SUPPLY BASE.	目标一: 摧毁补给基地
-OBJECTIVE 1: ESTABLISH A BASE.	目标一: 建立基地
-OBJECTIVE 1: FIND AND RESCUE OXANNA.	目标一: 找到并营救奥克斯安娜
-OBJECTIVE 1: LOCATE AND SECURE THE CRASH SITE.	目标一: 定位并保护坠机现场
-OBJECTIVE 1: LOCATE THE TOXIN TRUCKS.	目标一: 找到毒素卡车
-OBJECTIVE 2 COMPLETE	任务2完成
-OBJECTIVE 2 COMPLETE.	目标二完成
-OBJECTIVE 2: CAPTURE VEGA'S PYRAMID.	目标二: 占领维加的金字塔
-OBJECTIVE 2: COMMANDEER A TRANSPORT TO ESCAPE.	目标二: 抢占一辆运输车以逃离
-OBJECTIVE 2: DESTROY HASSAN'S ELITE GUARD BASE.	目标二: 摧毁哈桑的精英卫队基地
-OBJECTIVE 2: EVACUATE THE CHAMELEON SPY.	目标二: 撤离变色龙间谍
-OBJECTIVE 2: RETRIEVE THE CARGO FROM THE TRAIN.	目标二: 从火车上取回货物
-OBJECTIVE 3 COMPLETE	目标三完成
-OBJECTIVE 4: DESTROY THE RESEARCH FACILITY.	目标四: 摧毁研究设施
-OBJECTIVE FAILED.  STAVROS HAS ESCAPED.	任务失败，斯塔夫罗斯已经逃脱。
-OBJECTIVE FAILED. STAVROS HAS ESCAPED.	任务失败，斯塔夫罗斯已经逃脱。
-OBJECTIVE FOUR: DESTROY THE RESEARCH FACILITY.	目标四: 摧毁研究设施
-OBJECTIVE ONE COMPLETE.	目标一完成
-OBJECTIVE ONE: DESTROY ALL THE CHEMICAL TANKS.	目标一: 摧毁所有毒素罐
-OBJECTIVE ONE: DESTROY THE SUPPLY BASE.	目标一: 摧毁补给基地
-OBJECTIVE ONE: ESTABLISH A BASE.	目标一: 建立基地
-OBJECTIVE ONE: FIND AND RESCUE OXANNA.	目标一: 找到并营救奥克斯安娜
-OBJECTIVE ONE: LOCATE AND SECURE THE CRASH SITE.	目标一: 找到并保护坠机现场
-OBJECTIVE ONE: LOCATE THE TOXIN TRUCKS.	目标一: 找到运送毒素的卡车
-OBJECTIVE REACHED: CIVILIANS EVACUATED.	目标达成: 撤离平民
-OBJECTIVE REACHED: SITE SECURE	目标达成: 清除发射台
-OBJECTIVE REACHED: TECHNOLOGY CENTER CAPTURED.	目标达成: 占领技术中心
-OBJECTIVE TWO COMPLETE.	目标二已完成
-OBJECTIVE TWO: CAPTURE VEGA'S PYRAMID.	目标二: 占领维加的金字塔
-OBJECTIVE TWO: COMMANDEER A TRANSPORT TO ESCAPE.	目标二: 征用运输工具撤离
-OBJECTIVE TWO: EVACUATE THE CHAMELEON SPY.	目标二: 撤离变色龙间谍
-OBSERVATION TOWER	观测塔
-OBSOLETE SAVED GAME.	存档版本过旧。
-OCTOBER	十月
 OF NEXT MISSION	下一任务
-OFF	关
-OFFICE BUILDING	办公楼
-OFFICIAL	官方
-OFFICIAL CHAT CHANNELS	官方聊天频道
-OIL PUMP	抽油机
-OIL TANKER	油罐车
 OK	确定
-OLD ADVANCED POWER PLANT	老式发电厂
-OLD CONSTRUCTION YARD	老式建造厂
-OLD REFINERY	老式采矿厂
-OLD SILOS	老式储存仓
-OLD TEMPLE	老式神殿
-OLD WEAPONS FACTORY	老式武器工厂
-ON	开
-ON HOLD	等待
-ON THE PROWL	潜伏狩猎
-ONE LAUNCHER REMAINING.	还剩一个发射器
-ONLY 11 MILES TO ZYDEKO'S CAFE!	只有11英里到Zydeko的咖啡馆!
-ONLY ONE PLAYER?	只有一个玩家?
-ONLY THE HOST CAN MODIFY THIS OPTION.	只有房主可以修改此选项.
-OOPS!	哦欧!
-OPERATIONS IN THIS SECTOR AND IS CAPTURING	该领域的业务正在被占领
-OPPONENT	对手:
-OPPONENT:	对手:
-OPTIONS	选项
-OPTIONS MENU	选项菜单
-ORANGE	橙色
-ORANGE LIGHT POST	橙色灯柱
-ORCA	奥卡战机
-ORCA BOMBER	奥卡轰炸机
-ORCA FIGHTER	奥卡战斗机
-ORCA TRANSPORT	奥卡运输机
-ORDER INFO	订购信息
-ORE	矿石
-ORE GROWS QUICKLY.	矿石快速再生。
-ORE HARVESTED BY	矿石采集方
-ORE MINE	矿场
-ORE REFINERY	矿石精炼厂
-ORE REGENERATES	矿石再生
-ORE SILO	矿石筒仓
-ORE TRUCK	采矿车
-ORE:	矿石：
 OSTRAVA	俄斯特拉发
-OTHER GAME CHANNELS	其他游戏频道
-OTHER PLAYER HAS LEFT THE	其他玩家已离开
-OTHER PLAYER HAS LEFT THE GAME.	其他玩家已离开游戏。
-OTHER SYSTEM NOT	对方系统未
-OTHER SYSTEM NOT RESPONDING!	其他系统没有响应!
 OUM HADJER	乌姆哈杰尔
-OVERWRITE EXISTING SAVE GAME?	覆盖已保存的游戏?
-OXANNA	奥克斯安娜
-OXANNA LOCATED.	已找到奥克斯安娜
 Objective %d Complete	任务 %d 完成
 Objective 1 Complete	目标一完成
 Objective 1 complete.	目标一完成
@@ -2673,116 +1629,16 @@ Our spy has informed us of a new technology the Allied forces are developing. St
 Overwrite existing save game?	覆盖已保存的游戏?
 Oxanna	奥克斯安娜
 Oxanna located.	已找到奥克斯安娜
-PABLO'S WICKED PUB	巴勃罗酒馆
-PACKET RECEIVED TOO LATE!	收到数据包太晚了!
-PAGE	页
-PAGE SIDEBAR SELECTION LIST DOWNWARD.	侧边栏选择列表向下.
-PAGE SIDEBAR SELECTION LIST UPWARD.	侧边栏选择列表向上.
-PAGE SIDEBAR STRUCTURE SELECTION LIST DOWNWARD.	页面侧边栏建筑列表向下.
-PAGE SIDEBAR STRUCTURE SELECTION LIST UPWARD.	页面侧边栏建筑列表向上.
-PAGE SIDEBAR UNIT SELECTION LIST DOWNWARD.	页面侧边栏单位列表向下.
-PAGE SIDEBAR UNIT SELECTION LIST UPWARD.	页面侧边栏单位列表向上.
-PALETTE	调色板
-PANNULLO HACIENDA	潘努洛财政部
-PANNULLO'S HACIENDA ES BUENO	潘努洛的财政状况很好
-PANULLO HACIENDA	潘努洛的庄园
-PARABOMBS	伞投炸弹
-PARACHUTE SABOTEUR	空降破坏者
-PARATROOPERS	伞兵
-PARENT'S EMAIL ADDRESS:	家长的电子邮件地址:
 PARL. DEMOCRACY	议会民主制
 PARL. REPUBLIC	议会共和制
 PARNU	派尔努
-PASSENGER CAR	乘客车厢
-PASSWORD:	密码:
-PATCH	地表补丁
-PAUSE	暂停
-PAVEMENT	强化地面
 PEACE THROUGH POWER!	以力量实现和平!
-PERIMETER SECURE. DEACTIVATING ALARM.	周边安全.关闭警报
-PERSON TO FIND OR PAGE:	要查找或分页的人:
-PHASE TRANSPORT	相位运输车
-PHIL	菲尔
-PHILIDELPHIA IN RANGE.	空间站已在射程内
-PHONE LIST	电话列表
-PHONE LISTING	电话簿
-PHONE NUMBER:	电话号码
-PHONEBOOK ENTRY	电话簿条目
-PICKUP TRUCK	皮卡
-PILLBOX	碉堡
-PINK	粉色
-PLANE PASSED BY RECENTLY!	最近有一架飞机飞过！
-PLANS STOLEN... ERASING ALL DATA.	图纸被偷……正在删除所有数据。
-PLAY	播放
-PLAY MUSIC	播放音乐
-PLAYER	玩家
-PLAYER 1	玩家 1
-PLAYER 2	玩家 2
-PLAYER 3	玩家 3
-PLAYER 4	玩家 4
-PLAYER 5	玩家 5
-PLAYER 6	玩家 6
-PLAYER 7	玩家 7
-PLAYER 8	玩家 8
-PLAYER TOURNAMENT WEBPAGE	玩家锦标赛网页
-PLAYERS	玩家
-PLAYERS:	玩家:
-PLEASE CHOOSE MAP	请选择地图
-PLEASE ENTER A MESSAGE TO SEND	请输入要发送的消息
-PLEASE INSERT A COMMAND &	请插入《命令与征服》
-PLEASE INSERT THE COVERT	请插入《隐秘行动》
-PLEASE SELECT 'SETTINGS' TO	请选择「设置」以
-PLEASE SET THE DIFFICULTY LEVEL.	请设置游戏难度.
-PLEASE STAND BY...	请稍候...
-PLEASE WAIT	请稍候
 POINT OF CONFLICT:	冲突地点：
-POINTS	点
-POISON ALLIED WATER SUPPLY.	在盟军水源中投毒。
 POLAND	波兰
-POOR	贫瘠
 POPULATION:	人口：
-PORT-A-SHACK	小板房
-PORT-A-SHACK DELUXE	豪华的小板房
-PORT:	端口:
 PORTO-NOVO	波多诺伏
-POTATO FIELD	马铃薯地
-POWER	电力
-POWER FAILURE... BACKUP POWER IN 5 MIN.	电力故障……备用电力5分钟后接通。
-POWER MODE	电源模式
-POWER OUTPUT	电力输出
-POWER OUTPUT (LOW)	电力输出（低）
-POWER OVERLOAD IN PROGRESS...	电力过载...
-POWER PLANT	发电厂
-POWER TURBINE	动力涡轮机
 PRAGUE	布拉格
-PREPARE FOR BATTLE	准备战斗
-PREPARE TO DIE!	准备受死吧！
 PRES. PARL. REPUBLIC	总统议会共和制
-PRESS ESC TO CANCEL.	按 ESC 取消。
-PRESS NEW SHORTCUT KEY:	按下新的快捷键:
-PRESTOR JOHN'S HOUSE	祭司王约翰家
-PREVIEW	预览
-PREVIEW MAP	预览地图
-PREVIOUS OBJECT	上一个对象
-PRI.	主.
-PRIEST	牧师
-PRIEST: BLESSED ARE THE BEASTS!	牧师: 野兽们有福了!
-PRIEST: PRAISE THIS PLANT!	牧师: 赞美这棵植物!
-PRIEST: STOP! THIEF!	牧师: 站住! 小偷!
-PRIMARY	主要
-PRISON	监狱
-PRISONERS FREED.	战俘已获救。
-PROCEEDING WITH AUDIO DISABLED.	关闭音频继续.
-PROF. EINSTEIN	爱因斯坦教授
-PROGRAMMED. DESTROY HIM AND ALL ALLIES!	编程。消灭他和所有盟军！
-PROGRESS1	进度1
-PROTECT COMMAND CENTER AT ALL COSTS!!!	不惜一切代价保护指挥中心！！！
-PULL OVER FOR INSPECTION!	靠边接受检查!
-PULSE DIAL	脉冲拨号
-PULSE DIALING	脉冲拨号
-PURPLE	紫色
-PURPLE LIGHT POST	紫色灯柱
-PYRAMID	金字塔
 Pablo's Wicked Pub	巴勃罗酒馆
 Packet received too late!	收到数据包太晚了!
 Page	页
@@ -2912,109 +1768,15 @@ Pulse Dialing	脉冲拨号
 Purple	紫色
 Purple Light Post	紫色灯柱
 Pyramid	金字塔
-QUIT	退出
 Quit	退出
-RADAR	雷达
-RADAR DOME	雷达站
-RADAR DOME WAS DESTROYED	雷达站被摧毁
-RADAR JAMMER	雷达干扰器
-RADAR RELAY	雷达站
-RADAR TOGGLE	雷达开关
-RADE'S ROADHOUSE	雷德的路边酒店
-RADIO	电台
-RADIO 2	电台 2
-RAILGUN TROOPER	电磁炮部队
-RAILROAD BRIDGE 1	铁路桥1
-RAILROAD BRIDGE 2	铁路桥2
-RAIN IN THE NIGHT	夜雨
-RANDOM	随机
-RANDOM MAP	随机地图
-RANGER	游骑兵
-RANK	排名
-RE-DEPLOYABLE MCV	可重新部署MCV
-RE-ENTER PASSWORD:	重新输入密码:
-RE-PROGRAM ALL GENERATOR COMPUTERS	改变动力系统计算机的程序
-REACHING OUT	伸出援手
 READING IMAGE DATA	正在读取图像数据
-READY	就绪
 REASONABLE	尚可
-RECEIVING SCENARIO FROM HOST.	从主机接收场景.
-RECON	侦察
-RECON BIKE	侦察摩托
-RECONNECTION ERROR!	重连错误!
-RECREATIONAL VEHICLE	休闲车
-RED	红色
-RED ALERT IS UNABLE TO DETECT YOUR CD ROM DRIVE.	《红色警戒》无法检测到光驱。
-RED ALERT! CIVILIAN HEAVY WEAPONRY	红色警报！发现平民重武器，
-RED LIGHT POST	红色灯柱
-REDEPLOYABLE MCV	可重新部署MCV
-REDIRECTING BADGER BOMBERS.	獾式轰炸机正在改变航向。
-REFINERIES, AND SILOS.	炼油厂和筒仓
 REFINERIES, and SILOS.	炼油厂和筒仓
-REFRESH CHANNEL LIST	刷新频道列表
-REFRESH CHANNELS	刷新频道
-REGISTER	注册
-REGULATOR STATION	调节站
-REINFORCEMENTS ARRIVE IN 10 MINUTES.	增援部队将在10分钟后到达。
-REINFORCEMENTS ARRIVE IN 30 MINUTES	增援部队将在30分钟后到达
-REINFORCEMENTS ARRIVING TO THE NORTHEAST	增援部队正从东北方向赶来
-REINFORCEMENTS ARRIVING TO THE NORTHWEST	增援部队正从西北方向赶来
-REINFORCEMENTS.	增援部队。
-REJECT	拒绝
-REJOICE IN THE GLORY OF OUR SAVIOR...	为我们救世主的荣耀欢舞吧...
-RELAY STATION	中继站
-RELEASE	释放
-RELOCATION CENTER	搬迁中心
-REPAIR	维修
-REPAIR BAY	维修坪
-REPAIR MODE	修复模式
-REPAIR STRUCTURE	维修建筑
-REPAIRING	维修中
-REPEAT	重复
 REPUBLIC	共和制
-REQUEST DENIED.	请求被拒绝.
-REQUESTING CHANNEL LIST	请求频道列表
-REQUESTING NEW LOGIN...	正在请求新登录...
-RESCUE THE SCIENTISTS.	营救科学家。
-RESEARCH FACILITY	研究设施
-RESET ALL	全部重置
-RESET VALUES	重置数值
-RESIGN GAME	认输
-RESOLUTION MODES	分辨率模式
 RESPECTABLE	可观
-RESTART	重新开始
-RESTATE	重申
-RESTATE BRIEFING	重述简报
-RESTORE FULL POWER	恢复完整的能量供给
-RESUME	继续
-RESUME GAME	继续游戏
-RESUME MISSION	恢复任务
-RETRIEVAL FAILED! VOLKOV HAS BEEN RE-	回收失败！沃尔科夫已被重新
-RETURN TO GAME	返回游戏
-RICKTOR'S HOUSE	里克托家
-RIDE OF THE VALKYRIES	女武神的骑行
-RIFLE INFANTRY	步枪兵
 RIGA	里加
-RIKITIKITEMBO'S HUT	里基提基坦博小屋
-RIOT INFANTRY	防暴队
-RIOT LEADER	暴乱头目
-RIOT LEADER NEUTRALIZED.	暴乱领导人被制服
-RIVER	河流
-ROAD	道路
-ROAD BIB	道路边缘
-ROARKE'S HUT	罗克小屋
-ROCK	岩石
-ROCKET INFANTRY	火箭兵
-ROCKET LAUNCHER	火箭发射车
-ROCKET SOLDIER	火箭兵
-ROLL OUT	出动
 ROMANIA	罗马尼亚
-RPG UPGRADE	榴弹
 RPG Upgrade	榴弹
-RUN FOR IT!	快跑！
-RUN FOR YOUR LIFE	逃命
-RUN SETUP PROGRAM FIRST.	请先运行 SETUP 程序。
-RUSSIA	苏联
 Radar	雷达
 Radar Dome	雷达站
 Radar Dome was destroyed	雷达站被摧毁
@@ -3132,228 +1894,24 @@ Run SETUP program first.	请先运行 SETUP 程序。
 Run for Your Life	逃命
 Run for it!	快跑！
 Russia	苏联
-S.S.M. LAUNCHER	地对地导弹发射器
 S.S.M. Launcher	地对地导弹发射器
-SABOTEUR	破坏者
-SALA'S HOUSE	萨拉家
 SALZBURG	萨尔茨堡
-SAM	萨姆飞弹
-SAM SITE	萨姆导弹阵地
 SAM Site	萨姆导弹阵地
-SAM UPGRADE	防空导弹
 SAM Upgrade	防空导弹
-SANCTITY OF OUR HOLY GROUND?	我们圣地的神圣性?
-SANDBAG WALL	沙袋墙
-SANDBAGS	沙袋
-SANDBERG AND SON'S	桑德伯格父子公司
 SARAJEVO	萨拉热窝
-SARIN FACILITY DESTROYED	沙林毒气设施被摧毁
-SAVE	保存
-SAVE GAME	保存游戏
-SAVE GAME OPTIONS ARE NOT	存档选项不可用
-SAVE GAME...	保存游戏
-SAVE MAP	保存地图
-SAVE MISSION	保存任务
-SCARCE	稀缺
-SCARCE WATER	稀缺的水
-SCATTER	分散
-SCATTER SELECTED OBJECT(S).	分散选定对象.
-SCENARIO OPTIONS	任务选项
-SCENARIO:	场景:
-SCENARIOS	任务场景
-SCENARIOS DON'T MATCH.	场景不匹配
-SCENES	场景
-SCHOOL BUS	校车
-SCIENTIST	科学家
-SCORCH MARK	焦痕
-SCORE	得分
-SCORE THEME	结算主题曲
-SCOUT	侦察兵
-SCRAP METAL DEBRIS	废金属碎片
-SCREEN CAPTURE	截屏
-SCRIN SHIP	思金飞船
-SCROLL COASTING	惯性滚动
-SCROLL EAST	向东滚动
-SCROLL NORTH	向北滚动
-SCROLL RATE	滚动速率
-SCROLL RATE:	滚动速率:
-SCROLL SIDEBAR SELECTION LIST DOWNWARD.	向下滚动侧边栏列表.
-SCROLL SIDEBAR STRUCTURE SELECTION LIST UPWARD.	向上滚动侧边栏建筑列表.
-SCROLL SIDEBAR UNIT SELECTION LIST DOWNWARD.	向下滚动侧边栏单位列表.
-SCROLL SIDEBAR UNIT SELECTION LIST UPWARD.	向上滚动侧边栏单元列表.
-SCROLL SOUTH	向北滚动
-SCROLL TACTICAL MAP TO THE EAST.	向东滚动战术地图.
-SCROLL TACTICAL MAP TO THE NORTH.	向北滚动战术地图.
-SCROLL TACTICAL MAP TO THE SOUTH.	向南滚动战术地图.
-SCROLL TACTICAL MAP TO THE WEST.	向西滚动战术地图.
-SCROLL WEST	向西滚动
-SCROLLS SIDEBAR SELECTION LIST UPWARD.	向上滚动侧边栏选择列表.
 SCROOGE!	小气鬼!
-SEARCH	搜索:
-SEARCH:	搜索:
 SEARCHING...	正在搜索...
-SECOND LAUNCHER DEPLOYED.	第二个发射器已部署
-SECOND OBJECTIVE: REPAIR THE ARRAY.	目标二: 修复阵列
-SECOND OBJECTIVE: RESCUE THE CIVILIANS.	目标二: 营救平民
-SECONDARY	副武器
-SECONDARY CHECK OF COMBAT ZONE...	作战区域二次检查...
-SECURE THE MIDDLE ISLAND	占领中间的那个小岛
-SEEKER CONTROL	猎人导引头
-SELECT	选择
-SELECT A TARGET	选择目标
-SELECT ALL OWNED OBJECTS IN THE CURRENT VIEW.	选择当前视图中所有拥有的对象.
-SELECT CAMPAIGN:	选择战役:
-SELECT GAME TYPE	选择游戏类型
-SELECT MULTIPLAYER GAME	选择多人游戏
-SELECT MULTIPLAYER MAP	选择多人游戏地图
-SELECT OBJECT	选择物件
-SELECT SAME TYPE	选择相同类型
-SELECT SERIAL GAME	选择串口游戏
 SELECT TERRITORY	选择领土
-SELECT THE NEXT OBJECT.	选择下一个对象.
-SELECT THE PREVIOUS OBJECT.	选择上一个对象.
 SELECT TRANSMISSION	选择通讯
-SELECT VIEW	选择视图
-SELECTED GAME DETAILS	选定游戏详情
-SELECTION	选择
-SELF DESTRUCT SEQUENCE ACTIVATED!	自毁程序已启动！
-SELL	出售
-SELL MODE	出售模式
-SELL STRUCTURE	出售建筑
-SELLING	出售中
-SEND MESSAGE	发送消息
-SENDING GO ACKNOWLEGEMENT - PLEASE WAIT...	正在发送GO确认 - 请稍候...
-SENDING GO REQUEST - PLEASE WAIT...	发送GO请求 - 请等待...
-SENDING SCENARIO TO REMOTE PLAYERS.	向远程玩家发送场景.
-SEPTEMBER	九月
-SERIAL SETTINGS	串口设置
-SERVER:	服务器:
-SERVICE DEPOT	维修坪
-SET BOOKMARK 1	设置书签 1
-SET BOOKMARK 2	设置书签 2
-SET BOOKMARK 3	设置书签 3
-SET BOOKMARK 4	设置书签 4
-SET LOCATION	设置位置
-SET VIEW BOOKMARK MAP POSITION 1.	设置视图书签地图位置 1.
-SET VIEW BOOKMARK MAP POSITION 2.	设置视图书签地图位置 2.
-SET VIEW BOOKMARK MAP POSITION 3.	设置视图书签地图位置3 .
-SET VIEW BOOKMARK MAP POSITION 4.	设置视图书签地图位置 4.
-SETTINGS	设置
-SETTINGS:	设置:
-SHELLY	雪莉
 SHKODER	斯库台
-SHOCK TROOPER	磁暴步兵
-SHORE	海岸
-SHORT & WIDE MAP	短宽地图
-SHORT GAME	快速游戏
-SHORT MAP	短地图
-SHOW ALL	全部显示
-SHOW ALL GAMES IN MY LOBBY	在我的大厅展示所有游戏
-SHOW TRUE OBJECT NAMES.	显示真实物件名称。
-SHROUD REGROWS	迷雾重新覆盖
-SHROUD:	战争迷雾：
-SHUFFLE	随机
-SIDE:	阵营:
-SIDEBAR	侧边栏
-SIDEBAR DOWN	侧边栏向下
-SIDEBAR PAGEDOWN	侧边栏向下翻页
-SIDEBAR PAGEUP	侧边栏向上翻页
-SIDEBAR TEXT	侧边栏文本
-SIDEBAR UP	侧边栏向上
-SIGNAL FOR REINFORCEMENTS	发出增援信号
-SIGNAL FOR REINFORCEMENTS!	发出增援信号！
-SIGNING OFF - PLEASE WAIT...	结束广播 - 请稍候...
-SKIRMISH	遭遇战
-SKY BLUE	天蓝色
-SLAVICK	斯拉维克
-SLIDER1	滑块1
-SLIDER2	滑块2
-SLIDER3	滑块3
-SLIDER4	滑块4
-SLIDER5	滑块5
-SLIDER6	滑块6
-SLOPE	斜坡
 SLOVAKIA	斯洛伐克
 SLOVENIA	斯洛文尼亚
-SLOW	慢
-SLOWER	更慢
-SLOWEST	最慢
-SMALL	小
-SMALL MAP	小地图
-SMASH	粉碎
-SNAKE	蛇
-SNIPER	狙击手
-SO YURI, WHAT DID THEY WANT NOW? MORE	尤里，他们这次要什么？还要
-SOCKET NUMBER MUST BE BETWEEN 0 AND 16383	套接字号码必须介于0和16383之间
-SOCKET NUMBER:	Socket 号码:
 SOFIA	索非亚
-SOLAR PANEL	太阳能电池板
-SONAR PULSE	声呐脉冲
-SORRY, THAT PLAYER OR RANK IS NOT IN THE LADDER.	对不起, 那个玩家或级别不在天梯上.
-SOUND	声音
-SOUND CONTROLS	音效设置
-SOUND OPTIONS	声音选项
-SOUND THE ALARM! SLAVIK'S FORCES ARE HERE!	拉响警报! 斯拉维克的军队来了!
-SOUND VOLUME	音量:
-SOUND VOLUME:	音量:
 SOUTH AFRICA	南非
-SOUTH LABS	南实验室
-SOVIET	苏联
-SOVIET FORCES APPROACHING.	苏军部队正在逼近。
-SOVIET STRUCTURES DETECTED. DESTROY	建筑。摧毁该基地及所有
-SOVIET TECH CENTER	苏联科技中心
-SPAIN	西班牙
-SPARSE	稀疏
-SPARSE VEGETATION	稀疏的植被
-SPECIAL 1	特殊 1
-SPECIAL 2	特殊 2
-SPECIAL OBJECTIVE COMPLETE.	特殊目标完成
-SPECIAL OPTIONS	特殊选项
-SPEED	速度
-SPY	间谍
-SPY ESCAPED	间谍逃走了
-SPY INFO	间谍消息
-SPY KILLED	间谍被击毙
-SPY PLANE	侦察机
-SQUAD	分组
-SQUISH MARK	压痕
-STAND FORWARD AND BE RECOGNIZED!	站过来, 接受身份识别!
-STANDARD	标准
-START NEW GAME	开始新游戏
-STARTING BASES	起始基地
-STARTING CREDITS	初始资金
-STARTING CREDITS:	初始资金：
 STATE MILITIA	国家民兵
-STAVROS WAS KILLED	斯塔夫罗斯被杀
-STEALTH GENERATOR	隐形产生器
-STEALTH TANK	隐形坦克
-STEEL CRATE	钢制箱
-STEGASAURUS	剑龙
-STEVE	史蒂夫
-STOP	停止
-STOP HIM! RELEASE THE DOGS!	拦住他！把军犬放出去！
-STOP IN AT HEWITT'S HAIR SALON	在休伊特的美发沙龙稍作停留
-STOP OBJECT	停止对象
 STOP THAT TRAIN!	停下那列火车!
-STOP THE SELECTED OBJECT(S).	停止所选对象.
 STOP THEM!	拦住他们！
-STORE LOGIN	登录店铺
-STORM ABATES.	暴风雨减弱了
-STRETCH MOVIES TO FIT RESOLUTION	拉伸电影以适应分辨率
-STRUCTURE LIST DOWN	建筑列表向下
-STRUCTURE LIST PAGEDOWN	建筑列表向下翻页
-STRUCTURE LIST PAGEUP	建筑列表向上翻页
-STRUCTURE LIST UP	建筑列表向上
-STRUCTURES	建筑
-SUB PEN	潜艇基地
-SUBMARINE	潜艇
-SUBTERRANEAN APC	钻地运兵车
-SUBTERRANEAN DWELLING	地下住宅
 SUDAN	苏丹
-SUPPLIES FOUND.	已找到补给
-SUPPLY TRUCK	补给卡车
-SURPRISE ME	随机生成
-SURRENDER	投降
 Saboteur	破坏者
 Sala's House	萨拉家
 Sam	萨姆飞弹
@@ -3392,7 +1950,6 @@ Score: %d	得分：%d
 Scout	侦察兵
 Scrap Metal Debris	废金属碎片
 Screen Capture	截屏
-Scrin Ship	思金飞船
 Scroll Coasting	惯性滚动
 Scroll East	向东滚动
 Scroll North	向北滚动
@@ -3533,7 +2090,6 @@ Sound Options	声音选项
 Sound Volume	音量:
 Sound Volume:	音量:
 Sound the Alarm! Slavik's Forces are here!	拉响警报! 斯拉维克的军队来了!
-Sound volume:	音量:
 South Labs	南实验室
 Soviet	苏联
 Soviet Tech Center	苏联科技中心
@@ -3611,8 +2167,6 @@ Structure List up	建筑列表向上
 Structures	建筑
 Sub Pen	潜艇基地
 Submarine	潜艇
-Subterranean APC	钻地运兵车
-Subterranean Dwelling	地下住宅
 Super Bridgehead (Mega 8 players)	超级桥头堡（超大，8 人）
 Super Mekong (Mega 8 players)	超级湄公河（超大，8 人）
 Super Ore Garden (Mega 8 players)	超级矿石园（超大，8 人）
@@ -3622,145 +2176,22 @@ Supply Truck	补给卡车
 Surface to Air Missile launcher	地对空导弹发射架
 Surprise Me	随机生成
 Surrender	投降
-T.V. STATION	电视塔
 T.V. Station	电视塔
-TACITUS HAS BEEN ACQUIRED.	已被获取塔西佗
-TACTICX GAMES ROCK!	战术X游戏摇滚!
-TAIGA	针叶林
-TAKE 'EM OUT	干掉他们
-TALL & NARROW MAP	高窄地图
-TALL'S RESIDENCE	塔尔的住宅
 TALLINN	塔林
-TANYA	谭雅
-TANYA WAS KILLED	谭雅被杀了
 TANZANIA	坦桑尼亚
-TARGET LINES	目标线
-TARGETING FLASH VISIBLE TO	瞄准闪光对…可见
-TEAM	队伍
-TEAM MEMBERS	队伍成员
-TECH CENTER WAS DESTROYED	技术中心被摧毁
-TECH LEVEL	科技等级
-TECH LEVEL:	科技等级:
-TECHNICIAN	技术员
-TECHNICIAN LABORATORY	技术员实验室
-TECHNOLOGY CENTER	科技中心
-TEMP HOUSING	临时住房
-TEMPERATE	温和的
-TERMINATE	终结
-TESLA COIL	磁暴线圈
-TESLA TANK	磁暴坦克
-TEXT TO SEND:	要发送的文本:
-THANK YOU FOR PLAYING	感谢游玩
-THANKS FOR THE HELP!	谢谢你的帮助!
-THAT CHANNEL IS FULL	那个频道已经满了
-THAT GAME CHANNEL HAS CLOSED	那个游戏频道已经关闭了
-THAT LOGIN IS ALREADY BEING USED.	该登录已被使用.
-THAT LOGIN OR PASSWORD WAS INCORRECT.	该登录名或密码不正确.
-THE BARN	谷仓
-THE BASE AND ALL ENEMY UNITS!	敌方部队！
-THE CHURCH WAS DESTROYED.	教堂被摧毁。
-THE HOST HAS SELECTED	主机已选择
-THE JUGGERNAUT. DO NOT WASTE IT.	神像.不要浪费它
-THE ORDERS WERE CLEAR COMMANDER - NO DEATHS!	命令很明确, 指挥官——没有死亡!
-THE OTHER SYSTEM HUNG UP.	对方系统已挂断。
-THE OTHER SYSTEM IS NOT RESPONDING.	对方系统无响应。
-THE PHILADELPHIA HAS BEEN DESTROYED!	费城空间站被摧毁了!
-THE PHILIDELPHIA HAS LEFT ICBM RANGE.	费城空间站已脱离洲际弹道导弹的射程
-THE PHILIDELPHIA IS PASSING WITHIN ICBM RANGE.	费城空间站正进入洲际弹道导弹射程内
-THE PROJECTS	廉租房
-THE REQUESTED COLOR IS ALREADY TAKEN.	请求的颜色已采用.
-THE STUDIO	工作室
-THE TEMPLE IS UNDER ATTACK!	神殿遭到攻击!
-THE TRAITORS ARE COMING, DESTROY THE BRIDGE!	叛徒来了, 摧毁这座桥!
-THEY ARE GETTING TOO DEMANDING!	他们越来越贪心了！
-THEY ARE SENDING A TRANSMISSION TO SARAJEVO NOW.	他们正在向萨拉热窝发送信号
-THEY'RE ASKING FOR MORE INFORMATION.	他们要求提供更多情报。
-THIEF	盗贼
-THIRD LAUNCHER DEPLOYED. OBJECTIVE COMPLETE.	第三个发射装置已经部署. 目标完成
-THIRD OBJECTIVE: RETREAT TO THE MONTAUK.	目标三: 撤退到蒙托克
-THIS CAN'T BE GOOD.	这不可能是好事
-THIS MAP IS UNDER REDESIGN.	这张地图正在重新设计中
-THIS MAY GIVE THE HOST	这可能会交给主机
-THIS PRODUCT REQUIRES A 16BIT PIXEL DEPTH!	此产品需要16位像素深度!
-THIS SOMEWHERE A BIT MORE PRIVATE. COME.	更隐蔽的地方谈。跟我来。
-THIS WAR IS WRONG! DOWN WITH STALIN!	这场战争是错误的！打倒斯大林！
-THREAT RATING NODE	威胁等级节点
-THREATEN CIVILIANS	威胁平民
-TICK TANK	蜱虫坦克
 TIDJIKDJA	提吉克贾
-TILE OBJECT	地块物件
-TIME	时间
-TIME IS RUNNING OUT!	时间快用完了！
-TIME LIMIT	时间限制
-TIME OF DAY TRANSITIONS	一天中的时间转换
-TIME OF DAY:	时间:
-TIME RAN OUT	时间耗尽
-TIME REMAINING:	剩余时间:
-TIME STAMP	时间
 TIME:	时间：
-TINT:	色调：
-TINY MAP	小地图
 TIRANA	地拉那
-TITAN	泰坦
-TITLE MOVIE	片头影片
 TMASSAH	特马萨
-TO ALL:	致所有人:
 TO ATTACK	发起进攻
-TO HELP IN YOUR BATTLE.	来帮助你战斗
-TO PLAY COMMAND & CONQUER	要玩《命令与征服》
 TO: FIELD COMMANDER A9 RE: TANYA COVERT OP. SOVIETS HAVE DISCOVERED OUR ATTEMPT TO HINDER NEW WEAPON DEVELOPMENT. TANYA IN JEOPARDY. HOWEVER, MISSION MUST BE COMPLETED. ALL SOVIET RESEARCH CENTERS MUST BE DESTROYED. REINFORCEMENTS WILL BE PROVIDED WHEN POSSIBLE. EXPECT SOME HELP FROM FORCES AMONG THE LOCALS. COMPLETE MISSION, AND GET TANYA BACK IN ONE PIECE.	致：野战指挥官A9。事由：谭雅秘密行动。@@苏军发现我们试图阻止其新武器研发，\n谭雅陷入危险，但任务必须完成：摧毁所有\n苏军研究中心。@@援军将在可能时派出，当地人也会提供帮助。@@完成任务，并把谭雅完整带回。
 TO: FIELD COMMANDER A9@RE: TANYA COVERT OP.@@SOVIETS HAVE DISCOVERED OUR ATTEMPT TO HINDER NEW WEAPON DEVELOPMENT. TANYA IN JEOPARDY. HOWEVER, MISSION MUST BE COMPLETED. ALL SOVIET RESEARCH CENTERS MUST BE DESTROYED.@@REINFORCEMENTS WILL BE PROVIDED WHEN POSSIBLE. EXPECT SOME HELP FROM FORCES AMONG THE LOCALS.@@COMPLETE MISSION, AND GET TANYA BACK IN ONE PIECE.	致：野战指挥官A9。事由：谭雅秘密行动。@@苏军发现我们试图阻止其新武器研发，\n谭雅陷入危险，但任务必须完成：摧毁所有\n苏军研究中心。@@援军将在可能时派出，当地人也会提供帮助。@@完成任务，并把谭雅完整带回。
 TO: Field Commander S7 FROM:Soviet Command PRIORITY ONE We received this garbled transmission from a scout group sent into a suspected Allied test site: <TRANSMISSION BEGINS> All... te.t area di..overed! Chonos... test g... crazy! Weapons... effected by... air units inop... Area unst.ble! Ch...osphere must be affect... <TRANSMISSION LOST> You are to investigate this. If the Chronosphere is indeed behind it, this is a perfect opportunity to capture it. See that it happens.	致：野战指挥官S7。发自：苏军司令部。\n最优先。@@我们收到侦察小队从疑似盟军试验场发来的\n杂乱电文：@@<通讯开始>@全部…测试区已发现！超时空…\n试验进行中！武器…失效，空中单位失联…\n区域不稳定！传送仪似乎受影响…@@<通讯中断>@@命你调查。若确为超时空传送仪所致，\n正是夺取它的绝佳机会。务必成功。
 TO: Field Commander S7@FROM:Soviet Command@PRIORITY ONE@@We received this garbled transmission from a scout group sent into a suspected Allied test site:@@<TRANSMISSION BEGINS>@All... te.t area di..overed! Chonos... test g... crazy! Weapons... effected by... air units inop... Area unst.ble! Ch...osphere must be affect...@<TRANSMISSION LOST>@@ You are to investigate this. If the Chronosphere is indeed behind it, this is a perfect opportunity to capture it. See that it happens.	致：野战指挥官S7。发自：苏军司令部。\n最优先。@@我们收到侦察小队从疑似盟军试验场发来的\n杂乱电文：@@<通讯开始>@全部…测试区已发现！超时空…\n试验进行中！武器…失效，空中单位失联…\n区域不稳定！传送仪似乎受影响…@@<通讯中断>@@命你调查。若确为超时空传送仪所致，\n正是夺取它的绝佳机会。务必成功。
-TOGGLE ALLIANCE WITH OWNER OF SELECTED OBJECT.	与选定对象的所有者切换联盟状态.
-TOGGLE FOLLOW STATE OF SELECTED OBJECT(S).	切换选定对象的跟随状态.
-TOGGLE POWER MODE ON / OFF.	打开/关闭电源模式.
-TOGGLE RADAR DISPLAY MODE ON / OFF.	切换雷达显示模式 开/关.
-TOGGLE REPAIR MODE ON / OFF.	打开/关闭修复模式.
-TOGGLE SELL MODE ON / OFF.	打开/关闭出售模式.
-TOGGLE WAYPOINT PLACEMENT MODE ON / OFF.	打开/关闭路径点放置模式.
-TONE DIAL	按键式拨号
-TONE DIALING	音频拨号
-TOO MANY CIVILIAN STRUCTURES HAVE BEEN LOST.	失去了太多的民用建筑
-TOOLTIPS	工具提示
 TOP SCORES	最高分
 TOTAL SCORE:	总得分：
-TOURNAMENT	锦标赛
-TOURNAMENT GAME	锦标赛游戏
-TOURNAMENT:	锦标赛:
-TOXIN SOLDIER	毒素步兵
-TOYMAKER'S	玩具匠小屋
-TRACK EW	轨道 EW
-TRACK NESW	轨道 NeSw
-TRACK NS	轨道 NS
-TRACK NWSE	轨道 NwSe
-TRACTION	牵引
-TRADER TED'S	商人泰德家
-TRAIN CAR	火车车厢
-TRAIN STATION	火车站
-TRAIN TRACKS	火车轨道
-TRAINING	训练中
-TRANSITIONS	过渡
-TRANSPORT	运输艇
-TRANSPORT HAS ARRIVED.	运输机已抵达
-TRANSPORT HELICOPTER	运输直升机
-TRANSPORT LOST.	失去运输机
-TREE	树
-TRENCHES	战壕
-TRICERATOPS	三角龙
 TRIESTE	的里雅斯特
 TRIPOLI	的黎波里
-TROOP MASSINGS ON THE EASTERN BORDERS.	大军集结越来越紧张了。
-TRUCK	卡车
-TRUCK (LOADED)	卡车(装载)
-TUNDRA	冻土
-TURKEY	土耳其
-TURRET	炮塔
-TURRET DEACTIVATED	炮塔已失效
-TWIN	双子
-TWO LAUNCHERS REMAINING.	还剩两个发射器
-TWO PLAYER ONLY	仅限两名玩家
-TYRANNOSAURUS REX	霸王龙
 Tacitus has been acquired.	已被获取塔西佗
 Tacitus recovered and loaded on the truck. Proceed to the beacon.	塔西佗恢复并装上卡车.前往信标.
 TacticX games rock!	战术X游戏摇滚!
@@ -3980,55 +2411,8 @@ Twin Rivers (Small 4 players)	双河（小，4 人）
 Two Player Only	仅限两名玩家
 Two launchers remaining.	还剩两个发射器
 Tyrannosaurus Rex	霸王龙
-UDP (INTERNET)	UDP (互联网)
 UDP (Internet)	UDP (互联网)
-UFO CRASH SIGHT LOCATED.	发现不明飞行物信号
 UFO crash sight located.	发现不明飞行物信号
-UKRAINE	乌克兰
-UMAGON	乌玛贡
-UMAGON: MY PEOPLE ARE NEARBY.	乌玛贡: 我的人就在附近
-UNABLE TO FIND MODEM. CHECK	找不到调制解调器，请检查
-UNABLE TO FIND MODEM. CHECK POWER AND CABLES.	找不到调制解调器. 检查电源和电缆.
-UNABLE TO INITIALIZE	无法初始化
-UNABLE TO INITIALIZE NETWORK!	无法初始化网络！
-UNABLE TO PLAY DIRECT SOUND PRIMARY BUFFER.	无法播放Direct Sound主缓冲区.
-UNABLE TO READ SCENARIO!	无法加载场景!
-UNAUTHORIZED UNITS HAVE ENTERED THE AREA!!!	有未经许可的部队进入该区域！！！
-UNIT COUNT	单位数量
-UNIT COUNT:	单位数量:
-UNIT LIST DOWN	单位列表向下
-UNIT LIST PAGEDOWN	单位列表向下翻页
-UNIT LIST PAGEUP	单位列表向上翻页
-UNIT LIST UP	单位列表向上
-UNIT NAME	单位名称
-UNITS	单位
-UNITS DESTROYED BY	单位摧毁方
-UNKNOWN	未知的
-UNKNOWN PING	未知的 Ping
-UNKNOWN STATUS	未知状态
-UNLIMITED GAME LENGTH	无限游戏长度
-UNRANKED	未排名
-UNRECOGNIZED DIRECT DRAW RESULT CODE.	无法识别的DirectDraw结果代码.
-UNREVEALED TERRAIN	未探索之地形
-UNTAMED LAND	蛮荒之地
-UP	上
-UPGRADE	升级
-UPGRADE STRUCTURE	升级建筑
-URBAN HOUSING	城市住房
-URBAN STOREFRONT	城市店面
-USE ENGINEERS TO OPERATE COMPUTERS	让工程师去使计算机运转起来
-USE MAIN TERMINAL TO SHUT DOWN CORE	用主终端关闭反应堆核心
-USE THE ARCHAEOLOGIST TO RETRIEVE THE TACITUS.	使用考古学家检索塔西佗
-USE THE LST TO THE NORTH.	使用北方的登陆艇。
-USE THE TOXIN SOLDIERS TO CAPTURE CIVILIANS.	使用毒素步兵抓捕平民
-USE THREE POINT TURN LOGIC.	使用三点转向逻辑。
-USER CHAT CHANNELS	用户聊天频道
-USER HAS FIND DISABLED	用户已禁用查找
-USER HAS PAGES DISABLED	用户已禁用页面
-USER ISN'T IN ANY CHANNELS	用户不在任何频道中
-USER ISN'T LOGGED IN	用户未登录
-USER SIGNED OFF!	用户已签名:
-USERS:	用户:
 Uh oh, a patrol is coming this way.	不好，一支巡逻队正往这边来。
 Ukraine	乌克兰
 Umagon	乌玛贡
@@ -4086,64 +2470,9 @@ User isn't in any channels	用户不在任何频道中
 User isn't logged in	用户未登录
 User signed off!	用户已签名:
 Users:	用户:
-V.LARGE	非常大
 V.Large	非常大
-V2 ROCKET	V2 火箭发射车
 V2 Rocket	V2 火箭发射车
-VALUABLE MINERALS	贵重矿物
-VECTOR	矢量
-VEGA'S PYRAMID	维加的金字塔
-VEGETATION:	植被:
-VEINHOLE MONSTER	脉络孔怪物
-VEINHOLE MONSTER DUMMY	脉络孔假人
-VEINHOLE TREE	脉络孔树
-VEINHOLES	脉络孔
-VEINHOLES:	脉络孔:
-VELOCIRAPTOR	迅猛龙
-VERY ABUNDANT	非常丰富
-VERY ABUNDANT WATER	非常丰富的水
-VERY FEW	非常少
-VERY FEW CITIES	非常少的城市
-VERY FEW CLIFFS	非常少的悬崖
-VERY FEW HILLS	非常少的山丘
-VERY HEAVY	非常厚重
-VERY HEAVY VEGETATION	非常厚重的植被
-VERY HIGH	非常高
-VERY HIGH ACCESSIBILITY	非常高的可访问性
-VERY LOW	非常低
-VERY LOW ACCESSIBILITY	非常低的可访问性
-VERY MANY	非常多
-VERY SCARCE	非常稀缺
-VERY SCARCE WATER	非常稀缺的水
-VERY SPARSE	非常稀疏
-VERY SPARSE VEGETATION	非常稀疏的植被
-VIDEO	影片
 VIENNA	维也纳
-VIEW BOOKMARK 1	查看书签 1
-VIEW BOOKMARK 2	查看书签 2
-VIEW BOOKMARK 3	查看书签 3
-VIEW BOOKMARK 4	查看书签 4
-VIEW BOOKMARKED MAP POSITION 1.	查看书签地图位置 1.
-VIEW BOOKMARKED MAP POSITION 2.	查看书签地图位置 2.
-VIEW BOOKMARKED MAP POSITION 3.	查看书签地图位置 3.
-VIEW BOOKMARKED MAP POSITION 4.	查看书签地图位置 4.
-VIEW THE PRIVACY POLICY	查看隐私政策
-VIEW THE TOURNAMENT LADDER	查看锦标赛天梯
-VILLAGE WELL	村中水井
-VILLAGER: MY GOD! MEN ARM YOURSELVES!	村民:我的天啊!男人武装自己!
-VILLAGER: THANKS FOR THE WARNING.  HERE'S	村民: 谢谢你的提醒. 这是
-VILLAGER: THANKS FOR THE WARNING. HERE'S	村民: 谢谢你的提醒. 这是
-VISCEROID	器官兽
-VISIT SCENIC LAS VEGAS	游览拉斯维加斯风景区
-VISUAL CONTROLS	画面设置
-VISUAL DETAILS	视觉细节
-VISUAL DETAILS:	视觉细节:
-VOICE	声音
-VOICE RHYTHM	语音节拍
-VOICE VOLUME:	语音音量:
-VOLKOV CONTACTED! HIS LOCATION IS IN A	已联络到沃尔科夫！他就在东部的
-VOLUME	音量
-VULCAN CANNON	火神机枪
 Valuable Minerals	贵重矿物
 Vector	矢量
 Vega's Pyramid	维加的金字塔
@@ -4151,11 +2480,6 @@ Vega's base is secreted on an island in this sector.  Reaching it will be diffic
 Vega's base is secreted on an island in this sector. Reaching it will be difficult, as there is only one overland access. Your best chance of success lies in the use of amphibious APCs to land on the island and penetrate Vega's defenses. Once on the island, destroy Vega's facility and command center.	维加的基地在这里一个岛上. 要从陆上到达那里会很困难, 因为只有一条通道. 而你最好选择使用运兵车登陆岛屿并穿过维加的防御. 上岛之后, 立即摧毁维加的设施和指挥中心.
 Vegetation:	植被:
 Vehicle carried anti-tank missile	车载反坦克导弹
-Veinhole Monster	脉络孔怪物
-Veinhole Monster Dummy	脉络孔假人
-Veinhole Tree	脉络孔树
-Veinholes	脉络孔
-Veinholes:	脉络孔:
 Velociraptor	迅猛龙
 Very Abundant	非常丰富
 Very Abundant Water	非常丰富的水
@@ -4189,7 +2513,6 @@ Village Well	村中水井
 Villager: My God! Men arm yourselves!	村民:我的天啊!男人武装自己!
 Villager: Thanks for the warning.  Here's	村民: 谢谢你的提醒. 这是
 Villager: Thanks for the warning. Here's	村民: 谢谢你的提醒. 这是
-Visceroid	器官兽
 Visit Scenic Las Vegas	游览拉斯维加斯风景区
 Visual Controls	画面设置
 Visual Details	视觉细节
@@ -4201,52 +2524,9 @@ Volkov Contacted! His location is in a	已联络到沃尔科夫！他就在东�
 Volkov located & reprogramming aborted,	已定位沃尔科夫，重编程已中止，
 Volume	音量
 Vulcan Cannon	火神机枪
-WAITING FOR A RESPONSE	等待响应
-WAITING FOR ALL PLAYERS TO ENTER THE GAME....	等待所有玩家进入游戏...
-WAITING FOR CALL...	等待电话...
-WAITING FOR CONNECTIONS...	正在等待连接...
-WAITING FOR GO RESPONSE - PLEASE WAIT...	正在等待GO响应 - 请稍候...
-WAITING FOR OPPONENT	等待对手
-WAITING TO CONNECT...	正在等待连接...
-WAR FACTORY	战车工厂
-WAREHOUSE	仓库
-WARFARE	战争
-WARNING	警告
-WARNING - UNABLE TO CREATE DIRECT SOUND OBJECT.	警告 - 无法创建Direct Sound对象.
-WARNING: MISSION CRITICAL UNIT UNDER ATTACK.	警告: 关键任务单位受到攻击
 WARSAW	华沙
-WASTELAND	荒原
-WATER	水体:
-WATER CRATE	水上补给箱
-WATER PURIFIER	污水处理厂
-WATER TANK	水箱
-WATER:	水体:
-WAYPOINT MODE	路径点模式
-WAYSTATION	中转站
-WCHAT NOT INSTALLED. PLEASE	未安装 Wchat，请
-WE WILL HELP.	我们会提供帮助
-WE WISH FREEDOM FROM THE REGIME!	我们要摆脱政权的统治，争取自由！
-WEAPONS FACTORY	兵工厂
-WEB PAGE	网页
-WEED EATER	回收者
-WESTWOOD ONLINE OPTIONS	Westwood在线选项
-WESTWOOD STOCK EXCHANGE	Westwood证券交易所
-WHEAT FIELD	麦田
-WILL ALERT HASSAN TO THEIR PRESENCE.	会提醒哈桑他们的存在
 WINDHOEK	温得和克
-WINS	获胜
-WITCH DOCTOR'S HUT	巫医小屋
-WOLVERINE	狼獾
-WOMEN AND CHILDREN TO THE SHELTER!	妇女和儿童到避难所去!
-WOOD CRATE	木箱
-WOOD FENCE	木栅栏
-WORKMEN	工人
-WORLD DOMINATION! (INTERNET)	统治世界! (互联网)
-WOULD YOU LIKE TO REPLAY	是否重播
-WOULD YOU LIKE TO REPLAY THIS MISSION?	您想重玩此任务吗?
-WS LOGGING COMPANY	WS测井公司
 WS Logging Company	WS测井公司
-WW SURF AND TURF HITS THE SPOT!	WW Surf and Turf精彩纷呈!
 WW Surf and Turf hits the spot!	WW Surf and Turf精彩纷呈!
 Waiting for Call...	等待电话...
 Waiting for GO response - Please Wait...	正在等待GO响应 - 请稍候...
@@ -4339,51 +2619,9 @@ Would you like to launch your web browser to visit this page?	您想启动web浏
 Would you like to replay	是否重播
 Would you like to replay this mission?	您想重玩此任务吗?
 XAI-XAI	赛赛
-YAK ATTACK PLANE	雅克攻击机
 YAMOUSSOUKRO	亚穆苏克罗
 YAOUNDE	雅温得
-YEE'S DISCOUNT LIQUOR	易的折扣酒吧
-YELLOW	黄色
-YELLOW LIGHT POST	黄色灯柱
-YEO-CA COLA CORP.	YEO-CA 可乐公司
 YEO-CA Cola Corp.	YEO-CA 可乐公司
-YES	是
-YES. THEY'RE GETTING NERVOUS ABOUT THE	是的。他们对你方在东部边境的
-YOU A MCV.	你一个基地车
-YOU ARE VICTORIOUS!	你胜利了!
-YOU CAN'T REJECT YOURSELF!	你不能拒绝自己!
-YOU CANNOT CREATE THIS CHANNEL.	您无法创建此频道.
-YOU CANNOT KICK A PLAYER FROM A TOURNAMENT GAME.	你不能在锦标赛中踢出玩家.
-YOU HAVE ATTAINED THE RANK	你已获得军衔
-YOU HUMANS ARE NEVER A	你们人类从来不是
-YOU MORE FUNDING.	你有更多的资金
-YOU MUST BE A CHANNEL OPERATOR TO DO THIS.	您必须是频道运营商才能执行此操作.
-YOU MUST BE IN A BATTLECLAN TO JOIN THIS GAME.	你必须在BattleClan中才能加入这个游戏.
-YOU MUST ENTER A	你必须输入
-YOU MUST ENTER A DESCRIPTION!	您必须输入描述!
-YOU MUST ENTER A NAME!	你必须输入一个名称!
-YOU MUST SELECT A GAME!	你必须选择一个游戏!
-YOU MUST SELECT A PLAYER TO	你必须选择一名玩家
-YOU MUST SELECT A PLAYER TO REJECT.	您必须选择要拒绝的玩家.
-YOU MUST SELECT A USER TO KICK/IGNORE/BAN THEM.	你必须选择一个用户来踢/忽略/禁止他们.
-YOU NEED TO ENTER THE SAME PASSWORD TWICE.	您需要输入相同的密码两次.
-YOU TELL THAT GENERAL STAVROS THA--	你告诉那个斯塔夫罗斯将军——
-YOU'RE ARTIFICIAL	你是人造的
-YOU'VE BEEN BANNED FROM THIS CHANNEL	您已被禁止进入此频道
-YOU'VE BEEN DISCONNECTED FROM THE SERVER	您已与服务器断开连接
-YOU:	我方：
-YOUR COLOR:	你的颜色:
-YOUR GAME NAME MUST BE	游戏名称必须
-YOUR GAME NAME MUST BE UNIQUE.	您的游戏名称必须是唯一的.
-YOUR GAME VERSION IS	你的游戏版本为
-YOUR GAME VERSION IS OUTDATED.	您的游戏版本已经过时.
-YOUR LOCATION	你的位置
-YOUR NAME MUST BE UNIQUE.	你的名字必须是唯一的.
-YOUR NAME:	你的名字:
-YOUR PASSWORD MUST BE 8 LETTERS LONG.	您的密码长度必须为8个字母.
-YOUR PASSWORD MUST BE EXACTLY 8 LETTERS LONG.	您的密码必须正好是8个字母长.
-YOUR PLAYER NAME IS BLANK, PLEASE ENTER A NAME.	您的玩家名称为空, 请输入一个名称.
-YOUR SIDE:	你的阵营:
 YUGOSLAVIA	南斯拉夫
 Yak Attack Plane	雅克攻击机
 Yee's Discount Liquor	易的折扣酒吧
@@ -4464,10 +2702,6 @@ Your serial number was not found.  This is most likely due to a mistyped serial 
 Your serial number was not found. This is most likely due to a mistyped serial number during installation. You must reinstall the game, specifying a valid serial number, to play online.	找不到您的序列号. 这很可能是由于在安装过程中输入了错误的序列号. 您必须重新安装游戏并指定有效的序列号才能游玩在线游戏.
 Your venture has been quite unsuccessful, to state the least.	不委婉地说, 你的行动相当失败
 ZAIRE	扎伊尔
-ZEALOT: EXISTANCE IS FUTILE!	狂热者: 存在是徒劳的!
-ZEALOT: I'M COMING TO JOIN YOU!	狂热者:我来加入你们!
-ZEALOT: KILL THE HERETICS!	狂热者: 杀了异教徒!
-ZEALOT: WHA?! THEY'VE KILLED THE LEADER!	狂热者: 什?! 他们杀了首领!
 Zealot: Existance is futile!	狂热者: 存在是徒劳的!
 Zealot: I'm coming to join you!	狂热者:我来加入你们!
 Zealot: Kill the Heretics!	狂热者: 杀了异教徒!
