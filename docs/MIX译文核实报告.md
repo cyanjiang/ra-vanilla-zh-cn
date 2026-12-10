@@ -70,8 +70,8 @@ dipthong 压缩（字节 >= 0x80 代表常见字母组合）。因此旧清单�
 发布包已重建：
 - `ra-vanilla-zh-cn-v4.9.1-bin.zip` — 1,835,992 B，
   SHA-256 `E138899C7030CEBFB8A2BB8C31534C7ED6EB0629D9F7E5E617C2D042B269742B`
-- `ra-vanilla-zh-cn-v4.9.1-source.zip` — 1,577,543 B，
-  SHA-256 `5B3B7D71B5A4C52B9676ACA7BEBAE3460C34A400B54416890B2ADE02B7C303F0`
+- `ra-vanilla-zh-cn-v4.9.1-source.zip` — 大小与 SHA-256 见 Release 页面附件列表
+  （源码包内含本文档，写入自身校验值会造成自引用，故不在此重复）。
 
 ## 5. 约束
 
