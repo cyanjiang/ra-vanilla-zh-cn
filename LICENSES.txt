@@ -1,0 +1,27 @@
+红色警戒 95 运行时注入汉化 — 许可与署名说明
+===============================================
+
+1. 上游引擎 Vanilla-Conquer（TheAssemblyArmada）
+   License: GPL v3 + Electronic Arts 依据 GPL 第 7 条增加的附加条款。
+   完整条款见同目录 GPLv3_EA_ADDITIONAL_TERMS.txt。
+   条款要点：不授予 "Command & Conquer" / "Red Alert" 等 EA 商标权；
+   不得使用 EA 商标宣传；修改版必须明确标注为非官方版本；
+   传播时须附带版权声明与条款。
+
+2. 本项目启动器与注入 DLL
+   运行时挂钩、动态符号扫描与资源加载代码为本项目实现，遵循上游条款的署名要求。
+   本项目为非官方社区作品，与 Electronic Arts 无关联。
+
+3. 参考与复用组件（MIT）
+   - SUN_I18N (ChenKe404) — 架构参考：INI 语言目录、CKF 字体、字幕叠加机制。
+   - ckfont / cktext (ChenKe404) — CKF 字体格式与文本处理参考。
+   MIT 许可要求保留版权声明，详见各项目仓库 LICENSE 文件。
+
+4. 字体授权提示（重要）
+   本汉化包内的 fnt8..fnt20.ckf 由 SimHei / SimSun 字形生成。
+   微软字体的再分发须遵守其最终用户许可协议。若用于公开分发，
+   请替换为具备可再分发授权的字体并重新生成 CKF，或自行取得授权。
+
+5. 游戏数据
+   本交付物不包含任何游戏原始 exe 或资源文件，仅支持用户自行提供的
+   合法 Vanilla-Conquer Red Alert 游戏数据。

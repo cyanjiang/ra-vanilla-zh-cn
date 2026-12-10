@@ -1,0 +1,47 @@
+# v4.9.1 — 修复动态 profile 写入路径（RA-only）
+
+在 v4.9 基础上的修复发布，对应本仓库当前源码。
+
+## 本次变化
+
+- **修复 P0：动态 profile 写入路径**。启动器 `WriteProfileFile()` 的格式串
+  `%svc_hooks_*.txt` 缺少目录分隔符，扫描结果被写到游戏目录的**父目录**，
+  DLL 只在自身目录（游戏目录）查找，导致动态 profile 链路实际从未生效。
+  已改为 `%s\\vc_hooks_*.txt`，扫描结果现在落在游戏目录内。
+- **清理 TD/SUN 遗留**：删除百分比字幕 API（`LoadSubtitles` /
+  `LoadMovieSubtitles` / `SubtitleAt(double)` / `ClearSubtitles`）、`td.tsv`、
+  TD 专属脚本、已停用的 `vc_inject` 构建目标与过时注释。
+- **构建脚本可移植化**：`build_inject.bat` 改用 `%~dp0` 相对路径；
+  DLL 构建改为从仓库内 `assets/zh-cn/` 读取译文表，不再依赖同级
+  `Vanilla-Conquer` 源码副本。
+
+## 沿用 v4.9 的功能
+
+- GCC 版任务简报翻译（`CharPixelWidth` / `BGMessageBox` 内置 profile 补齐）。
+- 过场字幕颜色稳定、位置下移（底边距 28px）。
+- 全片字幕 520 条 / 30 部影片，按帧查表。
+- 单文件启动器（内嵌 DLL）、手动目录选择、多语言框架。
+
+## 静态验证
+
+- DLL 与启动器均重新编译通过；死代码符号已从 MAP 中消失。
+- 启动器三处部署哈希一致，内嵌 DLL 字节校验通过。
+- 修复后的格式串已在源码中核对；**未启动游戏**，运行效果按约定由用户手工测试。
+
+## 已知限制
+
+- `CharPixelWidth` / `BGMessageBox` 仍依赖内置 profile，动态扫描器不能定位。
+- VQA 字幕依赖固定结构偏移与 320×200 帧缓冲。
+- 仅提供 zh-cn 语言包；字幕表文件名在引擎内固定。
+
+## 发布包
+
+- `ra-vanilla-zh-cn-v4.9.1-bin.zip`：单文件启动器 + `i18n/zh-cn/` + 使用说明。
+- `ra-vanilla-zh-cn-v4.9.1-source.zip`：仓库源码快照。
+
+SHA-256 见 Release 页面附件说明。
+
+## 使用
+
+与 v4.9 相同：把 `红色警戒中文启动器.exe` 放入 `vanillara.exe` 目录，
+将 `i18n` 目录整个复制到同一目录，双击启动器并手动确认游戏目录。

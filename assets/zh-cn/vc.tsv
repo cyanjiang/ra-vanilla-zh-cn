@@ -1,0 +1,523 @@
+# Vanilla-Conquer specific translations (UTF-8, tab separated).
+# Format: <TXT_ numeric id>\t中文   OR   <English literal>\t中文
+# English-literal keys are preferred: Tiberian Dawn and Red Alert use
+# different string table ids for the same label, so a shared table works
+# for both games. Dipthong-compressed originals are normalised before lookup.
+# Entries here override SUN_I18N local.json.
+Yes	是
+No	否
+OK	确定
+Cancel	取消
+Options	选项
+Load Game	载入游戏
+Save Game	保存游戏
+Exit	退出
+Mission	任务
+Insufficient Funds	资金不足
+Low Power	电力不足
+Game Over	游戏结束
+Main Menu	主菜单
+New Game	新游戏
+Multiplayer	多人游戏
+Constructing	建造中
+Select Target	选择目标
+Player	玩家
+Score	得分
+
+# --- Tiberian Dawn 任务名与任务简报 (MISSION.INI) ---
+# 键为游戏实际传给绘图器的原始字符串；简报用 \\r 表示换行。
+GDI: Blackout	GDI：停电行动
+GDI: Hell's Fury	GDI：地狱之怒
+GDI: Infiltrated!	GDI：基地遭渗透
+GDI: Elemental Imperative	GDI：元素之急
+GDI: Ground Zero	GDI：归零地
+GDI: Twist of Fate	GDI：命运转折
+GDI: Blindsided	GDI：出其不意
+NOD: Bad Neighborhood	NOD：恶劣街区
+NOD: Deceit	NOD：诡计
+NOD: Eviction Notice	NOD：逐客令
+NOD: The Tiberium Strain	NOD：泰伯利亚菌株
+NOD: Cloak and Dagger	NOD：暗藏杀机
+NOD: Hostile Takeover	NOD：强行接管
+NOD: Under Siege: C&C	NOD：四面楚歌
+NOD: Nod Death Squad	NOD：死亡小队
+The NOD base in this area is threatening to make your species extinct!\rTake any action you deem necessary for your survival.	这一地区的 NOD 基地正威胁着你这一物种的存亡！\r采取一切你认为必要的行动以求生存。
+You must establish a base in the region.  Reports indicate the\rarea is directly in the migratory path of the local hostile animal life,\rso prepare to defend against any attack.	你必须在这一地区建立基地。情报显示，这里正处于当地凶猛动物迁徙的必经之路，\r所以要做好防御任何袭击的准备。
+We've lost a lot of men in these woods.  You must clear the path for\rthe safety of future troops passing through this area.  Our scientists\rindicate that these dinosaurs aren't as dumb as previous theories believed.	我们在这片树林里损失了很多弟兄。为了后续部队的安全，你必须打通道路。\r我们的科学家指出，这些恐龙并不像过去理论认为的那样愚笨。
+We've lost contact with our base in this region.  Find the base, and\rsecure the area.  Eliminate any threats you find.	我们与这一地区的基地失去了联系。找到基地，控制该地区，\r消灭你发现的一切威胁。
+There have been some reports of strange animals in this area.\rTake your units to investigate, and report back your findings.	有报告称这一地区出现了奇怪的动物。\r带你的部队去调查，并回报你的发现。
+We need to remove all GDI forces from this area. Unfortunately, the\rcivilians in this area are GDI friendly. You must remain undetected\runtil your base is ready. If either GDI or the civilians discover you,\rGDI will attack.	我们要把这一地区的 GDI 部队全部清除。不幸的是，这里的平民亲 GDI。\r在基地建好之前，你必须保持不被发现。\r一旦 GDI 或平民发现了你，GDI 就会发起攻击。
+We need to establish a base in this area. Unfortunately, so does Nod.\rThey have already put up Obelisks to guard the only way in. We need you\rto cut the power to the Obelisks before our MCV arrives. With the MCV,\rset up a base and eliminate the Nod forces.	我们需要在这一地区建立基地。不幸的是，Nod 也这么想。\r他们已经竖起方尖碑，封锁了唯一的通路。\r在我们的 MCV 抵达之前，你要切断方尖碑的电力。\r有了 MCV，就建立基地并消灭 Nod 部队。
+Your mission: Use your commando to establish control on our side of\rthe river. We will send some help when all SAM sites are taken out.\rThen send your forces across the river and attack Nod from the rear.\rDestroy them all. They won't be surprised for long, so act quickly.	你的任务：用你的突击队员控制河我方一侧。\r当所有 SAM 阵地被摧毁后，我们会派出增援。\r然后率部队渡河，从背后攻击 Nod。把他们全部消灭。\r他们不会久无察觉，动作要快。
+GDI has intercepted and captured one of our MCVs. We were counting on\rthat vehicle to establish a foothold in the area. Recover the MCV and\rremove any trace that GDI had even been there.	GDI 拦截并缴获了我们的一辆 MCV。我们本指望用它在这一地区立足。\r夺回 MCV，并抹去 GDI 曾来过这里的一切痕迹。
+GDI has attacked and cut off one of our bases. Find a way into\rthe base. One of our agents will assist you by placing a landing\rflare at the right time. Once you're in, rebuild the base and destroy\rthe GDI forces in the area.	GDI 袭击并切断了我们的一座基地，找到进入基地的办法。\r我们的一名特工会适时放置着陆信号弹来协助你。\r进去之后，重建基地并消灭该地区的 GDI 部队。
+Nod has stolen some key components to our Tiberium research. Retrieve\rthem. A local civilian is willing to help clear the way and\rtake us to the site, if we free his wife and return her to safety.	Nod 窃取了我们泰伯利亚研究的关键部件，把它们夺回来。\r一位当地平民愿意帮我们开路、带我们前往现场，\r条件是我们要救出他的妻子并把她安全送回。
+GDI influence in this area is running rampant. Establish a well\rpositioned strike base, and clean the area out. A nearby town may\rprovide a suitable location for your base, if the occupants were\r"persuaded" to move....	GDI 在这一地区的影响力正肆意扩张。建立一座位置优越的突击基地，把这里清理干净。\r附近的小镇也许适合作为基地选址——如果那些居民能被说服搬走的话……
+NOD has launched a missile which is aimed at the global peace\rconference. Get the delegates from the conference to the evac\rpoint as quickly as possible. Time is critical -- good luck.	NOD 发射了一枚瞄准全球和平会议的导弹。\r尽快把与会代表送到撤离点。时间紧迫——祝你好运。
+Nod is attempting to rebuild their Temple with its Nuclear missile.\rEstablish a base and wait for contact with Agent Delphi.\rHe will show you the best way to their base.\rUse everything at your disposal to stop The Brotherhood.	Nod 正试图重建他们的神殿，以及殿中的核导弹。\r建立基地，等待与德尔斐特工取得联系。\r他会为你指出通往他们基地的最佳路线。\r动用一切手段阻止兄弟会。
+This mission is simple. GDI has taken a region that belongs to\rus. Take it back.	这个任务很简单。GDI 占领了一块属于我们的地区。把它夺回来。
+Infiltration!\rNod has breached our base in Eastern Sudan and has begun taking it\rover! Recapture the base and reestablish our military dominance\rin the area.	基地遭渗透！\rNod 已突破我们在东苏丹的基地，并开始将其占为己有！\r夺回基地，重建我们在这片地区的军事优势。
+After our setback in Europe, our recovery efforts have been hindered by\rGDI's use of its Ion Cannon. Now they have a relay in North Africa! We\ronly have limited forces, but you must take out the Advanced Comm.\rCenter or slowly Africa will begin to fall as well.	在欧洲受挫之后，我们的复兴努力又被 GDI 的离子炮所阻。如今他们在北非建起了一座中继站！\r我们兵力有限，但你必须摧毁那座高级通讯中心，否则非洲也会慢慢陷落。
+A nearby GDI base is conducting further ion research. In doing so, they\ruse a large number of chemicals, located in their bio centers. Destroy\rall the bio centers, and "contaminate" all units and civilians. Leave\rall the other structures intact, so that it looks like an accident.	附近的一座 GDI 基地正在进行进一步的离子研究。为此，他们在生物中心里存放了大量化学品。\r摧毁所有生物中心，并污染所有单位和平民。\r其余建筑一律保持完好，好让这一切看起来像一场事故。
+We had set up a small recon post in NOD territory, but they captured\rand reinforced it. Getting that post back would be a major coup. An\rMCV and armed convoy are on their way to aid you in establishing a new\rbase. Once established, eliminate all NOD forces in the area.	我们在 NOD 领地设立了一个小型侦察站，却被他们夺取并加固了。\r夺回该站将是一次重大的胜利。一辆 MCV 和一支武装车队正在赶来，\r协助你建立新基地。基地建成后，消灭该地区所有 NOD 部队。
+GDI has pinned us down inside our base, and funds have run out.\rReports have it that GDI is ready to send in Airstrikes to\rfinish us off. The situation looks hopeless...	GDI 把我们困在基地里，资金也已耗尽。\r有情报称 GDI 准备发动空袭，将我们彻底消灭。局势看起来毫无希望……
+
+Use the units provided to protect the Mobile Construction Vehicle. (MCV)\rYou should then deploy the MCV by double clicking on it. Then you can\rbegin to build up a base. Start with a Power Plant. Finally, search out\rand destroy all enemy Nod units in the surrounding area.	用给你的部队保护移动建设车（MCV）。\r然后双击 MCV 将其展开。\r接着开始建设基地，先建一座发电厂。\r最后搜索并消灭周边地区所有敌军 Nod 部队。
+Defend your position, deploy the MCV, then build a sizable force to search\rout and destroy the Nod base in the area. All Nod units and structures must\rbe either destroyed or captured to complete objective.	守住阵地，展开 MCV，然后建立一支可观的部队，\r搜索并摧毁该地区的 Nod 基地。\r必须消灭或占领所有 Nod 单位与建筑才能完成任务。
+Build up forces to destroy Nod base. Once all Nod SAM sites are neutralized\rthen air support will be provided to combat obstacles such as turrets.\rDestroy all units and structures to complete the mission objective.	建立部队摧毁 Nod 基地。\r先摧毁所有 Nod 防空导弹阵地，之后会提供空中支援，\r用来对付炮塔等障碍。摧毁所有单位与建筑以完成任务目标。
+Nod has captured classified GDI property. You must find and retrieve the\rstolen equipment. It is being transported in a shipping crate. Use the\rnew APC to strategically transport infantry through Nod forces.	Nod 窃取了 GDI 的机密财产。你必须找到并夺回被盗装备，\r它正被装在一只货箱里运输。\r利用新型 APC 巧妙地把步兵送过 Nod 防线。
+Nod is moving to capture and hold a civilian town. Your mission is to\rreach the town first and hold off invading Nod units until GDI\rreinforcements can arrive. All invading Nod units must be destroyed.	Nod 正在夺取并控制一座平民城镇。你的任务是抢先抵达该镇，\r抵挡入侵的 Nod 部队，直到 GDI 援军抵达。\r所有入侵的 Nod 部队都必须被消灭。
+A GDI field base is under attack. They have fended off one attack but\rwill not survive another. Move to the base, repair the structures and\rthen launch a strike force to destroy the Nod base in the area. Destroy\rall Nod units and structures.	一座 GDI 野战基地正遭受攻击。他们已击退一次进攻，\r但撑不过下一次。前往该基地修复建筑，\r然后派出突击部队摧毁该地区的 Nod 基地。\r消灭所有 Nod 单位与建筑。
+Use a GDI Commando to infiltrate the Nod base. **** ** destroy the\r******** so that the base is incapacitated. Get in, hit it, and get\rthe **** out.	用 GDI 特种兵潜入 Nod 基地。\r**** ** 摧毁 ********，使基地瘫痪。\r进去、干掉它，然后 **** 撤出来。
+Previous mission objective not complete. Airfield was to be targeted.\rNew objective:  Build up a base and Destroy remaining Nod structures\rand units. Reinforcements will be provided.	上一任务目标未完成，机场本应被摧毁。\r新目标：建立基地，摧毁剩余的 Nod 建筑与部队。\r将提供援军。
+U.N. Sanction has cut funding to the Global Defense Initiative. Field\rUnits are helpless. Use the repair facility to keep your units in the\rfield long enough to destroy the Nod base in this region. All Nod units\rand structures must be destroyed.	联合国制裁切断了全球防御组织的经费。野战部队陷入困境。\r利用维修设施让部队在战场上坚持足够久，\r以摧毁该地区的 Nod 基地。\r所有 Nod 单位与建筑都必须被摧毁。
+Dr. Moebius is establishing a Hospital to treat the civilians in the\rregion who are falling ill due to exposure to Tiberium.  Protect\rMoebius and the civilians. Eliminate Nod presence in the area.	莫比乌斯博士正在建立一所医院，\r救治该地区因接触泰伯利亚而生病的平民。\r保护莫比乌斯和平民，清除该地区的 Nod 势力。
+Take out Nod turrets along shore so Gunboats can move in safely on the\rNod base. The Nod base must be destroyed. If gunboats can get in, they\rshould be able to destroy the base with no difficulty. Keep an eye out\rfor the new weapon Nod is rumored to be working on.	摧毁沿岸的 Nod 炮塔，让炮艇能安全接近 Nod 基地。\rNod 基地必须被摧毁。\r只要炮艇能进去，摧毁基地应该不成问题。\r留意 Nod 传闻中正在研制的新武器。
+U.N. funding has been re-established. You now have access to a new aircraft,\rthe Orca. This unit is to be used to scout out the immediate area. Destroy\rall Nod presence in this region.	联合国经费已恢复。你现在可以使用新型战机奥卡。\r该单位用于侦察附近区域。\r消灭该地区所有 Nod 势力。
+Intelligence operative, code-name Delphi, has info on Kane and a new\rbio-research laboratory.  After landing on the beach here in Corinth\rmove north to make contact with him. Nod will attempt to stop you.\rYou must reach Delphi!	代号德尔斐的情报员掌握着凯恩和一座新生物研究实验室的情报。\r在科林斯海滩登陆后向北前进，与他接头。\rNod 会试图阻拦你。你必须找到德尔斐！
+A GDI base is under siege in this region. Dr. Moebius is trapped in the\rbase. Move in, grab Moebius, and then a transport helicopter will be sent\rto you. Get Moebius into the transport. Make sure that there are no SAM\rsites in the area or else the transports will be useless.	该地区一座 GDI 基地被围困，莫比乌斯博士被困在基地内。\r冲进去救出莫比乌斯，随后会有一架运输直升机来接你。\r把莫比乌斯送上运输机。\r务必确保该地区没有防空导弹阵地，否则运输机将毫无用处。
+Delphi's info decoded and Kane has been found. He is overseeing experiments\rat a Bio-research facility in this area. Destroy facility while we have him\rcornered. Build an Advanced Communications center to access the new Ion\rCannon. It will greatly assist you in your objective.	德尔斐的情报已破译，凯恩的下落已确定。\r他正在该地区一座生物研究设施里监督实验。\r趁我们把他逼入绝境，摧毁该设施。\r建造高级通讯中心以使用新型离子炮，它将极大地帮助你完成任务。
+We have learned the path of evacuating Nod forces. They are moving through\rthis valley. Cut them off so that they can't rejoin the main force.\rAttack and destroy all the vehicles in the Nod convoy.	我们已查明 Nod 部队的撤离路线，他们正穿过这道山谷。\r截断他们，不让他们与主力会合。\r攻击并摧毁 Nod 车队的所有车辆。
+The Temple of Nod has been located. We are sure Kane is there. Destroy him,\rthe temple, and any other remnant of Nod that exists there. Nod has been\rrumored to have completed its own nuclear device so it's do or die time.\rLet's do it!	Nod 的神殿已找到，我们确信凯恩就在那里。\r摧毁他、神殿以及那里残存的一切 Nod 势力。\r有传闻称 Nod 已完成自己的核装置，生死在此一搏。\r干吧！
+Soviet forces are trying to retake the pass you cleared for our convoys. Don't let this happen. Hold the pass and prevent the Soviets from taking this vital area. Destroy all Soviet units and buildings in this region.	苏军正试图夺回你为车队打通的隘口，绝不能让他们得逞。守住隘口，阻止苏军占领这一要地，歼灭该地区所有苏军单位与建筑。
+Rescue Tanya. Your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet Base where he will hijack a truck and free Tanya. With Tanya's help, take out the air defenses on the island and a Transport will arrive to rescue her. Then destroy all remaining Soviet buildings and units.	营救谭雅。你的间谍可避开除军犬外的任何敌军而不被发现。让他潜入附近苏军基地的兵工厂，劫走卡车救出谭雅。在谭雅协助下摧毁岛上的防空设施，运输机将前来接应。随后消灭剩余的苏军建筑与单位。
+Out latest technology, the Chronosphere, is housed in this research station. The timer represents the appointed time for the completion of a vital experiment. The Soviets have learned of this and are moving in. Protect the Chronosphere and the Advanced-Tech research center. Make sure the base is fully powered at the appointed time. If not, all will be lost!	我们最新的科技——超时空传送仪就安置在这座研究站。计时器是重要实验预定完成的时间。苏军已获知消息并正在逼近。保护超时空传送仪和高科技研究中心，并确保届时基地电力充足，否则一切都将丧失！
+One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We wish to “extract” him from the Riga compound, where he is stationed. Use a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, get him back to your base any way you can.	斯大林首席核战略家弗拉基米尔·柯西金有意叛逃。他掌握的斯大林核战略情报对我们极为宝贵。我们要把他从驻地里加营地「转移」出来。派间谍潜入苏军指挥中心与柯西金接触；他离开大楼后，不惜一切把他带回我方基地。
+Kosygin has indicated that this is the site of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed yet. Take the facility off-line and then destroy any atomic weapons that exist.	柯西金确认这里就是斯大林主要核武器工厂所在地。接近苏军基地时务必万分小心——我们不知道核弹是否已经装填。先让设施瘫痪，再摧毁所有核武器。
+Our assault on the USSR is underway, although our efforts are being hindered by large pockets of soviet armor. To counter this we need to move warships up the Volga river, but there is a bottleneck near Volgograd which you must clear so our naval vessels can move in. Good Luck.	我军对苏联的进攻正在进行，但大批苏军装甲部队严重\r阻碍了攻势。为此我们需要让战舰沿伏尔加河溯流而上，\r但伏尔加格勒附近有一处咽喉要道，你必须将其清除，\r好让海军舰艇通过。祝你好运！
+Rumors abound that the Soviet Iron Curtain is nearing completion. In addition, an even more powerful version of that weapon is also in the works. One research facility is more protected than the rest - find out why. Capture all technology centers, and destroy any Iron Curtain prototype that you encounter. Our newly developed Attack Helicopter should be able to assist your attacks.	有传言称苏军铁幕即将完成，而且更强大的版本也在研发中。其中一座研究设施戒备格外森严——要查明原因。占领所有科技中心，遇到铁幕原型就摧毁它。我们新研制的武装直升机可支援你的进攻。
+LANDCOM 16 HQS. TOP SECRET. TO: FIELD COMMANDER A9 CONGRATULATIONS. CAPTURING TECH CENTERS HAS REVEALED AN UNDERGROUND WEAPONS FACILITY. PLACE EXPLOSIVE CHARGES ON ALL GENERATORS. RESULTING EXPLOSIONS SHOULD DESTROY FACILITY. GET OUT BEFORE NERVE GAS IS USED. TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官A9。祝贺你。占领科技中心后已发现一处地下武器设施。在所有发电机上安放炸药，引发的爆炸应能摧毁设施。务必在神经毒气启用前撤离。通讯结束。
+This is it – the final confrontation! The Soviets have nowhere to run now. The only thing that remains is to topple the Soviet seat of power. Destroy everything to make sure that no one takes Stalin's place. No sorrow. No pity. No remorse.	决战时刻到了！苏军已无处可逃，只剩推翻苏联权力中心。摧毁一切，确保没人能取代斯大林。不悲伤，不怜悯，不留情。
+This is it - the final confrontation! The Soviets have nowhere to run now. The only thing that remains is to topple the Soviet seat of power. Destroy everything to make sure that no one takes Stalin's place. No sorrow. No pity. No remorse.	决战时刻到了！苏军已无处可逃，只剩推翻苏联权力中心。摧毁一切，确保没人能取代斯大林。不悲伤，不怜悯，不留情。
+We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire. You must ensure that the island ceases to be under Allied control. Destroy all Allied units on and around the island. The local population has been aiding the Allies as well. There is only one punishment for helping the enemy -- Death.	我们侦测到盟军在厄尔巴岛活动，他们计划以此岛为跳板进攻苏维埃帝国。你必须让该岛不再受盟军控制，消灭岛上及周边所有盟军单位。当地居民也在帮助盟军，帮助敌人只有一种惩罚——死亡。
+You must defend a Soviet convoy that is moving through Allied occupied territory. Using the new MIG jet and a complement of Yaks, get the convoy through the area intact. Be careful -- your resources for this mission are very limited. If at least one truck makes it through to the other side, the mission will be a success.	你必须护送一支穿过盟军占领区的苏军车队。使用新型米格战机和配属的雅克战机，保证车队完整通过。注意——本次任务资源极其有限，只要有一辆卡车抵达另一侧，任务即告成功。
+
+# --- Red Alert expansion mission names & difficulty hint (added for runtime capture) ---
+Allies: Sarin Gas 1: Crackdown	盟军：沙林毒气 1：封锁
+Allies: Sarin Gas 2: Down Under	盟军：沙林毒气 2：南方大陆
+Allies: Sarin Gas 3: Controlled Burn	盟军：沙林毒气 3：控制燃烧
+Allies: Fall of Greece 1: Personal War	盟军：希腊陷落 1：个人战争
+Allies: Fall of Greece 2: Evacuation	盟军：希腊陷落 2：撤离
+Allies: Siberian Conflict 1: Fresh Tracks	盟军：西伯利亚冲突 1：新的轨迹
+Allies: Siberian Conflict 2: Trapped	盟军：西伯利亚冲突 2：陷入重围
+Allies: Siberian Conflict 3: Wasteland	盟军：西伯利亚冲突 3：荒原
+Soviet: Proving Grounds	苏联：试验场
+Soviet: Besieged	苏联：围城
+Soviet: Mousetrap	苏联：捕鼠器
+Soviet: Legacy of Tesla	苏联：特斯拉的遗产
+Soviet: Soviet Soldier Volkov & Chitzkoi	苏联：苏军战士沃尔科夫与契特卡伊
+Soviet: Top o' the world	苏联：世界之巅
+Soviet: Paradox Equation	苏联：悖论方程
+Soviet: Nuclear Escalation	苏联：核升级
+Allies: Harbor Reclamation	盟军：港口重建
+Allies: In the Nick of Time	盟军：千钧一发
+Allies: Caught In the Act	盟军：当场抓获
+Allies: Production Disruption	盟军：破坏生产
+Allies: Negotiations	盟军：谈判
+Allies: Monster Tank Madness	盟军：怪物坦克狂潮
+Allies: Time Flies	盟军：时光飞逝
+Allies: Absolut M.A.D.ness	盟军：绝对疯狂
+Allies: PAWN	盟军：小兵
+Soviet: Testing Grounds	苏联：试验场
+Soviet: Shock Therapy	苏联：休克疗法
+Soviet: Let's Make a Steal	苏联：偷天换日
+Soviet: Test Drive	苏联：试车
+Soviet: Don't Drink The Water	苏联：请勿饮用此水
+Soviet: Situation Critical	苏联：形势危急
+Soviet: Brothers in Arms	苏联：血脉相连
+Soviet: Deus Ex Machina	苏联：天外救星
+Soviet: Grunyev Revolution	苏联：格鲁涅夫革命
+Please set the difficulty level. It will be used throughout this\rcampaign.	请设置难度等级，该设置将贯穿整个战役。
+Find Einstein.	找到爱因斯坦。
+
+# Full RA string sweep (reference translation + runtime capture).
+Clear the way for the convoy	为运输车队清除障碍
+Convoy approaching	运输队到了
+ALLIES	盟军
+SOVIET	苏联
+Destroy all bridges	摧毁所有桥梁
+Tanya was killed	谭雅被杀了
+Destroy all Soviet units and structures	摧毁苏联所有部队和建筑
+Please insert CD 1 (RED ALERT DISK 1) into the CD-ROM drive.	请将第一张CD1(RED ALERT CD #1)放入光驱中
+Get Spy into War Factory	使间谍进入战争工厂
+Destroy all SAM sites	摧毁所有防空导弹阵地
+Please set the difficulty level.	请设置游戏难度.
+Please set the difficulty level. It will be used throughout this\rcampaign.	请设置战役难度。它将在整个战役中被使用。
+Get spy into enemy tech center	让间谍进入敌人的技术中心
+Please insert CD 2 (RED ALERT DISK 2) into the CD-ROM drive.	请将第二张CD 2(RED ALERT CD#2）放入光驱中
+Capture all Tech centers	占领所有的技术中心
+Destroy the Iron Curtain	摧毁铁幕
+Use engineers to operate computers	让工程师去使计算机运转起来
+Turret deactivated	炮塔已失效
+Get a spy into Command Center	让一个间谍进入敌人的指挥中心
+Clear the naval channel	消灭河道上的敌人
+Bring Kosygin back to your base	将科西金带回你的基地
+Kosygin killed	科西金被杀
+Get engineers to control computers	让工程师去控制敌人的计算机
+Get Einstein to the helicopter	使爱因斯坦登上直升运输机。
+Soviet forces are trying to retake the\rpass you cleared for our convoys. Don't\rlet this happen. Hold the pass and\rprevent the Soviets from taking this vital\rarea. Destroy all Soviet units and\rbuildings in this region.	苏联试图夺回你为补给运输队清除的路段。\r粉碎苏联的企图，坚守这块重要的阵地。\r摧毁该区域的所有苏联设施。
+Priority One is to establish a base and\rget your spy into one of the Soviet tech\rcenters in the base across the gulf. Data\ron the Iron Curtain is in there and we\rneed it. Once you get the data complete\ryour mission...wipe out everything.	首先建立一个基地，然后派间谍到敌方海\r湾附近的技术中心去窃取敌人的“特种装\r甲生成器”技术情报，然后消灭敌人所有\r的作战部队和建筑！
+To play Red Alert via the internet you must be connected to an internet services\rprovider and be registered with Planet Westwood	通过Internet玩"Red Alert"你必须同一个Internet服务\r提供者进行联系，并用Planet Westwood进行登记.
+Kosygin has indicated that this is the site\rof Stalin's main atomic weapons plant.\rUse extreme care in approaching the\rSoviet base -- we don't know if any\ratomic bombs are armed yet. Take the\rfacility off-line and then destroy any\ratomic weapons that exist.	科西金透露这一地区是敌方最主要的\r核武器制造工厂，接近敌人的基地必须非常小\r心，因为还不知道敌人的核武器是否已经瞄准\r什么目标。切断敌人的能源供应，然后消灭敌\r人的核武器设施。
+You must defend a Soviet convoy that is\rmoving through Allied occupied territory.\rUsing the new MIG jet and a complement\rof Yaks, get the convoy through the area\rintact.\r\rBe careful -- your resources for this\rmission are very limited. If at least one\rtruck makes it through to the other side,\rthe mission will be a success.	你必须保护正在盟军占领区运行的苏联护航。\r使用新的MIG喷气机以及辅助的Yaks战\r斗机，使得护航舰队安全的通过该地区。注意\r你对于这次任务的资源是非常有限的，只要有\r一辆卡车穿过敌军势力到达另外一边，这次任\r务就成功的。
+Our assault on the USSR is underway,\ralthough our efforts are being hindered by\rlarge pockets of soviet armor. To counter\rthis we need to move warships up the\rVolga river, but there is a bottleneck near\rVolograd which you must clear so our\rnaval vessels can move in. Good Luck.	我军对苏联的进攻正在进行，但大批苏军装甲部队严重\r阻碍了攻势。为此我们需要让战舰沿伏尔加河溯流而上，\r但伏尔加格勒附近有一处咽喉要道，你必须将其清除，\r好让海军舰艇通过。祝你好运！
+This is it -- the final confrontation! The\rSoviets have nowhere to run now. The\ronly thing that remains is to topple the\rSoviet seat of power. Destroy everything\rto make sure that no one takes Stalin's\rplace. No sorrow. No pity. No remorse.	最终的决战到了！敌军已无处可逃。你唯一要\r做的是推翻敌人的政权，摧毁所有的东西，不\r能让任何人取代其首脑而同盟军作对。无须哀\r惜，怜悯，自责。
+LANDCOM 16 HQS.\rTOP SECRET.\rTO: FIELD COMMANDER A9\r\rCONGRATULATIONS. CAPTURING TECH\rCENTERS HAS REVEALED AN\rUNDERGROUND WEAPONS FACILITY.\rPLACE EXPLOSIVE CHARGES ON ALL\rGENERATORS. RESULTING EXPLOSIONS\rSHOULD DESTROY FACILITY.\rGET OUT BEFORE NERVE GAS IS USED.\r\rTRANSMISSION ENDS.	16号文件最高机密至：\rA9军团\r\r恭喜。占领敌人的技术中心后发现一个\r地下的武器设施。将炸弹放在所有的\r发电机旁，以炸毁整个设施。\r必须抓紧时间在敌人施放神经毒气前出来。
+Game versions incompatable. To make sure you have the latest version, visit www.westwo	游戏版本不兼容。确保你有最新的游戏版本，访问www.westwood.com
+Keep the Chronosphere on-line	让超时空传送仪保持工作状态
+Restore full power	恢复完整的能量供给
+Destroy Sub Pens	摧毁所有的造船厂
+Defend Command Center	守卫指挥中心
+Disrupt Allied communications	破坏盟军的通讯设施
+Get engineers to coolant stations!	让工程师使冷冻机运转起来！
+Re-program all generator computers	改变动力系统计算机的程序
+Charge placed on Generator	把炸弹放到发电机旁
+Objective 2 Complete	任务2完成
+Get the convoy across the map	让护航队通过地图区域
+Destroy Allied naval base	摧毁盟军的海军基地
+Secure the middle island	占领中间的那个小岛
+Capture Radar Dome	占领敌人的通讯中心
+Destroy all Allied units and structures	消灭所有的盟军军队，摧毁所有的盟军建筑
+Get trucks to other shore	让运输车队到达对面的海岸
+Kill the enemy spy	杀死敌人的间谍
+Destroy civilian forces and town	消灭所有的反抗力量和城镇
+Base	基地
+Time:	时间:
+Objective %d Complete	任务 %d 完成
+ Bases	 基地
+ Ore Regenerates	 矿物再生
+ Crates	 箱子
+Time:%d:%d	时间: %d:%d
+Allow incoming pages	允许传入呼叫
+Drum	战鼓
+Fona	福娜
+HARVESTER for your troubles.	采矿车给你添麻烦了。
+JP	JP
+Jebediah Smith?	杰迪代亚·史密斯？
+Page Clan	呼叫氏族
+Page User	呼叫用户
+Page was successful.	呼叫成功。
+Repair the bridge to gain access to the Genesis Pit.	修复桥梁以进入创世坑。
+Solar Array	太阳能阵列
+Stop the patrol from alerting the base!	阻止巡逻队惊动基地！
+Tan	坦
+Welcome stranger! Surely the divine one	欢迎，陌生人！神圣的存在……
+off now.  Extraction in T minus two minutes.	现在撤离。T 减两分钟后撤离。
+that we aid these Civilians.  We cannot refuse.	我们必须援助这些平民。不能拒绝。
+you can re-dial your provider and continue the game as normal provided the other	只要对方仍在，你可以重新拨号连接服务商并继续正常游戏。
+
+# Runtime sweep: remaining untranslated mission text.
+Get to other side of facility	到达设施另一端
+We've lost contact with one of our outposts. Before it went off-line, we recieved a brief communique about giant ants. We're unsure what to make of this report, so we want you to investigate.@@Scout the area, bring the outpost back on-line, and report your findings. If there is a threat, reinforcements will be sent in to help you.@@Keep the base functional and radio contact open -- we don't want to lose the outpost again.	我们与一处前哨站失去了联系。它断线前发来\n一份关于巨型蚂蚁的简短通报。我们无法判断\n这份报告的可靠性，希望你前往调查。@@侦察周边区域，恢复前哨站运转，并汇报你的\n发现。若确实存在威胁，我们会派增援协助你。@@保持基地运作、无线电畅通——我们不想再次\n失去这座前哨站。
+Who would've believed it -- Giant Ants.@@Now that your MCV has arrived, we must evacuate the civilians in the area -- they don't stand a chance against these ants.@@There are two villages in your immediate area. Locate them and evacuate the civilians to the island in the northwest. You'll also have to take out all the bridges in this area to stop the ants from completely overrunning you.@@You must destroy the bridges, and evac at least one civilian from each town for the mission to be a success.	谁会相信——巨型蚂蚁。@@既然你的基地车已经抵达，我们必须疏散当地\n平民——他们根本不是这些蚂蚁的对手。@@你附近有两座村庄。找到它们，把平民撤往\n西北方向的岛屿。你还必须摧毁该地区所有\n桥梁，阻止蚂蚁彻底淹没你的部队。@@摧毁所有桥梁，并从每座城镇至少救出一名\n平民，任务即告成功。
+The source of the ant's activity has been pinpointed in this area. We suspect that their nests are in this area -- they must be destroyed @@A team of civilian specialists are en-route to your location. Use them to gas all the ant nests in the area. In addition, destroy all ants that you encounter.@@Be careful -- these things can chew through anything. Good luck.	蚂蚁活动的源头已在本地区锁定。我们怀疑\n它们的巢穴就在这里——必须将其彻底摧毁。@@一支平民专家小队正前往你的位置。\n用他们向所有蚁巢施放毒气。此外，\n消灭你遇到的所有蚂蚁。@@小心——这些东西能啃穿任何障碍。\n祝你好运。
+We've discovered a series of tunnels underneath the ruined base. Now that we've cut off their escape routes, the ants have nowhere left to run to.@@Perform a sweep and clear of all the tunnels, and find the cause of these abominations. Destroy anything that isn't human!@@The power to the tunnel lights has been knocked out, which will limit visibility. Find the generator controls, and you can re-activate the lights.	我们在废墟基地下发现一系列隧道。\n退路已被切断，蚂蚁无处可逃。@@清扫所有隧道，查明这些怪物的根源。\n凡非人类者，一概消灭！@@隧道照明电源已被破坏，视野受限。\n找到发电机开关即可恢复照明。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+A critical supply convoy is due through this area in 25 minutes, but Soviet forces have blocked the road in several places. Unless you can clear them out, those supplies will never make it to the front. The convoy will come from the northwest, and time is short so work quickly.	25分钟内一支重要补给车队将经过此地，\n但苏军在多处路段设障。若不清除，\n补给无法抵达前线。车队从西北方向来，\n时间紧迫，务必迅速行动。
+LANDCOM 16 HQS.@TOP SECRET.@TO: FIELD COMMANDER A9@@INTELLIGENCE RECON SHOWS HEAVY SOVIET MOVEMENT IN YOUR AREA. NEARBY BRIDGES ARE KEY TO SOVIET ADVANCEMENT. DESTROY ALL BRIDGES ASAP. TANYA WILL ASSIST. KEEP HER ALIVE AT ALL COSTS.@@CONFIRMATION CODE 1612.@@TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9。@@侦察显示你所在区域苏军调动频繁。\n附近桥梁是苏军推进的关键，立即摧毁所有\n桥梁。谭雅将协助你，必须不惜一切保证她的\n安全。@@确认代码1612。@@通讯结束。
+LANDCOM 16 HQS.@TOP SECRET.@TO: FIELD COMMANDER A9@@INTELLIGENCE RECON SHOWS HEAVY SOVIET MOVEMENT IN YOUR AREA. NEARBY BRIDGES ARE KEY TO SOVIET ADVANCEMENT. DESTROY ALL BRIDGES ASAP. TANYA WILL ASSIST. KEEP HER ALIVE AT ALL COSTS.@@CONFIRMATION CODE 1612.@@TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9。@@侦察显示你所在区域苏军调动频繁。\n附近桥梁是苏军推进的关键，立即摧毁所有\n桥梁。谭雅将协助你，必须不惜一切保证她的\n安全。@@确认代码1612。@@通讯结束。
+Soviet forces are trying to retake the pass you cleared for our convoys. Don't let this happen. Hold the pass and prevent the Soviets from from taking this vital area. Destroy all Soviet units and buildings in this region.	苏军企图夺回你为车队打通的隘口，\n绝不能让他们得逞。守住隘口，阻止苏军占领\n这一要地，歼灭该地区所有苏军单位和建筑。
+Rescue Tanya. Your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet Base where he will hijack a truck and free Tanya. With Tanya's help, take out the air defenses on the island and a Chinook will arrive to rescue her. Then destroy all remaining Soviet buildings and units.	营救谭雅。你的间谍可以绕过除军犬外的任何\n敌方单位而不被发现。让他潜入附近苏军\n基地的兵工厂，劫持一辆卡车并救出谭雅。\n在谭雅协助下摧毁岛上的防空设施，\n随后会有支奴干直升机前来接应。之后摧毁\n所有剩余的苏军建筑与单位。
+Rescue Tanya. Your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet Base where he will hijack a truck and free Tanya. With Tanya's help, take out the air defenses on the island and a Chinook will arrive to rescue her. Then destroy all remaining Soviet buildings and units.	营救谭雅。你的间谍可以绕过除军犬外的任何\n敌方单位而不被发现。让他潜入附近苏军\n基地的兵工厂，劫持一辆卡车并救出谭雅。\n在谭雅协助下摧毁岛上的防空设施，\n随后会有支奴干直升机前来接应。之后摧毁\n所有剩余的苏军建筑与单位。
+Rescue Tanya. Your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet Base where he will hijack a truck and free Tanya. With Tanya's help, take out the air defenses on the island and a Chinook will arrive to rescue her. Then destroy all remaining Soviet buildings and units.	营救谭雅。你的间谍可以绕过除军犬外的任何\n敌方单位而不被发现。让他潜入附近苏军\n基地的兵工厂，劫持一辆卡车并救出谭雅。\n在谭雅协助下摧毁岛上的防空设施，\n随后会有支奴干直升机前来接应。之后摧毁\n所有剩余的苏军建筑与单位。
+Priority One is to establish a base and get your spy into one of the Soviet tech centers in the base across the gulf. Data on the Iron Curtain is in there and we need it. Once you get the data complete your mission... wipe out everything.	首要任务是建立基地，派间谍潜入海湾对岸的\n苏军科技中心。铁幕资料就在那里，\n必须取得。拿到资料后即完成任务——把所有\n东西夷为平地。
+Priority One is to establish a base and get your spy into one of the Soviet tech centers in the base across the gulf. Data on the Iron Curtain is in there and we need it. Once you get the data complete your mission... wipe out everything.	首要任务是建立基地，派间谍潜入海湾对岸的\n苏军科技中心。铁幕资料就在那里，\n必须取得。拿到资料后即完成任务——把所有\n东西夷为平地。
+LANDCOM 16 HQS.@TOP SECRET.@TO: FIELD COMMANDER A9@@INTERCEPTION OF SOVIET COMMUNIQUE INDICATES THEIR IRON CURTAIN RESEARCH WAS SET BACK BY ESPIONAGE. EXCELLENT WORK, COMMANDER!@@COMMUNIQUE WAS TRACED BACK TO SECRET SOVIET BASE IN BORNHOLM. INVESTIGATE POSSIBLE CONNECTION WITH IRON CURTAIN RESEARCH. CAPTURE RADAR CENTER AND DESTROY SUB PRODUCTION CAPABILITY.@@CONFIRMATION CODE 1138.@@TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9。截获的苏军通讯表明，他们的铁幕研究因\n间谍活动受挫。干得漂亮，指挥官！\n通讯溯源至博恩霍尔姆的苏军秘密基地。\n调查其与铁幕研究的关联，占领雷达中心并\n摧毁潜艇生产能力。确认代码1138。\n通讯结束。
+Our latest technology, the Chronosphere, is housed in this research station. The timer represents the appointed time for the completion of a vital experiment. The Soviets have learned of this and are moving in. Protect the Chronosphere and the Advanced-Tech research center. Make sure the base is fully powered at the appointed time. If not, all will be lost!	我们最新的科技——超时空传送仪——就\n安置在这座研究站里。计时器显示的正是关键\n实验预定完成的时刻。苏军已得知此事，\n正在向我方推进。保护超时空传送仪与高科技\n研究中心，并确保在预定时刻基地供电充足。\n否则，一切都将付诸东流！
+Our latest technology, the Chronosphere, is housed in this research station. The timer represents the appointed time for the completion of a vital experiment. The Soviets have learned of this and are moving in. Protect the Chronosphere and the Advanced-Tech research center. Make sure the base is fully powered at the appointed time. If not, all will be lost!	我们最新的科技——超时空传送仪——就\n安置在这座研究站里。计时器显示的正是关键\n实验预定完成的时刻。苏军已得知此事，\n正在向我方推进。保护超时空传送仪与高科技\n研究中心，并确保在预定时刻基地供电充足。\n否则，一切都将付诸东流！
+One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We wish to "extract" him from the Riga compound, where he is stationed. @@Use a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, get him back to your base any way you can.	斯大林首席核战略家弗拉基米尔·柯西金有意\n叛逃。他掌握的斯大林核战略情报对我们极为\n宝贵。我们要把他从驻地里加营地「转移」\n出来。派间谍潜入苏军指挥中心与柯西金接触；\n他离开大楼后，不惜一切把他带回我方基地。
+One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We will extract him from the Riga compound where he is stationed. @@Use a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, guide him back to your base any way you can.	斯大林首席核战略家弗拉基米尔·柯西金有意\n叛逃，他掌握的情报对我们极为宝贵。\n要把他从驻地里加营地转移出来。@@派间谍潜入苏军指挥中心与柯西金接触，\n他离开大楼后，不惜一切把他带回我方基地。
+Kosygin has indicated that this is the sight of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed yet. Take the facility off-line and then destroy any atomic weapons that exist.	柯西金指出，这里就是斯大林主要原子武器\n工厂的所在地。接近苏军基地时务必万分谨慎\n——我们不知道是否已有原子弹处于待发状态。\n先让设施瘫痪，再摧毁其中所有核武器。
+Now that the complex has been infiltrated, the launch control centers must be deactivated. Get your engineers to the control centers and deactivate them before the missiles reach their targets.@@Enemy technicians can help in locating the control centers if they are kept alive.	设施已被渗透，现在必须关闭发射控制中心。\n让工程师赶在导弹命中目标前抵达并关闭它们。\n若能保全敌方技术人员，他们可协助定位\n控制中心。
+Our assault on the USSR is underway, although our efforts are being hindered by large pockets of soviet armor. To counter this we need to move warships up the Volga river, but there is also a bottleneck near Volograd which you must clear so our naval vessels can move in. You have one hour. Good Luck.	我军对苏联的进攻正在进行，但大批苏军\n装甲部队阻碍了攻势。需让战舰沿伏尔加河\n溯流而上，但伏尔加格勒附近有一处咽喉要道\n必须清除，海军舰艇才能通过。你有一小时。\n祝你好运。
+Our assault on the USSR is underway, although our efforts are being hindered by large pockets of soviet armor. To counter this we need to move warships up the Volga river, but there is also a bottleneck near Volograd which you must clear so our naval vessels can move in. You have one hour. Good Luck.	我军对苏联的进攻正在进行，但大批苏军\n装甲部队阻碍了攻势。需让战舰沿伏尔加河\n溯流而上，但伏尔加格勒附近有一处咽喉要道\n必须清除，海军舰艇才能通过。你有一小时。\n祝你好运。
+Rumors abound that the Soviet Iron Curtain is nearing completion. In addition, an even more powerful version of that weapon is also in the works. One research facility is more protected than the rest - find out why. Capture all technology centers, and destroy any Iron Curtain prototype that you encounter.@Our newly developed Longbow Helicopter should be able to assist your attacks.	有传言称苏军铁幕即将完成，更强大的版本\n也在研发。其中一座研究设施戒备格外森严\n——要查明原因。占领所有科技中心，\n遇到铁幕原型就摧毁它。@@我们新研制的长弓直升机可支援你的进攻。
+LANDCOM 16 HQS.@TOP SECRET.@TO: FIELD COMMANDER A9@@CONGRATULATIONS. CAPTURING TECH CENTERS HAS REVEALED AN UNDERGROUND WEAPONS FACILITY. PLACE EXPLOSIVE CHARGES ON ALL GENERATORS. RESULTING EXPOSIONS SHOULD DESTROY FACILITY.@GET OUT BEFORE NERVE GAS IS USED.@@TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9@@恭喜你。占领科技中心后，我们发现了一座\n地下武器设施。在所有发电机上安放炸药，\n引发的爆炸应能摧毁整座设施。@在神经毒气\n释放前撤离。@@通讯结束。
+This is it -- the final confrontation! The Soviets have no where to run now. The only thing that remains is topple the Soviet seat of power. Destroy everything to make sure that no one takes Stalin's place. No sorrow. No pity. No remorse.	决战时刻到了！苏军已无处可逃，只剩推翻其\n权力核心。摧毁一切，别让任何人取代斯大林。\n不悲伤，不怜悯，不留情。
+A Soviet convoy of Sarin nerve gas has stopped at a riverside outpost for refuelling. This is a perfect opportunity to destroy the Sarin shipment, and remove the Soviet threat in the area.@@Use your forces to destroy the convoy trucks and the base. It is imperative that none of the convoy trucks escape.@@The Soviets keep their convoy information in their radar center. If a spy was to infiltrate the facility, it may help us locate the convoy escape routes.	一支运送沙林毒气的苏军车队停在河岸哨站\n加油。这是摧毁这批毒气、消除当地苏军\n威胁的绝佳机会。@@率部摧毁车队卡车和基地，绝不能让一辆卡车\n逃脱。@@苏军把车队情报存放在雷达中心。派间谍潜入，\n或可找到车队逃跑路线。
+We've traced the convoy's route to this underground facility. We suspect that this is a hidden access to the Soviet's main Sarin plant. @@Lead your troops through the tunnels and remove any opposition you may find. Be careful -- the Soviets are conducting all kinds of research in this facility, and we don't know what they may throw at you.@@Use spies to scout and infiltrate factories where they can steal vehicles.@@The mission is complete when your forces reach the far exit of the facility.	我们追踪车队来到这座地下设施，怀疑这里是\n苏军主要沙林工厂的秘密入口。@@率部队穿过隧道，消灭沿途抵抗。小心——\n苏军在此进行各种研究，谁也不知道他们会\n拿出什么武器。@@派间谍侦察并潜入工厂盗取车辆。@@部队抵达设施另一端出口即完成任务。
+We have infiltrated the Soviet's Sarin facility. However, the main entrance is guarded by a wall of Tesla coils. We can't move a large force in until they are taken down.@@Infiltrate the power grid to the east and destroy the power plants. Once done, reinforcements will arrive. @@Destroy the Soviet compound, but capture all of the Sarin processor buildings intact -- we can't have a chemical spill.	我们已渗透苏军沙林设施，但正门被一排磁暴\n线圈封锁。必须先摧毁它们，大部队才能进入。@@破坏东侧电网，摧毁发电厂，随后援军抵达。@@摧毁苏军基地，但必须完整占领所有沙林加工\n建筑——不能发生化学品泄漏。
+With the fighting fast approaching Athens, Stavros has insisted that he be allowed to survey the damage in his own hometown in Greece. @@You must escort Stavros through the town and to a nearby friendly outpost. Once you reach it, evacuate Stavros to safety.@@If anything should happen, get Stavros to safety any way possible. He must be kept alive.	战火逼近雅典，斯塔夫罗斯坚持要亲自查看\n希腊家乡的灾情。@@你必须护送他穿过城镇，到达附近的友军哨站，\n再将他安全撤离。@@若情况有变，也要不惜一切把他送到安全地带。\n他必须活着。
+Soviet forces are moving into rural Athens, threatening the civilian population. Evacuate at least one person from each of the four towns to the island in the northeast of the map. @@The civilians are hiding in the town churches, and will only come out when you enter the town. Get in, get them out of the town, and to the island.@@The civilians are your primary objective here -- removing the Soviet threat is optional.	苏军正向雅典郊外推进，威胁平民。\n每座城镇至少救出一人，送到地图东北方的\n岛屿。@@平民藏在镇上教堂里，只有你进入城镇才会\n出来。进去、带出城镇、送上岛。@@平民是首要目标——消灭苏军是可选任务。
+Soviet activity in Siberia is increasing. A large shipment of atomic material is on its way through this area, and we need it stopped. Destroy all of the Soviet convoy trucks and prevent the Soviets from furthering their atomic testing.@@Be careful of the convoy truck cargo -- atomic material is highly unstable.@@The mission is complete when all the convoy trucks from each of the seven convoys have been destroyed.	苏军在西伯利亚活动加剧，一批核材料正途经\n此地，必须拦截。摧毁所有苏军车队卡车，\n阻止其核试验。@@小心车队货物——核材料极不稳定。@@七支车队的所有卡车均被摧毁后即完成任务。
+The convoys have been traced back to a Soviet atomic processing station. We need this facility destroyed, and all of the nuclear cargo safely neutralized.@@Establish your base, and destroy the Soviet processing center. In addition, no Soviet convoy trucks must be allowed to leave the area -- we can't have our operations into Moscow threatened by nuclear attack.	车队行踪已追溯到一座苏军核材料加工站。\n必须摧毁该设施，并安全处置所有核货物。@@建立基地，摧毁苏军加工中心。同时不能让\n任何苏军卡车离开——我们的莫斯科行动不能\n受到核打击威胁。
+The last of the Soviet's Siberian forces have wandered out onto the ice wastes, where they've established a base. Finish off their fortifications so our Allied forces will have no trouble moving through this area on their way to Moscow.@@The mission is complete when all Soviet forces and structures are destroyed.	苏军西伯利亚残部已流窜到冰原并建立基地。\n摧毁其防御工事，让盟军能顺利穿过此地向\n莫斯科推进。@@消灭所有苏军部队和建筑即完成任务。
+TO: FIELD COMMANDER A9@RE: TANYA COVERT OP.@@SOVIETS HAVE DISCOVERED OUR ATTEMPT TO HINDER NEW WEAPON DEVELOPMENT. TANYA IN JEOPARDY. HOWEVER, MISSION MUST BE COMPLETED. ALL SOVIET RESEARCH CENTERS MUST BE DESTROYED.@@REINFORCEMENTS WILL BE PROVIDED WHEN POSSIBLE. EXPECT SOME HELP FROM FORCES AMONG THE LOCALS.@@COMPLETE MISSION, AND GET TANYA BACK IN ONE PIECE.	致：野战指挥官A9。事由：谭雅秘密行动。@@苏军发现我们试图阻止其新武器研发，\n谭雅陷入危险，但任务必须完成：摧毁所有\n苏军研究中心。@@援军将在可能时派出，当地人也会提供帮助。@@完成任务，并把谭雅完整带回。
+The situation is critical! The Soviets have taken over a small research base in the north. During the conflict, a chronosphere was badly damaged. We fear it could explode.@@Inside the base is a group of scientists that were captured during the takeover. They must be rescued before the chronosphere explodes. Fight your way back into the base and retrieve them.@@Be careful -- there is only one way in and out of the base, a lone bridge. It must be protected to ensure evacuation.	情况危急！苏军占领了北方一座小型研究基地，\n交火中一台超时空传送仪严重受损，\n恐有爆炸危险。@@基地内有一批被俘科学家，必须在爆炸前救出。\n打回基地，把他们带出来。@@小心——基地只有一座桥进出，必须守住它以\n保障撤离。
+The Soviets are beginning construction of a new class of submarine capable of launching sea-to-ground missiles. We don't have to tell you the amount of devestation these could cause.@@Take a small squad of troops and infiltrate their power grid. When it is down, additional reinforcements will be sent in.@@When ready, head north and destroy their Sub pen, preventing further construction of these subs. If any are built, they must not be allowed to escape!	苏军开始建造一种可发射潜地导弹的新型潜艇。\n无需多言它能造成多大破坏。@@带一小队人潜入其电网，断电后援军即到。@@准备好后向北推进，摧毁潜艇基地，\n阻止继续建造。若已有潜艇建成，绝不能让\n它们逃走！
+General Stavros has elected you to lead an attack on a strategic harbor the Soviets have overrun and fortified.@@You will have to move quickly, for the minute that the Soviets realize that you are in the area, all hell will break loose.@@The nearby town is somewhat sympathetic to the Soviet cause so you may want to keep close watch on them. If any of them try to inform the Soviets of your presence, you have permission to terminate the informants.	斯塔夫罗斯将军指派你进攻苏军占领并设防的\n战略港口。@@必须迅速行动——苏军一旦发现你在这里，\n就会天翻地覆。@@附近小镇偏向苏军，务必盯紧。若有人向苏军\n通报你的行踪，你有权清除这些告密者。
+The Soviets are planning an A-bomb strike on London. Their silos are located on an island that has only one beach access point, which is guarded. We could air lift in units, but SAM sites on nearby islands prevent this. Our only option is the Chronotank.@@Use the tank's ability to chronoshift itself to destroy the radar domes that control the SAM sites. Once dealt with, Tanya will arrive to soften the large island's defenses. With power down, an MCV will arrive to help you destroy the missile site.	苏军计划用核弹袭击伦敦。发射井在一座仅有\n一处海滩入口的岛上，防守严密；附近岛屿的\n防空导弹阵地使空运不可行。唯一办法是使用\n超时空坦克。@@用其传送能力摧毁控制防空阵地的雷达站，\n谭雅随后抵达削弱防御。断电后基地车到来，\n助你摧毁导弹阵地。
+Dr. Demitri, creator of a new Soviet Super Tank, wants to defect. We planned to extract him while the Soviets were testing their new weapon, but something has gone wrong.@@The Super Tanks are out of control, and Demitri is missing -- likely hiding in the village to the far south. Find our outpost and start repairs on it, then find and evacuate Demitri. @@As for the tanks, we can reprogram them. Send a spy into the Soviet radar dome in the NE, turning the tanks on their creators.	新型苏军超级坦克的研制者德米特里博士想要\n叛逃。我们原想在苏军测试新武器时接应他，\n但出了岔子。@@超级坦克失控，德米特里失踪——很可能藏在\n最南端的村庄。找到我方哨站并修复它，\n然后找到并撤离德米特里。@@至于坦克，可以重新编程。派间谍潜入东北方\n苏军雷达站，让坦克倒戈。
+Acting on misinformation we've provided, the Soviets have sent a division into our area to deal with what they think is a heavy weapons facility. It's not -- it's a fake, but we want them to believe it's real.@@Defend our fake base until reinforcements can arrive to assist you. When they arrive, destroy their radar dome to prevent reinforcements, then finish them off.	根据我们提供的假情报，苏军派一个师进入\n我方区域，以为这里是一座重武器设施。\n其实是假的，但我们要让他们信以为真。@@守住假基地直到援军抵达。援军到达后摧毁其\n雷达站切断增援，然后歼灭他们。
+A Soviet force has holed up in a small town, threatening to kill a hostage every 5 minutes until their demands are met. We do not negotiate with terrorists -- explain this to them.@@Locate the hostages, free as many of them as you can, and get them safely to a nearby abandoned church. Once done, return to your drop-off point, signal for reinforcements, and finish off the Soviet forces.	一股苏军部队盘踞小镇，威胁每5分钟杀死\n一名人质，直到要求得到满足。我们不与\n恐怖分子谈判——去告诉他们。@@找到人质，尽可能多地解救并安全送到附近\n废弃教堂。完成后返回空投点，呼叫援军，\n消灭苏军部队。
+Covert Order 24-H:@@The Soviets are developing a new tank that sends shockwaves throughout the area, damaging everything around it. We must halt development of this weapon.@@Direct your spy into all 3 Soviet Intel centers, which will reveal the location of the tank's remote control station. Once found, destroy it. This will stop production of the tanks, allowing you to destroy the facility.@@The Soviet tank's are protected by the Iron Curtain -- be sure to destroy it.	秘密命令24-H：@@苏军正在研发一种能向四周释放冲击波、\n摧毁周围一切的新式坦克。我们必须阻止这种\n武器研制成功。@@派间谍潜入全部三座苏军情报中心，\n即可获知坦克遥控站的位置。找到后将其摧毁，\n坦克的生产便会停止，你就能摧毁该设施。@@苏军坦克受铁幕保护——务必先摧毁铁幕。
+Einstein is held somewhere within this Soviet complex.  Infiltrate the compound and find Einstein.  Once found, evacuate him via helicopter. Einstein and Tanya must be kept alive. Beware of the Soviet's Tesla Coil weapons -- destroy power plants to take the weapons off-line.	爱因斯坦被关押在这座苏军设施内的某处。\n潜入基地找到他，找到后用直升机将其撤离。\n爱因斯坦和谭雅必须安然无恙。当心苏军的\n磁暴线圈——摧毁发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Your final test is at hand. The destiny of the Soviet union rests on the shores of England. Here lies the final resting place of the Allies pitiful resistance. Crush them and attain your place at the right hand of Stalin.	最终考验到了。苏联的命运取决于英格兰海岸。\n那里是盟军可怜抵抗的最后归宿。粉碎他们，\n在斯大林身边赢得你的位置。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+A pitiful excuse for resistance has blockaded itself in this village. Stalin has decided to make an example of them. Kill them all and destroy their homes. You will have Yak aircraft to use in teaching these rebels a lesson.	一群乌合之众的抵抗者盘踞在这个村庄里。\n斯大林决拿他们杀一儆百。消灭他们所有人，\n摧毁他们的家园。你将拥有雅克战机，\n用它们好好教训一下这些叛乱者。
+Tomorrow, the attack on Germany begins, but today, we must protect our facility from Allied attacks. Keep the Command Center intact at all costs, and destroy any Allied fortification you might find.	明天就要对德国发起进攻，但今天我们必须\n守住设施，防止盟军袭击。不惜一切代价保全\n指挥中心，发现盟军防御工事就将其摧毁。
+Tomorrow, the attack on Germany begins, but today, we must protect our facility from Allied attacks. Keep the Command Center intact at all costs, and destroy any Allied fortification you might find.	明天就要对德国发起进攻，但今天我们必须\n守住设施，防止盟军袭击。不惜一切代价保全\n指挥中心，发现盟军防御工事就将其摧毁。
+An Allied spy has bypassed our security, damaged our base, and is now seeking to escape. Use your attack dogs to track him down and exterminate him. The civilians are aiding the spy and will have set traps for your men. If the spy escapes you, your life is forfeit.	一名盟军间谍绕过警戒、破坏了基地，\n正试图逃跑。用攻击犬追踪并消灭他。\n平民在协助间谍，还会给你的部下设下陷阱。\n若让间谍逃脱，你就以命抵罪。
+The Allied base in this region is proving to be problematic. Your mission is to take it out so that we can begin to move forces through this area. As long as they have communications they will be able to call upon heavy reinforcements.  Crush their communications, and they should be easier to remove.	这一地区的盟军基地成了麻烦。你的任务是\n拔掉它，好让我们能向此地调兵。只要通信\n还在，他们就能召来重型增援。摧毁其通信\n设施，之后解决他们就容易多了。
+The Allied base in this region is proving to be problematic. Your mission is to take it out so that we can begin to move forces through this area. As long as they have communications they will be able to call upon heavy reinforcements.  Crush their communications, and they should be easier to remove.	这一地区的盟军基地成了麻烦。你的任务是\n拔掉它，好让我们能向此地调兵。只要通信\n还在，他们就能召来重型增援。摧毁其通信\n设施，之后解决他们就容易多了。
+Khalkis island contains a large quantity of ore that we need. The Allies are well aware of our plans, and intend to establish their own base there. See to it that they fail. In addition, capture their radar center so we can track Allied activity in this area.	哈尔基斯岛蕴藏大量我们需要的矿石。\n盟军很清楚我们的计划，也打算在那里建立\n基地。务必让他们失败。此外占领他们的雷达\n中心，以便监视这一地区的盟军活动。
+There is a special cargo that needs to be transported to a nearby Soviet base in the northeast. Make sure the trucks reach their destination intact. Along the way, there is a bridge which the Allies may have destroyed. If so, use the Naval options at your disposal. Our attack subs will make short work of any Allied boats you discover.	有一批特殊货物需要运往东北方附近的苏军\n基地。必须确保卡车完好抵达目的地。\n沿途有一座桥可能已被盟军炸毁；若真如此，\n就动用你掌握的海军。我们的攻击潜艇能轻松\n解决你发现的任何盟军舰艇。
+There is a special cargo that needs to be transported to a nearby Soviet base in the northeast. Make sure the trucks reach their destination intact. Along the way, there is a bridge which the Allies may have destroyed. If so, use the Navy at your disposal. Our attack subs will make short work of any Allied boats you discover.	有一批特殊货物要运往东北方向的附近苏军\n基地。确保卡车完好抵达。途中一座桥梁可能\n已被盟军炸毁；若真如此，就动用你手上的\n海军。我们的攻击潜艇能轻松解决发现的任何\n盟军舰艇。
+The Allies have infiltrated one of our nuclear reactors! They have tampered with the core so that a meltdown is imminent within 30 minutes. They must not succeed! Enter the base and find any remaining technicians. Guide them to the 4 coolant stations so they can activate them, then activate the main computer. The security systems have been armed so beware. Kill any Allies you find.	盟军已潜入我方一座核反应堆！他们破坏了\n堆芯，30分钟内就会发生核熔毁，绝不能让\n他们得逞！进入基地，找到所有剩余的技术员，\n带他们启动4座冷却站，然后启动主计算机。\n安全系统已经启动，务必当心，遇到盟军一律\n消灭。
+We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire. You must ensure that the island ceases to be under Allied control.@@Destroy all Allied units on and around the island. The local population has been aiding the Allies as well. There is only one punishment for helping the enemy - Death.	我们侦测到盟军在厄尔巴岛上的活动。\n盟军计划以该岛为跳板进攻苏维埃帝国。\n你必须确保这座岛不再受盟军控制。@@消灭岛上及周边所有盟军单位。当地居民也在\n协助盟军。帮助敌人的下场只有一个——死亡。
+We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire. You must ensure that the island ceases to be under Allied control.@@Destroy all Allied units on and around the island. The local population has been aiding the Allies as well. There is only one punishment for helping the enemy - Death.	我们侦测到盟军在厄尔巴岛上的活动。\n盟军计划以该岛为跳板进攻苏维埃帝国。\n你必须确保这座岛不再受盟军控制。@@消灭岛上及周边所有盟军单位。当地居民也在\n协助盟军。帮助敌人的下场只有一个——死亡。
+The Allied forces have intercepted and destroyed a convoy that carried parts for our secret weapon. One truck remains, but they have captured that last truck and its cargo. This is not acceptable! You are to destroy that truck before the Allies leave the area with it.	盟军截获并摧毁了一支运送秘密武器部件的\n车队。只剩一辆卡车，但他们已连车带货一并\n俘获。这绝不能容忍！必须在盟军把车带出该\n地区之前将其摧毁。
+You must defend a Soviet convoy is moving through Allied occupied territory. Using the new MIG jet and a compliment of Yaks, get the convoy through the area intact.@@Be careful -- your resources for this mission are very limited. If at least one truck makes it through to the other side, the mission will be a success.	你必须护送一支正穿越盟军占领区的苏军车队。\n利用新型米格战机和一支雅克战机编队，\n确保车队完好通过。@@小心——本次任务可用资源极为有限。\n只要至少有一辆卡车抵达另一侧，任务即告\n成功。
+Intelligence indicates that a large portion of the Allied Naval Fleet will stop for refueling at a base in this area. Destroy the fleet and the base. Beware the long range of their cruisers.	情报显示盟军舰队大部将在这一地区的基地\n补给。摧毁舰队和基地。当心他们的巡洋舰\n射程很远。
+Intelligence indicates that a large portion of the Allied Naval Fleet will stop for refueling at a base in this area. Destroy the fleet and the base. Beware the long range of their cruisers.	情报显示盟军舰队大部将在这一地区的基地\n补给。摧毁舰队和基地。当心他们的巡洋舰\n射程很远。
+We have learned the location of the Chronosphere weapon, and we want to capture it. @The Allies have boobytrapped the Chronosphere to explode if approached. Capturing the tech centers BEFORE taking the Chronosphere may allow you to defuse any traps. Use extreme caution.	我们已获知超时空传送仪的位置，打算将其\n夺取。盟军在传送仪上动了手脚，一旦靠近\n就会爆炸。先占领技术中心，再夺取传送仪，\n或许能拆除陷阱。务必万分小心。
+We have another chance to capture the Chronosphere. Take out the Radar Domes to cut the link between them and the Chronosphere. Then capture it!	我们又有机会夺取超时空传送仪。先摧毁雷达\n穹顶，切断它们与传送仪之间的联系，\n然后占领它！
+We have another chance to capture the Chronosphere. Take out the Radar Domes to cut the link between them and the Chronosphere. Then capture it!	我们又有机会夺取超时空传送仪。先摧毁雷达\n穹顶，切断它们与传送仪之间的联系，\n然后占领它！
+Your final test is at hand. The destiny of the Soviet union rests on the shores of England. Here lies the final resting place of the Allies pitiful resistance. Crush them and attain your place at the right hand of Stalin.	最终考验到了。苏联的命运取决于英格兰海岸。\n那里是盟军可怜抵抗的最后归宿。粉碎他们，\n在斯大林身边赢得你的位置。
+Information on our new Advanced Tactical Submarine was leaked to the Allies, and they have invaded our territory, determined to stop us.@@You must stop them. Regain control of our bases as they are revealed by the signal flares. Do not let any Allied attacks stop you.@@We have received word that a detachment of cruisers is on its way here. Once you recover the sub pen, use the new ATS to prevent the cruisers from destroying our operation.	新型先进战术潜艇的情报泄露给盟军，\n他们已入侵我国领土，誓要阻止我们。@@必须阻止他们。按照信号弹指示夺回我方基地，\n不让盟军进攻得逞。@@据报一支巡洋舰分队正在赶来。夺回潜艇基地\n后，用新型战术潜艇阻止巡洋舰摧毁我们的\n行动。
+One of our key European command centers had been sabotaged. The Saboteur has planted charges in key structures, and can detonate them at will. @@If the charges are detonated, our base will be rendered defenseless to the Allied presence in the area, and our command center will fall. You must prevent this.@@Track down the saboteur and eliminate him. Once done, remove the nearby Allied threat and ensure our command center remains intact.	我方一处重要欧洲指挥中心遭到破坏。\n破坏者已在关键建筑安放炸药，可随时引爆。@@一旦引爆，我方基地将在盟军面前失去防御，\n指挥中心也会陷落。必须阻止此事。@@追捕并消灭破坏者，随后清除附近盟军威胁，\n确保指挥中心完好。
+A longtime thorn in our side, the Greek commander Stavros, has finally been cornered. He has taken refuge in an underground bunker full of his Chronosphere technology. Prove to him that no Allied tricks can stop the wrath of the Soviet Union. Track him down, and eliminate him.@@Return with results -- we do not want to hear of his escape... only the creative manner of his demise.@@We have provided you with engineers that, given the opportunity, can use Chronosphere technology. Do not squander them.	长期困扰我们的希腊指挥官斯塔夫罗斯终于被\n围住。他躲进一座藏有超时空技术的地下掩体。\n让他明白，盟军的伎俩挡不住苏军的怒火。\n找到他，消灭他。@@带着结果回来——我们不想听到他逃脱的消息，\n只想知道他死得有多有创意。@@我们给你配备了工程师，有机会就能使用\n超时空技术。别浪费他们。
+Command Directive: 543-Prochnov@@Authorization: Moscow Premier@@Directive : The Allies have stolen vital data on the design of our MIG aircraft. We have learned that the Allies are constructing a Mig of their own with a nuclear payload. We have established a base in the area, now it is up to you to destroy their prototype aircraft and the bases defending it.@@You have been given a group of our new Tesla tanks to facilitate your task. They are irreplacable, so do not waste them.	命令：543-Prochnov@@授权：莫斯科最高指挥部@@指令：盟军窃取了米格战机设计的关键数据。\n据悉他们正制造带核弹头的米格。我方已在该\n地区建立基地，现在由你摧毁其原型机和保卫\n它的基地。@@你获准使用新型磁暴坦克协助行动。\n它们不可替代，切勿浪费。
+The Allies have stolen a new armor plating from us. With it, they can make structures nearly invulnerable. Their processing plant must be destroyed. @@For this critical a mission, we are allowing you access to Soldier Volkov. Use him and his cybernetic dog to sabotage the Allied control center, allowing our units in the southeast access to the alloy facility.@@The mission is a success when Volkov destroys the control center, and our units destroy the alloy facility.	盟军偷走了我们的新型装甲板，有了它他们能\n让建筑近乎无敌。必须摧毁其加工厂。@@这次关键任务准许你使用沃尔科夫。\n派他和他的机械犬破坏盟军控制中心，\n让我方东南部队能进入合金设施。@@沃尔科夫摧毁控制中心、我方部队摧毁合金\n设施后，任务即告成功。
+A critical cargo held in this supply truck must reach the waystation atop this mountain. The way is blocked by Allied squads, but do not let that deter you -- the cargo must reach its destination.@@In addition, the onset of nightfall has brought sub-zero temperatures with it. The Allies are prepared for this -- our units are not. The life expectancy of your troops in these extremes is limited. Infantry may last 20 minutes, while vehicles could survive for up to an hour.@You have little time. Go.	卡车上的重要货物必须送达山顶补给站。\n道路被盟军小队封锁，但不能因此退缩——\n货物必须送达。@@入夜后气温骤降至零下。盟军有准备，\n我们没有。部队在这种环境下的存活时间有限：\n步兵约20分钟，车辆最多一小时。@@时间不多。立即出发。
+TO: Field Commander S7@FROM:Soviet Command@PRIORITY ONE@@We received this garbled transmission from a scout group sent into a suspected Allied test site:@@<TRANSMISSION BEGINS>@All... te.t area di..overed! Chonos... test g... crazy! Weapons... effected by... air units inop... Area unst.ble! Ch...osphere must be affect...@<TRANSMISSION LOST>@@ You are to investigate this. If the Chronosphere is indeed behind it, this is a perfect opportunity to capture it. See that it happens.	致：野战指挥官S7。发自：苏军司令部。\n最优先。@@我们收到侦察小队从疑似盟军试验场发来的\n杂乱电文：@@<通讯开始>@全部…测试区已发现！超时空…\n试验进行中！武器…失效，空中单位失联…\n区域不稳定！传送仪似乎受影响…@@<通讯中断>@@命你调查。若确为超时空传送仪所致，\n正是夺取它的绝佳机会。务必成功。
+The Allies are testing a new air-fuel bomb in this area. Terminate their tests.@@Destroy the Allied presence in the area, but be wary of their test-runs.@@The target coordinates for the tests are kept in their relay station in the western base. If you take control of the station, the location of the tests will be revealed to you.@@The runs themselves can be stopped by destroying the tech center in the northeast base.@@Do not fail us.	盟军正在此地测试新型燃料空气炸弹，\n必须终止其试验。@@消灭该地区盟军，但提防他们的试爆。@@试验目标坐标存放在西面基地的中继站。\n占领该站即可获知试验地点。@@摧毁东北基地的科技中心即可阻止试爆。@@不要让我们失望。
+A small border town has been voicing support for the Allied cause. These people are no longer soviets, but enemies to our great empire. As enemies, they must be destroyed.@@Take Stalin's elite shock troopers and show them the iron might of the Soviet army. No doubt, the rabble will seek help from the minute allied influence in the area.@@Whatever pathetic support they can muster, it will not be enough. Crush them all -- let nothing stop you.	一座边境小镇一直在为盟军摇旗呐喊。\n这些人已不再是苏维埃公民，而是伟大帝国的\n敌人。作为敌人，必须消灭。@@带上斯大林的精锐突击兵，让他们见识苏军的\n钢铁意志。这群乌合之众定会向附近盟军求援。@@他们能拼凑的支援绝不足以阻止你。\n全部碾碎——畅通无阻。
+Stalin wishes to field-test a newly acquired vehicle against the Allied dogs. This vehicle is capable of bending light around it's hull, "phasing" out of the visible spectrum.@@Take this vehicle, and infiltrate the Allied base. For this test, destroy their radar dome and tech center, bringing their communications down. Once you have done this, reinforcements will be sent in to wipe out the base.@@If you do not return with the vehicle intact, do not return at all.	斯大林想用新获得的载具对抗盟军军犬，\n进行实战测试。该载具能使光线绕过车身，\n从可见光谱中“消失”。@@驾驶它潜入盟军基地，摧毁雷达站和科技中心，\n切断其通讯。完成后援军将进入消灭基地。@@若载具不能完好带回，就别回来了。
+Our spy has informed us of a new technology the Allied forces are developing. Stalin wishes to acquire it.@@Use Volkov to steal this prototype vehicle, and make sure they will not be able to reproduce it. Destroy the production facility after stealing the plans for the vehicle, and then bring Stalin his new toy.@@Do not fail us.	间谍报告盟军正在研发一项新技术，\n斯大林想据为己有。@@派沃尔科夫盗取该原型载具，并确保他们无法\n复制。窃取设计图后摧毁生产设施，\n然后把斯大林的新玩具带回来。@@不要让我们失望。
+The allied pigs have developed a new weapon called the Chronotank. This weapon appears to share tehnology with their despised Chronosphere, allowing it to chronoshift by itself.@@They are testing this new weapon on an island that rightfully belongs to the Soviet Empire. New weapon or not, this island will be ours.@@Establish a base and deploy your troops accordingly. The allies have the advantage of a natural ridge barrier, but do not let it stop you. Let no trace of the allies remain on our island.	盟军研制出一种名为超时空坦克的新武器，\n似乎沿用其臭名昭著的超时空技术，\n可自行传送。@@他们正在本属于苏维埃帝国的岛屿上测试。\n不管是不是新武器，这座岛必须归我们。@@建立基地并相应部署部队。盟军占据天然山脊，\n但别被它挡住。岛上不能留下任何盟军痕迹。
+A radical faction of our forces has stolen a biological weapon, threatening to use it on Allied emplacements. Since the weapon is highly unstable, it could destroy us all if released.@@The facility must be destroyed, but the weapon must be neutralized first. Destroy the island's defenses, then use Volkov to assist our scientist in reaching the bio- research center. If either are killed before the weapon is neutralized, the mission is a failure.@@Once the scientist completes his mission, destroy the base.	我方一个激进派系偷走了生物武器，\n威胁用于盟军阵地。该武器极不稳定，\n一旦释放可能毁灭所有人。@@必须摧毁设施，但要先解除武器。摧毁岛屿\n防御，再让沃尔科夫协助科学家抵达生物研究\n中心。若武器解除前任一人身亡，任务即失败。@@科学家完成任务后，摧毁基地。
+The Allies are developing a new Chrono-based weapon at a nearby facility. Crushing them would be a simple matter, but they are well defended, and all our attempts at assault have met with defeat. Time for a new approach.@@Capture the chronosphere, and use it to send an MCV to the large island. Once there, capture the research facility, and destroy the base.@@Use the supply truck to poison the water supply via the waterfalls above the town. With the base dead, it will be easy to capture the chronosphere.	盟军正在附近设施研发新型超时空武器。\n碾碎他们本是小事，但他们防守严密，\n我们历次进攻均告失败。该换个办法了。@@占领超时空传送仪，用它把基地车送到大岛。\n抵达后占领研究设施并摧毁基地。@@用补给卡车经镇上瀑布向下游水源投毒。\n基地瘫痪后，占领传送仪就容易了。
+The Molotov brothers, prominent arms dealers for our comrades in foreign lands, are suspected of having dealings with the Allies. Such an idea is preposterous, but the Molotov brothers have access to sensitive information, and we must know the truth of the matter.@@Use your spy to infiltrate the compound and observe the brothers activities.@@If they are indeed involved with the Allies, return to your drop-off point, signal for reinforcements, and deal with them as all traitors are. Kill them.	莫洛托夫兄弟是我国海外同志的重要军火商，\n涉嫌与盟军有来往。这种想法荒谬，\n但他们掌握敏感情报，我们必须查明真相。@@派间谍潜入庄园，观察兄弟俩的活动。@@若他们确实与盟军勾结，返回空投点呼叫援军，\n按叛徒的下场处置他们。杀了他们。
+The Allies have captured Volkov in an attempt to learn the secrets of his construction. This is not allowed.@@Destroy the four Allied radar sites in the area, allowing us to reactivate our tracking devices and locate Volkov. Once located, send a scientist into the structure to reactivate him. Guide him to our chinook, where he will be airlifted out of the area. Once safe, destroy all Allied forces in the area.@@Hurry. If the Allies discover Volkov's control codes, he will have to be destroyed as well.	盟军俘获了沃尔科夫，企图破解他的制造秘密。\n这绝不允许。@@摧毁该地区四座盟军雷达站，让我们重启追踪\n设备定位沃尔科夫。找到后派科学家进入设施\n重新启动他，引他到我们的支奴干直升机撤离。\n安全后消灭该地区所有盟军。@@动作要快。若盟军破解了沃尔科夫的控制密码，\n他也必须被摧毁。
+Citizens within the Grunyev province have been speaking out against Soviet involvement in Western Europe. Silence them.@@Take a force into the area and eliminate any dissidents. We have recieved reports that the civilians may be armed, but against the might of the Soviet Empire, no force they can muster will protect them.@@See to it that they serve as an example to others. Eliminate them all -- men, women, and children.	格鲁涅夫省的居民公开反对苏联介入西欧。\n让他们闭嘴。@@率部队进入该地区，消灭所有持不同政见者。\n我们收到报告称平民可能持有武器，\n但在苏维埃帝国的力量面前，他们拼凑的武力\n保护不了自己。@@务必让他们成为他人的前车之鉴。全部消灭\n——男人、女人和孩子。
+A Path Beyond (Lg)	另辟蹊径（大）
+A Pattern Of Islands (Large 8 players)	群岛格局（大，8 人）
+A Pattern of Islands (Lg 8 players)	群岛格局（大，8 人）
+Access code error detected.	检测到访问码错误。
+Allied free radar (GPS satellite)	盟军免费雷达（GPS 卫星）
+Allied training tent	盟军训练帐篷
+Are you sure you wish to delete this scenario?	确定要删除这个场景吗？
+Arena Valley Extreme (Mega 8 players)	竞技谷·极限（超大，8 人）
+Artic Wasteland (Mega 8 players)	北极荒原（超大，8 人）
+Ashes To Ashes (Large 6 players)	尘归尘（大，6 人）
+Ashes to Ashes (Lg 6 players)	尘归尘（大，6 人）
+Baptism of Fire (Large 6 players)	战火洗礼（大，6 人）
+Baptism of Fire (Lg 6 players)	战火洗礼（大，6 人）
+Barrier to Entry (Lg)	入门壁垒（大）
+Barrier to entry	入门壁垒
+Behind The lines	敌后
+Big Fish, Small Pond (Large 6 players)	大鱼小塘（大，6 人）
+Big Fish, Small Pond (Lg 6 players)	大鱼小塘（大，6 人）
+Blue Lakes (Large 8 players)	蓝色湖泊（大，8 人）
+Blue Lakes (Lg 8 players)	蓝色湖泊（大，8 人）
+Booby Traps (Mega 8 players)	诡雷（超大，8 人）
+Bridge over the River Grotzny	格罗茨尼河上的桥
+Bridge over the River VizchGoi	维兹霍伊河上的桥
+Brothers in Arms	并肩作战
+C4 before building will explode	建筑前放置 C4 将会爆炸
+Central Conflict Extreme (Mega 8 players)	中央冲突·极限（超大，8 人）
+Chinook will arrive	支奴干直升机会赶到
+Chrono side effects	超时空副作用
+Circles of Death (Mega 8 players)	死亡圆圈（超大，8 人）
+Clear the way!	清出一条路来！
+Cold Front (Med 6 players)	冷锋（中，6 人）
+Cold Front (Medium 6 players)	冷锋（中，6 人）
+Cold Pass (Med 4 players)	寒冷关隘（中，4 人）
+Cold Pass (Medium 4 players)	寒冷关隘（中，4 人）
+Combat Zones (Mega 8 players)	战区（超大，8 人）
+Come this way! Hurry!	这边走！快点！
+Conflict Cove (Sm 4 players)	冲突海湾（小，4 人）
+Conflict Cove (Small 4 players)	冲突海湾（小，4 人）
+Core of the matter	问题的核心
+Crush them all	把他们全部碾碎
+Culloden Moor (Med 8 players)	卡洛登荒原（中，8 人）
+Culloden Moor (Medium 8 players)	卡洛登荒原（中，8 人）
+DESTROY THE TOWN! KILL EVERYTHING!	摧毁城镇！杀光一切！
+Damnation Alley (Mega 8 players)	诅咒小巷（超大，8 人）
+Data recieved & Triangulation complete.	数据已收到，三角定位完成。
+Death Valley (Mega 8 players)	死亡谷（超大，8 人）
+Depth charge catapult	深水炸弹投射器
+Destroy the two missile silos.	摧毁两座导弹发射井。
+Destruction Derby (Mega 8 players)	撞车大赛（超大，8 人）
+Diamonds Aren't Forever (Mega 8 players)	钻石并非永恒（超大，8 人）
+Do you wish to replace the existing scenario named %s?	是否要替换名为 %s 的现有场景？
+Don' approach the Chronosphere!	不要靠近超时空传送仪！
+Don't Drink The Water	别喝这水
+Don't let the Missile Subs escape!	不要让导弹潜艇逃脱！
+Enter Red Alert access code to gain access.	请输入红色警戒访问码以获得准入。
+Equal Shares (Large 4 players)	均分（大，4 人）
+Equal Shares (Lg 4 players)	均分（大，4 人）
+Error - Modem failed to respond to compression command. Your Windows configuration may be incorrect.	错误——调制解调器未能响应压缩命令。你的 Windows 配置可能有误。
+Error - Modem failed to respond to error correction command. Your Windows configuration may be incorrect.	错误——调制解调器未能响应纠错命令。你的 Windows 配置可能有误。
+Fall of Greece 1: Personal War	希腊陷落 1：私战
+Fall of Greece 2: Evacuation	希腊陷落 2：撤离
+Find and evacuate Dr. Demetri.	找到并撤离德米特里博士。
+Find and repair Allied outpost.	找到并修复盟军前哨站。
+Follow me!	跟我来！
+Forest under fire (Lg)	战火中的森林（大）
+Friendly units avoid friendly mines	友军单位避开友军地雷
+Frost Bitten (Mega 8 players)	冻伤（超大，8 人）
+Frozen Valley (Med 6 players)	冰封山谷（中，6 人）
+Frozen Valleys (Medium 6 players)	冰封山谷（中，6 人）
+GPS satelite becomes available	GPS 卫星可用
+Game versions incompatable. To make sure you have the latest version, visit www.westwood.com	游戏版本不兼容。若要确认你使用的是最新版本，请访问 www.westwood.com
+Glacial Valley (Sm 4 players)	冰川谷（小，4 人）
+Glacial Valley (Small 4 players)	冰川谷（小，4 人）
+Gold Coast (Med 6 players)	黄金海岸（中，6 人）
+Gold Coast (Medium 6 players)	黄金海岸（中，6 人）
+Gold Rush (Large 4 players)	淘金热（大，4 人）
+Gold Rush (Lg 4 players)	淘金热（大，4 人）
+Hades Frozen Over (Sm 4 players)	冰封冥界（小，4 人）
+Hades Frozen Over (Small 4 players)	冰封冥界（小，4 人）
+Hamburger Hill (Mega 8 players)	汉堡包山（超大，8 人）
+Head Northeast immediately	立即向东北方向前进
+Help us Please! They are killing kids.	请帮帮我们！他们在杀害孩子。
+Here they come. Please do not attack	他们来了，请不要攻击
+Hind attack helicopter	雌鹿攻击直升机
+Holy Grounds (Mega 8 players)	圣地（超大，8 人）
+Hurry and leave!	赶快离开！
+In the Nick of Time	千钧一发
+Infiltrate Bio-Research facility.	潜入生物研究设施。
+Infiltrate the Radar Dome.	潜入雷达站。
+Insufficient disk space to save a game.  Please delete a previous save to free up some disk space and try again.	磁盘空间不足，无法保存游戏。请删除先前的存档以释放空间后重试。
+Insufficient disk space to save scenario.  Please delete a previous scenario to free up some disk space and try again.	磁盘空间不足，无法保存场景。请删除先前的场景以释放空间后重试。
+Intruder Alert! Release the dogs!	入侵警报！放出军犬！
+Island Plateau (Large 4 players)	岛屿高地（大，4 人）
+Island Plateau (Lg 4 players)	岛屿高地（大，4 人）
+Island Wars Extreme (Mega 8 players)	岛屿战争·极限（超大，8 人）
+Island hoppers (4)	跳岛作战（4）
+Isle of Fury (6-8)	狂怒之岛（6-8）
+Isle of Fury (Lg)	狂怒之岛（大）
+It came from RA! 2:  Rescue!	它来自红警！2：营救！
+It's safe to move now. Let's go.	现在可以安全行动了，我们走。
+Keep off the Grass (Sm)	勿踏草坪（小）
+Keep off the grass	勿踏草坪
+King of the Hills (Lg)	山丘之王（大）
+King of the Hills Extreme (Mega 8 players)	山丘之王·极限（超大，8 人）
+Lake Land (Lg 8 players)	湖泊之地（大，8 人）
+Land Locked (Lg 8 players)	内陆封锁（大，8 人）
+Land Locked (Medium 8 players)	内陆封锁（中，8 人）
+Legacy of Tesla	特斯拉的遗产
+Lesson in Blood	血的教训
+Let us send out our women and children!	让我们把妇女和儿童派出去！
+Let's Make a Steal	咱们去偷一把
+Locate & evacuate with the transport.	找到目标并用运输载具撤离。
+Location of control center is in the	控制中心位于
+Longbow attack helicopter	长弓攻击直升机
+Look for the flares	寻找信号弹
+Mad Tank detonation imminent!	疯狂坦克即将引爆！
+Middle Ground (Med 8 players)	中间地带（中，8 人）
+Middle Ground (Medium 8 players)	中间地带（中，8 人）
+NORTH BY NORTHWEST (4-8)	西北偏北（4-8）
+Naval Conquests (Mega 8 players)	海征服（超大，8 人）
+No more objects of this type are available.	此类型的对象已无可用的了。
+No theme	无主题
+North By Northwest (Lg)	西北偏北（大）
+Nuclear missile, flying down	核导弹下落中
+Nuclear missile, flying up	核导弹上升中
+Nuclear warhead (same as fire)	核弹头（同开火）
+On Your Marks (Medium 4 players)	各就各位（中，4 人）
+On your Marks (Med 4 players)	各就各位（中，4 人）
+Open Warfare (Mega 8 players)	公开交战（超大，8 人）
+Portions of the map that don't fit on the new size will be deleted!  Resize the map?	地图中超出新尺寸的部分将被删除！要调整地图大小吗？
+Powering up vehicle.	载具启动中。
+Prisoners executed.	俘虏已被处决。
+Random Violence (Mega 8 players)	随机暴力（超大，8 人）
+Red Alert was unable to run the registration software. You need to install Westwood Chat from the Red Alert CD to register.	红色警戒无法运行注册程序。你需要从红警光盘安装 Westwood Chat 才能注册。
+Return To Zion (Medium)	返回锡安（中）
+Return to Zion (Lg)	返回锡安（大）
+Ring of Land (Lg)	环陆（大）
+River Crossing (Sm 4 players)	渡河（小，4 人）
+River Crossing (Small 4 players)	渡河（小，4 人）
+River Rampage (Mega 8 players)	河流狂暴（超大，8 人）
+River Rapids (Large 6 players)	河流急滩（大，6 人）
+River Rapids (Lg 6 players)	河流急滩（大，6 人）
+Rivers Wild (Mega 8 players)	狂野之河（超大，8 人）
+Rorkes Drift (Large 4 players)	罗克渡口（大，4 人）
+Rorkes Drift (Lg 4 players)	罗克渡口（大，4 人）
+Scenario authentication code missing or invalid. Re-save scenario to correct it.	场景验证码缺失或无效。请重新保存场景以修正。
+Smugglers Cove (Large 6 players)	走私者海湾（大，6 人）
+Snow Garden (Sm 2 players)	雪之花园（小，2 人）
+Snow Garden (Small 2 players)	雪之花园（小，2 人）
+Snowball fight (Lg)	打雪仗（大）
+Strathearn Valley (Large 6 players)	斯特拉森山谷（大，6 人）
+Strathearn Valley (Lg 6 players)	斯特拉森山谷（大，6 人）
+Super Bridgehead (Mega 8 players)	超级桥头堡（超大，8 人）
+Super Mekong (Mega 8 players)	超级湄公河（超大，8 人）
+Super Ore Garden (Mega 8 players)	超级矿石园（超大，8 人）
+Super Ore Gardens (Mega 8 players)	超级矿石园（超大，8 人）
+Surface to Air Missile launcher	地对空导弹发射架
+Tanya running to place bomb in building.	谭雅跑向建筑安放炸弹。
+Tesla coil zap	磁暴线圈电击
+Thank you! I'll help you get into town!	谢谢你！我帮你进城！
+The Great Lakes	五大湖
+The Great Lakes (Med)	五大湖（中）
+The Hills Have Eyes (Mega 8 players)	山中有人（超大，8 人）
+The Lake District (Lg)	湖区（大）
+The Lake District (Medium)	湖区（中）
+The Linked Lands	相连的陆地
+The Linked lands (Lg)	相连的陆地（大）
+The Woods Today (Lg)	今日林地（大）
+The Woods Today .... (Medium)	今日林地……（中）
+The other system hung up. Do you wish to attempt an emergency game save? Both players must save for this to work.	对方已挂断。是否尝试紧急存档？双方都必须存档才能生效。
+The other system is not responding. Do you wish to attempt an emergency game save? Both players must save for this to work.	对方没有响应。是否尝试紧急存档？双方都必须存档才能生效。
+They are only women and children!	他们只是妇女和儿童！
+Things to Come (Lg)	未来之事（大）
+Trucks drop crate when destroyed?	卡车被毁时掉落箱子？
+Twin Rivers (Sm 4 players)	双河（小，4 人）
+Twin Rivers (Small 4 players)	双河（小，4 人）
+Uh oh, a patrol is coming this way.	不好，一支巡逻队正往这边来。
+Umboto Gorge (Large 4 players)	翁博托峡谷（大，4 人）
+Umtumbo Gorge (Lg 4 players)	乌姆通博峡谷（大，4 人）
+Unable to play	无法播放
+Unable to to initialize system timer.  Please restart windows.	无法初始化系统计时器，请重新启动 Windows。
+Vehicle carried anti-tank missile	车载反坦克导弹
+Volkov located & reprogramming aborted,	已定位沃尔科夫，重编程已中止，
+Warlords Lake (Small 4 players)	军阀之湖（小，4 人）
+Watch Your Step Extreme (Mega 8 players)	小心脚下·极限（超大，8 人）
+Water Werks (Mega 8 players)	水利工厂（超大，8 人）
+Waterloo Revisited (Large 6 players)	重返滑铁卢（大，6 人）
+Waterloo Revisited (Lg 6 players)	重返滑铁卢（大，6 人）
+We are Stalin's personal guard.  We are	我们是斯大林的贴身卫队，我们
+We have received	我们已收到
+We received this	我们收到这份
+We stand on our own.  Leave us be!	我们靠自己，别管我们！
+You have not saved your changes!  Create a new map?	你的更改尚未保存！要新建地图吗？
+You have not saved your changes!  Exit Scenario Editor?	你的更改尚未保存！要退出场景编辑器吗？
+You have not saved your changes!  Load Another file?	你的更改尚未保存！要载入其他文件吗？
+You've been detected.	你已被发现。
+anyone & everyone. Eliminate him!	所有人。消灭他！
+but he is now unstable and is attacking	但他现在很不稳定，正在攻击
+destroy the center!	摧毁中心！
+here to insure that "ALL" of the enemy	在此确保"所有"敌人
+is destroyed. Do Not Get In Our Way!	都被消灭。不要挡我们的路！
+it came from ra! 1: Discovery	它来自红警！1：发现
+it came from ra! 3: hunt!	它来自红警！3：追猎！
+it came from ra! 4: exterminate!	它来自红警！4：灭绝！
+southeast. Look for the flares &	东南方。寻找信号弹并
+the SAM Sites.	摧毁 SAM 阵地。
+visit our web site at www.westwood.com	请访问我们的网站 www.westwood.com

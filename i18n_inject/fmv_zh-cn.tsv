@@ -1,0 +1,521 @@
+movie	start_frame	end_frame	speaker	english	chinese
+ally1.vqa	176	188		Commander.	指挥官。
+ally1.vqa	191	209		The last transmission?	上一次通讯是几点？
+ally1.vqa	212	233		0900 hours.	九点整。
+ally1.vqa	236	257		Since then, nothing.	从那以后就再没有消息了。
+ally1.vqa	260	293		Perhaps Einstein escaped?	也许爱因斯坦逃出来了？
+ally1.vqa	296	341		Too much to hope for, General.	别抱太大希望，将军。
+ally1.vqa	344	390		He would have contacted us by now.	他要是没事，早就联系我们了。
+ally1.vqa	393	405		This is classified!	这是机密！
+ally1.vqa	408	420		I know.	我知道。
+ally1.vqa	423	435		I sent for her.	是我把她叫来的。
+ally1.vqa	438	474		General Von Esling she is a civilian!	冯·艾斯林将军，她是个平民！
+ally1.vqa	477	498		That's why I don't get killed.	所以我才不会被人干掉。
+ally1.vqa	501	558		Commander, this is Tanya Adams, a professional... volunteer.	指挥官，这位是谭雅·亚当斯，一位专业……志愿者。
+ally1.vqa	561	582		She will work with you on this mission.	这次任务她将与你并肩作战。
+ally1.vqa	585	678		Somewhere inside this research center, the Soviets hold Albert Einstein.	这座研究中心里关着阿尔伯特·爱因斯坦。
+ally1.vqa	681	714		We need him back, immediately.	必须立刻把他救回来。
+ally1.vqa	717	762		Get Tanya inside, so she can get Einstein out.	让谭雅潜进去，把爱因斯坦带出来。
+ally1.vqa	765	871		Once you have located him, bring him back to your drop off point for immediate evacuation.	找到他之后，把他带回接应点立刻撤离。
+ally1.vqa	874	931		Be careful, the base is heavily fortified, but not invincible.	小心，基地戒备森严，但并非坚不可摧。
+ally1.vqa	934	955		Their weakness is power.	他们的弱点是电力。
+ally1.vqa	958	1003		Blackout the base and nothing will stop you.	切断基地供电，就没人能挡住你。
+ally1.vqa	1006	1030		Good luck.	祝你好运。
+ally10.vqa	40	108		How many atomic bombs does Stalin possess?	斯大林到底有多少枚原子弹？
+ally10.vqa	111	179		At least four two kiloton warheads are in production.	至少四枚两千吨级的弹头正在生产。
+ally10.vqa	182	250		But there is much even I do not know; much we are not told.	但有很多事连我都不知道，也有很多事没人告诉我。
+ally10.vqa	253	292		Stalin's speech is coming on.	斯大林要讲话了。
+ally10.vqa	295	349		That woman, Stalin's paramour correct?	那个女人，是斯大林的情人吧？
+ally10.vqa	352	405		I can think of a better word to describe her.	我能想到一个更贴切的词来形容她。
+ally10.vqa	408	420		He is mad, how can he do this!?	他疯了，怎么能这么做！？
+ally10.vqa	423	476		Explain Kosygin, what are you talking about?	科辛，说清楚，你到底在说什么？
+ally10.vqa	479	491		Stalin!	斯大林！
+ally10.vqa	494	576		He announced it, he is telling everyone, he is threatening to destroy the world.	他公开宣布了，他在告诉所有人，他威胁要毁灭整个世界。
+ally10.vqa	579	632		His missiles are ready, he is preparing to launch.	他的导弹已经就绪，随时准备发射。
+ally10.vqa	635	647		Is this possible?	这有可能吗？
+ally10.vqa	649	703		A week ago no, but now, who knows.	一周前不可能，可现在，谁说得准。
+ally10.vqa	706	746		This does not sound like a... bluff.	这听起来不像是……虚张声势。
+ally10.vqa	749	845		Even now, a great purge tears through the Kremlin.	即便此刻，一场大清洗正在克里姆林宫蔓延。
+ally10.vqa	848	916		Your Allied force becomes too powerful!	你们的盟军太强大了！
+ally10.vqa	919	987		In his fury, Stalin kills his own people.	斯大林暴怒之下，亲手杀了自己的人。
+ally10.vqa	990	1043		More death, more dishonor!	更多的死亡，更多的耻辱！
+ally10.vqa	1046	1100		The Russians are manufacturing missiles at this site?	俄国人就是在这里制造导弹？
+ally10.vqa	1103	1142		This factory is main site.	这家工厂是主要基地。
+ally10.vqa	1145	1185		"We call it ""Тёмный Всадник"", the Dark Horseman."	我们叫它“黑骑士”。
+ally10.vqa	1188	1227		Commander, you must destroy it.	指挥官，你必须摧毁它。
+ally10.vqa	1230	1242		Everything!	一切！
+ally10.vqa	1245	1270		Scorched earth!	焦土政策！
+ally10.vqa	1273	1355		Establish a base first, then move in on the commander center.	先建立基地，再向指挥中心推进。
+ally10.vqa	1358	1426		Get a spy inside, and neutralize launch capabilities.	派间谍潜入，瘫痪导弹发射能力。
+ally10.vqa	1429	1497		Once the missiles are neutralized, destroy the facility.	导弹失效后，摧毁整座设施。
+ally10.vqa	1500	1512		Everything!...	全部！……
+ally10.vqa	1514	1539		Scorched earth.	寸草不留。
+ally10.vqa	1542	1610		Comrades, viewers of the Soviet scientific community.	同志们，苏联科学界的观众朋友们。
+ally10.vqa	1613	1709		We are happy to announce a great breakthrough for our strategic research team.	我们很高兴宣布，我们的战略研究团队取得了重大突破。
+ally10.vqa	1712	1823		For years they have been struggling with the problems of nuclear fission. to liberate and unite the of the world!	多年来他们一直致力于攻克核裂变难题，为了解放和统一全世界！
+ally10.vqa	1826	1854		Power to the people!	权力属于人民！
+ally11.vqa	118	144		That... was too close.	刚才……太险了。
+ally11.vqa	147	201		However, I prefer close to the alternative.	不过我宁可险胜，也不想面对另一种结局。
+ally11.vqa	204	402		If that bomb had gone off, well, let us just say, those of us left would all be learning how to speak Russian about now.	如果那颗炸弹爆了，这么说吧，我们这些活下来的人现在恐怕都在学俄语了。
+ally11.vqa	405	431		Luckily, that is not the case.	幸运的是，事情并非如此。
+ally11.vqa	434	561		You and your team have foiled Stalin at every turn, and this was the coup de grâce.	你和你的小队每一次都挫败了斯大林的图谋，这次更是致命一击。
+ally11.vqa	564	719		The information obtained by your soldiers indicates those missiles were the only ones Stalin had ready to launch.	你的士兵带回的情报表明，那些就是斯大林全部就绪的导弹。
+ally11.vqa	722	834		With the atomic threat lifted, the time is right to launch our strike on the USSR.	核威胁已经解除，正是向苏联发起进攻的时候了。
+ally11.vqa	837	1035		Your job is to clear the Saint Petersburg area so that our ships can offer naval support to ground forces moving towards Moscow.	你的任务是肃清圣彼得堡地区，让我们的舰队能为向莫斯科推进的地面部队提供火力支援。
+ally11.vqa	1038	1121		Start, by destroying the Soviet command center here.	先摧毁这里的苏军指挥中心。
+ally11.vqa	1124	1311		Once they're cut off from communications with Moscow, clear the naval passage, so our ships can move up the river.	切断他们与莫斯科的通讯后，打通航道，让我们的舰艇沿河而上。
+ally12.vqa	105	118		Argh!	啊！
+ally12.vqa	121	150		That cursed weather.	这该死的天气。
+ally12.vqa	153	198		Welcome to the USSR, Commander.	欢迎来到苏联，指挥官。
+ally12.vqa	201	295		All Allied divisions are at the ready for our final push on Moscow.	所有盟军师团都已就位，准备向莫斯科发起最后进攻。
+ally12.vqa	298	359		But, we have received some bad news.	不过，我们收到了一些坏消息。
+ally12.vqa	362	503		The Soviets have the Iron Curtain back online, and plan to use it to foil our assault.	苏军重新启动了铁幕，打算用它来阻挡我们的攻势。
+ally12.vqa	506	632		If that was not enough, our spies hint at a more powerful version of this weapon is in the works.	祸不单行，我们的间谍暗示，一种威力更大的型号正在研制中。
+ally12.vqa	635	776		I need you to infiltrate the Red tech centers, so we can gather information on this new weapon.	我需要你潜入苏军科技中心，收集这种新武器的情报。
+ally12.vqa	779	795		Dismissed.	解散。
+ally14.vqa	12	81		I assume everyone can handle the orders they have been given?	我想大家都明白自己接到的命令吧？
+ally14.vqa	84	111		Any questions?	有问题吗？
+ally14.vqa	114	126		Good...	很好……
+ally14.vqa	128	183		Give 'em Hell, boys!	给他们点厉害看看，小伙子们！
+ally14.vqa	186	198		Dismissed!	解散！
+ally14.vqa	200	285		Commander, your efforts in this war have earned you a great honor.	指挥官，你在这场战争中的功绩为你赢得了崇高的荣誉。
+ally14.vqa	288	386		You, Stavros and myself will personally lead the direct assault on Moscow.	你、斯塔弗罗斯和我，将亲自率领对莫斯科的正面进攻。
+ally14.vqa	389	560		With all the other fronts covered, it is up to us to destroy Stalin's fortifications and remove the Soviet seat of power.	其他战线都已妥当，摧毁斯大林防线、拔掉苏联权力中心的担子就落在我们肩上。
+ally14.vqa	563	691		You have also earned the right to be the first to test the newest addition to our arsenal: the Chronosphere.	你也赢得了率先试用我们最新武器的资格：超时空传送仪。
+ally14.vqa	694	821		With this to help you, even Stalin's new Iron Curtain will not be able to stop us.	有它相助，就算斯大林的新铁幕也挡不住我们。
+ally14.vqa	824	937		Einstein wanted me to warn you that the Chronosphere could produce unknown side effects.	爱因斯坦让我提醒你，超时空传送仪可能产生未知的副作用。
+ally14.vqa	940	1024		Be careful when using it, even we do not understand its full power.	使用时务必小心，连我们自己都不完全了解它的力量。
+ally14.vqa	1027	1053		Yes, use it cautiously.	是的，谨慎使用。
+ally14.vqa	1056	1111		Get going, and give Stalin hell.	出发吧，让斯大林尝尝苦头。
+ally14.vqa	1114	1143		We will see you in Moscow!	莫斯科见！
+ally2.vqa	8	161		Soviet aggression has increased tenfold already, we don't have the manpower to fight Stalin's armies on every front!	苏联的侵略气焰已经增长了十倍，我们没有兵力在各条战线上同时对抗斯大林的军队！
+ally2.vqa	164	176		Commander.	指挥官。
+ally2.vqa	177	239		You did a fine job rescuing Einstein for us.	你这次救回爱因斯坦，干得非常漂亮。
+ally2.vqa	242	278		Now, we are counting on you again.	现在，我们又要指望你了。
+ally2.vqa	281	368		One of the passes we use for a supply route has been blocked by the Reds.	我们的一条补给山口被红军封锁了。
+ally2.vqa	371	446		A convoy from the 434th is due through in a matter of hours.	第434师的一支车队几小时内就要经过那里。
+ally2.vqa	449	511		The supplies they carry are critical to our war efforts.	他们运的补给对战局至关重要。
+ally2.vqa	514	550		Nikos, what we have in that area to work with?	尼科斯，我们在那一带还有多少可用兵力？
+ally2.vqa	553	602		Not much, and time is against us.	不多，而且时间紧迫。
+ally2.vqa	605	617		You will have to make do.	你得将就着用了。
+ally2.vqa	618	667		Clear the pass so the convoy can get to safety.	打通山口，让车队安全通过。
+ally2.vqa	670	706		Their lives rest in your hands.	他们的性命就交在你手上了。
+ally2.vqa	709	722		Go!	出发！
+ally4.vqa	72	189		Commander, I wish I could say I had good news, but not all of our battles fair as well as yours.	指挥官，我真希望能带来好消息，可我们的仗打得没有你那边那么顺。
+ally4.vqa	192	255		The Greek front is collapsing and Germany... is all but taken.	希腊战线正在崩溃，德国……也几乎失守了。
+ally4.vqa	258	282		However, not all is lost.	不过，还没有全盘皆输。
+ally4.vqa	285	348		Your efforts have hampered Soviet progress in this area.	你的努力拖慢了苏军在这一地区的推进。
+ally4.vqa	351	507		The bridges you destroyed have caused the Soviets to redirect their forces through a certain mountain pass that I believe you are familiar with.	你炸掉的那些桥逼得苏军改道，走一条我想你很熟悉的山口。
+ally4.vqa	510	574		They are gambling that you will not be able to stop them a second time.	他们赌你没法再拦他们一次。
+ally4.vqa	577	600		Prove them wrong.	让他们看看他们错了。
+ally4.vqa	603	615		Stavros.	斯塔弗罗斯。
+ally4.vqa	617	680		Expect a heavy concentration of Soviet armor.	预计会遭遇苏军装甲部队的重兵集结。
+ally4.vqa	683	786		The base you established is still standing, get it up to speed as quickly as possible.	你建立的基地还在，尽快让它恢复运转。
+ally4.vqa	789	869		We're counting on you to keep the Reds from breaking through.	我们就靠你挡住红军的突破了。
+ally5.vqa	6	85		Government leaders have abandoned the capital and are now hiding in exile.	各国政府领导人已经弃守首都，流亡在外。
+ally5.vqa	88	260		Information out of occupied Athens has been sporadic, but Soviet forces are indeed in control of the capital as well as much of the outlying territories in Greece.	来自被占领的雅典的消息断断续续，但苏军确实已经控制了首都和希腊大片外围地区。
+ally5.vqa	263	400		In the city fighting among Allied and Soviet troops continues, but the Allied death toll is rising rapidly.	城内盟军与苏军的战斗仍在继续，但盟军的伤亡数字正迅速攀升。
+ally5.vqa	403	505		Now it remains to be seen if Allied forces will be able to weather this onslaught intact.	盟军能否顶住这轮猛攻而不垮掉，还有待观察。
+ally5.vqa	508	738		Reacting to this latest assault, Allied diplomats led the United Nations in a 281 to 7 vote, that in approving a unique military funding initiative aimed at increasing global Allied support.	针对这次进攻，盟国外交官推动联合国以281票对7票通过了一项特别的军事拨款提案，旨在加强对全球盟军的支援。
+ally5.vqa	741	878		This proposal calls for the formation of a global defense agency to be temporarily established in an as-yet unnamed European capital.	该提案要求组建一个全球防务机构，临时总部设在某个尚未公布的欧洲首都。
+ally5.vqa	881	901		Sounds bad does it not?	听起来不妙，是不是？
+ally5.vqa	904	948		Well, it is, but Stalin has just written his obituary.	是的，不妙，不过斯大林刚刚给自己写好了悼词。
+ally5.vqa	951	1030		At last, this will help us galvanize the rest of the world against him.	这下我们终于能动员全世界起来反对他了。
+ally5.vqa	1033	1077		Yes, we have lost Greece, but we are not out just yet.	没错，我们丢了希腊，但还未出局。
+ally5.vqa	1080	1228		Stalin may think so, but if we can continue to count on the talents of commanders like yourself, we will come through this war on top.	斯大林也许以为我们完了，但只要还能指望像你这样的指挥官，我们就能赢得这场战争。
+ally5.vqa	1231	1252		My old friend-	我的老朋友——
+ally5.vqa	1255	1287		One of 's men, she found something.	谭雅的人发现了一些东西。
+ally5.vqa	1290	1333		But Russian security agents have captured her.	但俄国特工把她抓走了。
+ally5.vqa	1336	1380		They will almost certainly take her back to Moscow.	他们十有八九会把她押回莫斯科。
+ally5.vqa	1383	1462		We must get her back, she has vital information on the Iron Curtain project.	必须把她救回来，她掌握着铁幕计划的重要情报。
+ally5.vqa	1465	1520		That information could help tip the scales in our favor.	那些情报可能让天平向我们倾斜。
+ally5.vqa	1523	1590		Let him clear his head, in this state he is of no use to us.	让他冷静冷静，他现在这个样子对我们没用。
+ally5.vqa	1593	1660		The Soviets currently hold Tanya near Grodno.	苏军目前把谭雅关在格罗德诺附近。
+ally5.vqa	1663	1823		The prison is well guarded, but a supply truck from a nearby Soviet base runs through the facility several times a day.	监狱戒备森严，但附近苏军基地的一辆补给卡车每天数次进出。
+ally5.vqa	1826	1952		If your spies can infiltrate the war factory, they may be able to hitch a ride into the prison compound.	如果你的间谍能潜进军工厂，也许能搭便车混进监狱。
+ally5.vqa	1955	2022		Once you have found Tanya, get her out of there any way you can.	找到谭雅后，不惜一切代价把她救出来。
+ally5.vqa	2025	2057		Such a pretty face.	这张脸可真漂亮。
+ally5.vqa	2060	2080		Where is Professor Einstein?	爱因斯坦教授在哪？
+ally5.vqa	2083	2103		I was hoping you'd say that.	我就等你说这句。
+ally5.vqa	2106	2153		I'm afraid the effects are quite... permanent.	恐怕这药效会……永久生效。
+ally6.vqa	24	70		Excellent work, Commander!	干得漂亮，指挥官！
+ally6.vqa	73	134		The information recovered has proven invaluable.	带回来的情报极其宝贵。
+ally6.vqa	137	167		Would you not agree Stavros?	你说是不是，斯塔弗罗斯？
+ally6.vqa	170	183		Uhh, yes.	嗯，是的。
+ally6.vqa	186	232		Our analysis is almost compl-	我们的分析快完成——
+ally6.vqa	235	264		No no no, sit, sit.	不不不，坐，坐。
+ally6.vqa	267	296		I'm late, I apologize!	我来晚了，抱歉！
+ally6.vqa	299	329		My watch is not working.	我的表停了。
+ally6.vqa	332	377		Professor Einstein, this is an honor.	爱因斯坦教授，万分荣幸。
+ally6.vqa	380	426		General Nikos Stavros.	这位是尼科斯·斯塔弗罗斯将军。
+ally6.vqa	429	507		Professor let me introduce the commander who rescued you.	教授，请允许我介绍救了您的指挥官。
+ally6.vqa	510	572		Commander, this is Professor Albert Einstein.	指挥官，这位是阿尔伯特·爱因斯坦教授。
+ally6.vqa	575	604		Yes yes, very exciting!	是的是的，太令人兴奋了！
+ally6.vqa	607	701		These are reconnaissance photos taken near the Aegean Sea.	这些是在爱琴海附近拍摄的侦察照片。
+ally6.vqa	704	799		Professor, perhaps you can help us identify the specifics.	教授，也许您能帮我们辨认一下细节。
+ally6.vqa	802	912		From what I've had a chance to read, this is Stalin's main research laboratory.	从我看到的资料判断，这是斯大林的主要研究中心。
+ally6.vqa	915	993		They are working on a new kind of defensive system.	他们正在研制一种新型防御系统。
+ally6.vqa	996	1042		Oh yeah yeah, this is it!...	哦对对，就是这个！……
+ally6.vqa	1045	1074		The Iron Curtain.	铁幕。
+ally6.vqa	1077	1171		It's based on the theory of resonating molecules a certain way-	它的原理是让分子以某种方式共振——
+ally6.vqa	1174	1236		Well yes Professor but, what does the Iron Curtain do?	教授，这些我们知道，可铁幕到底有什么用？
+ally6.vqa	1239	1252		Do?	有什么用？
+ally6.vqa	1255	1350		Well, by the theorem it appears to make things invulnerable.	按理论来说，它能让东西变得刀枪不入。
+ally6.vqa	1353	1495		Any vehicle or structure covered with this effect by theory, will be impervious to harm.	任何被这种效果覆盖的载具或建筑，理论上都不会受到伤害。
+ally6.vqa	1498	1512		It's incredible!	太不可思议了！
+ally6.vqa	1515	1593		I know Tesla was experimenting with this kind of work-	我知道特斯拉曾做过这类实验——
+ally6.vqa	1596	1657		Thank you Professor, that is all we need to know.	谢谢您，教授，我们想知道的都知道了。
+ally6.vqa	1660	1755		Soviet research on this device cannot be allowed to continue.	苏军对这个装置的研究不能再继续下去了。
+ally6.vqa	1758	1852		What else do we know about this research facility Stavros?	我们对这座研究中心还了解什么，斯塔弗罗斯？
+ally6.vqa	1855	1868		Nikos!	尼科斯！
+ally6.vqa	1871	1949		Put your personal losses aside for moment, will you?	你能不能暂时把个人的损失放一边？
+ally6.vqa	1952	1965		Yes, of course.	是的，当然。
+ally6.vqa	1968	2143		Besides R&D functions this base also serves as a waypoint for Soviet submarine actions, so it is heavily populated.	除了研发，这个基地还是苏军潜艇行动的中转站，所以驻军很多。
+ally6.vqa	2146	2257		As far as we can tell, the only prototype they have of this Iron Curtain is located here.	据我们所知，他们唯一的铁幕原型就在这里。
+ally6.vqa	2260	2305		We do not know if it is operational yet.	我们还不知道它是否已经投入使用。
+ally6.vqa	2308	2354		Commander, your task is simple.	指挥官，你的任务很简单。
+ally6.vqa	2357	2467		Get into that base, infiltrate their laboratories, and destroy all information and prototypes of this...	潜入基地，渗透他们的实验室，毁掉关于这种……的一切资料和原型。
+ally6.vqa	2470	2500		Iron Curtain.	铁幕。
+ally6.vqa	2503	2519		Yes...	是的……
+ally8.vqa	511	524		Incredible!	不可思议！
+ally8.vqa	527	572		We made it disappear and reappear.	我们让它消失，又让它重现。
+ally8.vqa	575	620		But with very little control.	但几乎控制不住。
+ally8.vqa	623	668		We lost some men.	我们损失了一些人。
+ally8.vqa	671	716		But do you have the control problem solved?	那么，控制的问题解决了吗？
+ally8.vqa	719	764		That is the heart of the Chronosphere project.	这正是超时空传送仪项目的核心。
+ally8.vqa	767	780		This is where you come in.	这就是你该上场的地方了。
+ally8.vqa	783	876		I wanted you to see this so you understand the importance of your next mission.	我想让你亲眼看看，好明白下一个任务有多重要。
+ally8.vqa	879	988		The Chronosphere is being tested here, at a research center outside Liech.	超时空传送仪正在利希郊外的一座研究中心进行测试。
+ally8.vqa	991	1100		The Soviets recently learned of its location, and have begun bombing it regularly.	苏军最近得知了它的位置，开始频繁轰炸这里。
+ally8.vqa	1103	1164		You must protect this research site.	你必须守住这处研究基地。
+ally8.vqa	1167	1212		And the scientists working inside.	还有里面的科学家。
+ally8.vqa	1215	1260		Get to the base immediately and fortify it.	立刻赶到基地，加强防御。
+ally8.vqa	1263	1340		We would evacuate the base but, months of preparation would be wasted.	我们也想撤走，可几个月的准备就白费了。
+ally8.vqa	1343	1471		The buildings and their contents must remain operational until the experiment is complete.	实验完成之前，建筑和里面的设施必须保持运转。
+ally9.vqa	56	149		Commander, I believe we may well be at the turning point of this war.	指挥官，我相信我们正处在战争的转折点。
+ally9.vqa	152	286		With Stalin's Iron Curtain offline and the success of the Chronosphere, victory is finally within our grasp.	斯大林的铁幕已经瘫痪，超时空传送仪也取得了成功，胜利终于近在眼前。
+ally9.vqa	289	341		However, there is still much to be done.	不过，还有很长的路要走。
+ally9.vqa	344	492		One our spies has confirmed our worst fears: the Russians have developed a weapon greater than anything previously known.	我们的一名间谍证实了最坏的担心：俄国人研制出了一种前所未有的武器。
+ally9.vqa	495	520		An atomic bomb.	原子弹。
+ally9.vqa	523	616		Stalin plans to unleash these bombs on several European cities.	斯大林打算把这些炸弹扔向欧洲的几座城市。
+ally9.vqa	619	684		If he succeeds all we have worked for, as a race, as Allies, will be for naught.	一旦得逞，我们作为人类、作为盟军为之奋斗的一切都将化为乌有。
+ally9.vqa	687	780		This is Major Vladimir Kosygin, one of Stalin's key atomic strategists.	这位是弗拉基米尔·科辛少校，斯大林的核心核战略家之一。
+ally9.vqa	783	890		Intelligence indicates that he has vital information on Stalin's plans for this new weapon.	情报显示，他掌握着斯大林这种新武器计划的关键信息。
+ally9.vqa	893	986		Kosygin is appalled by Stalin's methods, and is ready to defect.	科辛对斯大林的手段深感恐惧，准备叛逃。
+ally9.vqa	989	1151		Apparently, Stalin plans to use his own troops as sacrificial lambs to draw our forces into a trap.	显然，斯大林打算拿自己的部队当诱饵，把我们引进陷阱。
+ally9.vqa	1154	1206		Once we take the bait, he drops a bomb.	等我们上钩，他就投下炸弹。
+ally9.vqa	1209	1261		You will find Kosygin here, in the Riga compound.	科辛就在里加的这片驻地。
+ally9.vqa	1264	1357		Direct a spy past that compound's defenses and to the command center.	派一名间谍绕过驻地防线，潜入指挥中心。
+ally9.vqa	1360	1442		Once you reach Kosygin, get your APCs in, and Kosygin out.	找到科辛后，让装甲车进去，把他安全带出来。
+allyend.vqa	257	391		Over here, I found someone!	这边，我发现有人！
+allyend.vqa	394	529		Jeez Louise, it's Stalin!	老天爷，是斯大林！
+allyend.vqa	532	666		Figures that bastard would survive.	我就知道那混蛋命大。
+allyend.vqa	669	803		Well, orders are orders.	唉，军令如山。
+allyend.vqa	806	941		C'mon, help me get him out of here.	来吧，帮我把他弄出来。
+allyend.vqa	944	1124		Private, what do you think you're doing?	二等兵，你在干什么？
+allyend.vqa	1127	1215		Sir, it's Stalin.	长官，是斯大林。
+allyend.vqa	1218	1307		He's still alive.	他还活着。
+allyend.vqa	1310	1490		Private, I don't see anyone there.	二等兵，我这儿没看到任何人。
+allyend.vqa	1493	1627		Right here sir, it's Sta-	就在这儿，长官，是斯大——
+allyend.vqa	1630	1948		I don't believe you hear me Private, I don't see anyone here.	二等兵，我真怀疑你听不懂我的话，这里没有人。
+allyend.vqa	1951	1994		Do you?	你看到了吗？
+allyend.vqa	1997	2039		No sir...	没有，长官……
+allyend.vqa	2042	2177		I don't see anyone.	我没看到任何人。
+allyend.vqa	2180	2314		Must have been the wind I heard.	大概是我听错了，是风声吧。
+allyend.vqa	2317	2360		That's what I thought.	我也这么想。
+allyend.vqa	2363	2497		Now move out.	好了，出发吧。
+allyend.vqa	2500	2546		Ha!	哈！
+sovfinal.vqa	23	209		Amazing these English, how quickly they adapt.	这些英国人真有意思，适应得可真快。
+sovfinal.vqa	212	492		Ahh, they must truly have been crying out for our victory.	啊，他们一定是盼着我们去解放他们。
+sovfinal.vqa	495	869		They have abandoned their own rulers faster than rats leaving a sinking ship.	他们抛弃自己的统治者，比老鼠逃离沉船还快。
+sovfinal.vqa	872	1011		We have done what no one else has dared.	我们做到了别人不敢做的事。
+sovfinal.vqa	1014	1294		The Soviet Union stretches across the entire continent.	苏维埃的旗帜插遍了整个欧洲大陆。
+sovfinal.vqa	1297	1436		We have liberated Europe at last!	我们终于解放了欧洲！
+sovfinal.vqa	1439	1530		It's time to celebrate!	是时候庆祝了！
+sovfinal.vqa	1533	1577		Tea?...	喝茶？……
+sovfinal.vqa	1580	1625		Well, why not!	嗯，何乐不为！
+sovfinal.vqa	1628	1672		When in Rome!...	入乡随俗嘛！……
+sovfinal.vqa	1675	1766		Mmm excellent!	嗯，好茶！
+sovfinal.vqa	1769	2002		General, you have carried yourself in great honor.	将军，你的表现无比光荣。
+sovfinal.vqa	2005	2285		I will see to it personally that you are very well taken care of.	我会亲自安排，好好奖励你。
+sovfinal.vqa	2288	2474		Nadia, this tea is truly excellent.	娜迪雅，这茶真是好喝。
+sovfinal.vqa	2477	2521		Poison!...	有毒！……
+sovfinal.vqa	2524	2568		You bitch!	你这个贱人！
+sovfinal.vqa	2571	2663		You bastard pig!	你这个畜生！
+sovfinal.vqa	2666	2899		You will never touch me with your filthy hands again.	你再也别想用你那双脏手碰我。
+sovfinal.vqa	2902	2993		The foreseeable future...	在可预见的未来……
+sovfinal.vqa	2996	3185		Comrade Chairman, I am the future...	主席同志，我就是未来……
+soviet1.vqa	115	188		Gradenko... how long did it take the gas to work?	格拉年科……毒气多久起效？
+soviet1.vqa	191	227		Is it safe to speak?	这里说话安全吗？
+soviet1.vqa	230	265		Of course, go on.	当然，请讲。
+soviet1.vqa	268	379		The kill time depends upon the weight of the subject.	致死时间取决于目标的体重。
+soviet1.vqa	382	609		Umm, the children were terminated in less than 15 seconds and the adults took longer, 18 to 42 seconds.	嗯，儿童不到十五秒就断气了，成年人久一些，十八到四十二秒。
+soviet1.vqa	612	628		No survivors?	没有幸存者？
+soviet1.vqa	631	685		None, Comrade Stalin.	一个都没有，斯大林同志。
+soviet1.vqa	688	723		The total dead?	总死亡人数？
+soviet1.vqa	726	762		Approximately 840.	大约八百四十人。
+soviet1.vqa	765	857		My intelligence said there were 877 people in the village.	我的情报说村子里有八百七十七人。
+soviet1.vqa	860	895		How do you account for this discrepancy?	你怎么解释这个出入？
+soviet1.vqa	898	933		Inaccurate intelligence?	情报不准？
+soviet1.vqa	936	953		Enough...	够了……
+soviet1.vqa	956	1029		Begin full production of the gas.	全面投产这种毒气。
+soviet1.vqa	1032	1105		Already underway, Comrade Stalin.	已经在进行了，斯大林同志。
+soviet1.vqa	1108	1163		Meet our newest officer.	来认识一下我们最新的军官。
+soviet1.vqa	1166	1239		According to this profile you should prove useful.	从这份档案看，你应该能派上用场。
+soviet1.vqa	1242	1296		I would like to see that profile.	我倒想看看那份档案。
+soviet1.vqa	1299	1373		Give the lieutenant something important to do.	给这位中尉派点重要的活儿。
+soviet1.vqa	1376	1392		That is all, Gradenko.	就这样，格拉年科。
+soviet1.vqa	1395	1487		Forgive me, Comrade Stalin but there is something else.	恕我冒昧，斯大林同志，还有一件事。
+soviet1.vqa	1490	1583		Outside Toruń we have met with guerrilla resistance.	在托伦城外，我们遭遇了游击队的抵抗。
+soviet1.vqa	1586	1659		They have blocked the roads into town here and here.	他们在这里和这里封锁了进城的道路。
+soviet1.vqa	1662	1698		They are enemies of the people.	他们是人民的敌人。
+soviet1.vqa	1701	1774		Destroy the town and kill everyone in it.	摧毁那座城，把里面的人全部杀光。
+soviet1.vqa	1777	1908		Come my dear, I have an assignment which requires your special skills.	过来，亲爱的，有项任务正需要你的特殊本领。
+soviet1.vqa	1911	1965		Let's see how you handle this.	让我们看看你怎么处理。
+soviet1.vqa	1968	2118		Go at once to Toruń, destroy everything and everyone; no prisoners, no survivors.	立刻赶赴托伦，把所有人和东西都毁掉；不留俘虏，不留活口。
+soviet1.vqa	2121	2140		That is all.	就这样。
+soviet10.vqa	91	143		Advancement in the Soviet army can be rapid.	在苏军里，升迁可以很快。
+soviet10.vqa	146	212		Continue to accumulate victories and the future is yours.	继续积累战功，未来就属于你。
+soviet10.vqa	215	281		One of our convoys is moving through enemy territory.	我们的一支车队正穿过敌占区。
+soviet10.vqa	284	364		You have been assigned to defend the convoy as they move through the area.	你的任务就是护送车队安全通过该地区。
+soviet10.vqa	367	419		Be sure that they reach their destination intact.	务必保证他们完好无损地抵达目的地。
+soviet10.vqa	422	501		As a reward for your esteemed service, you have been given a great honor.	为了嘉奖你的卓著功勋，你将获得一项殊荣。
+soviet10.vqa	504	612		Our latest advancement in air warfare, the MiG attack aircraft, is at your disposal.	我们最新的空中武器——米格攻击机，现在交由你调遣。
+soviet10.vqa	615	722		Essentially a bomber, use it to destroy heavy concentrations of Allied armor.	它本质上是轰炸机，用来摧毁盟军装甲部队的密集集结。
+soviet10.vqa	725	835		With this, and your standard compliment of Yak aircraft, you should have no problem in keeping the convoy safe.	有它再加上你常规的雅克战机编队，护住车队应该不成问题。
+soviet11.vqa	74	130		General Kukov is late?	库可夫将军迟到了？
+soviet11.vqa	133	208		We have matters to discuss before he arrives.	他来之前，我们有些事要谈。
+soviet11.vqa	211	266		Nadia, this tea is excellent.	娜迪雅，这茶真好。
+soviet11.vqa	269	325		Thank you, I prepared it myself.	谢谢，是我亲手泡的。
+soviet11.vqa	328	364		Incompetence will not be tolerated.	无能是不可容忍的。
+soviet11.vqa	367	521		We cannot allow you to endanger the Iron Curtain project any longer.	我们再也不能让你危害铁幕计划了。
+soviet11.vqa	524	560		I'm glad you agree.	很高兴你同意。
+soviet11.vqa	563	618		Dealing with traitors is my responsibility.	处置叛徒是我的职责。
+soviet11.vqa	621	638		Yes, and my pleasure.	是的，也是我的乐事。
+soviet11.vqa	641	814		My spies report that the Allies are planning a major naval attack against us.	我的间谍报告，盟军正策划对我方发动大规模海上进攻。
+soviet11.vqa	817	892		You can cut them off at the refueling station.	你可以在补给站截住他们。
+soviet11.vqa	895	1068		Land your MCV on a suitable island and destroy the Allies' base and refueling station.	把基地车开上合适的岛屿，摧毁盟军的基地和补给站。
+soviet11.vqa	1071	1185		We must keep the area clear for our submarine operations.	我们必须保证这一区域适合潜艇行动。
+soviet11.vqa	1188	1205		Go.	去吧。
+soviet11.vqa	1208	1380		Now, General Kukov, tell me about this Allied secret weapon that you found.	现在，库可夫将军，跟我说说你发现的盟军秘密武器。
+soviet11.vqa	1383	1403		The Chronosphere?	超时空传送仪？
+soviet12.vqa	7	32		Play it again.	再放一遍。
+soviet12.vqa	35	47		I want it.	我要它。
+soviet12.vqa	50	104		The Allies are calling it Chronosphere technology.	盟军管它叫超时空技术。
+soviet12.vqa	107	203		My sources tell me it is done with extremely high energy signals.	我的线人说，它是靠超高能信号实现的。
+soviet12.vqa	206	218		I want it.	我要它。
+soviet12.vqa	220	232		Comrade how?	同志，怎么才能弄到？
+soviet12.vqa	235	289		I am surrounded by idiots.	我身边全是蠢货。
+soviet12.vqa	292	317		Do what it takes; steal it, take it from them.	不择手段，偷也好，抢也好，把它弄到手。
+soviet12.vqa	320	402		Nadia, tell your spies I want detailed plans.	娜迪雅，告诉你的间谍，我要详细图纸。
+soviet12.vqa	405	530		If Gradenko had not allowed Einstein to slip through our fingers that weapon would be ours now.	要是格拉年科没让爱因斯坦从我们眼皮底下溜走，那武器现在就是我们的了。
+soviet12.vqa	533	559		Comrade, we do have a lead.	同志，我们确实有线索。
+soviet12.vqa	562	701		An Allied base outside Seti is sending out very strong energy signals.	塞提郊外的一座盟军基地正在发出极强的能量信号。
+soviet12.vqa	704	744		I believe this is where the Chronosphere hides.	我相信超时空传送仪就藏在那里。
+soviet12.vqa	747	829		There are three separate control centers we've identified there.	我们已经确认那里有三处独立的控制中心。
+soviet12.vqa	832	858		Take control of all three.	把三处全部控制住。
+soviet12.vqa	861	929		Do not allow them to destroy that which is rightfully ours...	别让他们毁掉本该属于我们的东西……
+soviet12.vqa	932	946		General.	将军。
+soviet13.vqa	52	184		I cannot believe they would risk keeping Einstein in such a poorly defended area.	真不敢相信他们竟敢把爱因斯坦关在防备这么薄弱的地方。
+soviet13.vqa	187	199		Believe it or not, they did.	信不信由你，他们就是这么干了。
+soviet13.vqa	202	214		And now we have him.	现在他落到我们手里了。
+soviet13.vqa	217	288		The transmitter is undetectable and has a range of 500 miles.	这个发信器无法被探测，半径五百英里。
+soviet13.vqa	291	363		What makes you think the Allies will try to rescue him?	你怎么认定盟军会来救他？
+soviet13.vqa	366	438		Certainly, they think he died in the attack on the base.	他们肯定以为他在基地遇袭时死了。
+soviet13.vqa	441	558		That would have been true, had I not leaked information about Einstein's capture and scheduled execution.	要不是我故意泄露了他被捕和即将处决的消息，他们的确会这么以为。
+soviet13.vqa	561	603		The Allies will come for their prize.	"盟军会来抢他们的""战利品""。"
+soviet13.vqa	606	663		And we will be able to track him through his watch.	我们就能通过他戴的表追踪他。
+soviet13.vqa	666	737		Yes Comrade, and he will lead us right to the Chronosphere.	是的，同志，他会直接把我们带到超时空传送仪那里。
+soviet13.vqa	740	752		Ready...	准备……
+soviet13.vqa	755	767		Aim...	瞄准……
+soviet13.vqa	770	812		Einstein is gone, Comrade.	爱因斯坦被带走了，同志。
+soviet13.vqa	815	872		Allied coordinates coming in now.	盟军的坐标正在传回。
+soviet13.vqa	875	962		With the Chronosphere and the Iron Curtain soon we will stand invincible!	有了超时空传送仪和铁幕，我们很快就会所向无敌！
+soviet13.vqa	965	1007		Prepare a strike team.	准备突击队。
+soviet13.vqa	1010	1156		Be careful, the Allied radar automatically sends a destruct code to the Chronosphere if an intruder is detected.	小心，盟军雷达一旦发现入侵者，会自动向超时空传送仪发送自毁指令。
+soviet13.vqa	1159	1246		If you are detected before the radar is captured, we could lose the Chronosphere.	如果拿下雷达前就被发现，我们可能失去超时空传送仪。
+soviet13.vqa	1249	1294		Losing the Chronosphere is not an option.	绝不能失去超时空传送仪。
+soviet14.vqa	11	31		This was not to happen.	事情不该弄成这样。
+soviet14.vqa	34	77		The Chronosphere was to be ours.	超时空传送仪本该是我们的。
+soviet14.vqa	80	147		Now what we have is a pile of debris!	可现在我们只得到了一堆废铁！
+soviet14.vqa	150	193		You General, are to blame!	都怪你，将军！
+soviet14.vqa	196	286		He failed to deactivate the radar centers.	他没能关掉雷达站。
+soviet14.vqa	289	355		I believe he is aware of the punishment.	我想他清楚该怎么受罚。
+soviet14.vqa	358	401		Take him out and shoot him.	把他拖出去枪毙。
+soviet14.vqa	404	448		Get him out of my sight!	把他从我眼前弄走！
+soviet14.vqa	451	587		Comrade Stalin, the General is not responsible for the destruction of the Chronosphere.	斯大林同志，超时空传送仪被毁不能怪将军。
+soviet14.vqa	590	656		I personally monitored his actions.	我亲自监视过他的行动。
+soviet14.vqa	659	679		And who then would be to blame?	那该怪谁？
+soviet14.vqa	682	749		Clearly the General is at fault!	显然是将军的错！
+soviet14.vqa	752	795		Is this true, Kukov?...	这是真的吗，库可夫？……
+soviet14.vqa	798	841		Was there a fourth transmitter?	是否有第四座发射塔？
+soviet14.vqa	844	911		We did not notice it on the first pass but yes-	我们第一次侦察时没发现，不过确实有——
+soviet14.vqa	914	957		You disappoint me, Kukov...	你真让我失望，库可夫……
+soviet14.vqa	960	1119		If the Chronosphere's not to be ours, then let it be buried with the remains of the Allied dogs.	既然超时空传送仪不能为我们所用，那就让它和盟军走狗的尸体一起埋掉吧。
+soviet14.vqa	1122	1142		Where are they?	他们在哪？
+soviet14.vqa	1145	1235		Nadia, where's the base of operations located?	娜迪雅，他们的行动基地在哪？
+soviet14.vqa	1238	1374		We have traced Einstein's signal; he has moved to the coast of England.	我们追踪到了爱因斯坦的信号；他转移到了英格兰海岸。
+soviet14.vqa	1377	1443		It must be the center of the command.	那里一定是指挥中心。
+soviet14.vqa	1446	1512		General, consider this your redemption.	将军，这就当是你将功赎罪的机会。
+soviet14.vqa	1515	1605		You are to lead the attack on the Allied headquarters.	由你率领对盟军总部的进攻。
+soviet14.vqa	1608	1628		Level it!	把它夷为平地！
+soviet14.vqa	1631	1721		Destroy forever all traces of the Alliance.	彻底消灭盟军留下的一切痕迹。
+soviet14.vqa	1724	1767		Comrade Commander-	指挥官同志——
+soviet14.vqa	1770	1790		CONTINUE!	说下去！
+soviet14.vqa	1793	1906		Comrade... and you will find yourself on the floor with Kukov!	同志，不然你就和库可夫一起躺到地上去！
+soviet14.vqa	1909	1975		Assemble a strike team.	集结突击队。
+soviet14.vqa	1978	2071		A continental Soviet Union is our destiny!	称霸整个欧洲大陆是我们的宿命！
+soviet2.vqa	80	144		Congratulations on earning this assignment, Commander.	祝贺你获得这项任务，指挥官。
+soviet2.vqa	147	277		I am Captain Georgi Kukov, Chief of Field Operations for this region.	我是格奥尔基·库可夫上尉，这一地区的战地行动主管。
+soviet2.vqa	280	343		Beyond this river lies Germany.	河对岸就是德国。
+soviet2.vqa	346	393		Tomorrow our attack begins.	明天我们发起进攻。
+soviet2.vqa	396	443		For today, you have guard duty.	今天，你负责守卫。
+soviet2.vqa	446	543		See to it that nothing happens to the base, or to the command center.	务必保证基地和指挥中心万无一失。
+soviet2.vqa	546	693		The Allies have been moving closer and closer to our position, watch out for sneak attacks.	盟军离我们越来越近，小心偷袭。
+soviet2.vqa	696	760		If conflict erupts, you have permission to take the fight to them.	一旦交火，你有权主动出击。
+soviet2.vqa	763	796		See you in Berlin.	柏林见。
+soviet3.vqa	0	76		The imperialists are at our mercy; we have fourteen tank divisions on this border.	帝国主义者已任我们宰割；这条边境上我们有十四个坦克师。
+soviet3.vqa	79	156		And the Allies with only three divisions holds you off.	而盟军只有三个师，就把你们挡住了。
+soviet3.vqa	159	275		At the rate of our noble comrades' advance, we will occupy all of Europe within 60 days.	按照我们高贵同志们推进的速度，六十天内就能占领整个欧洲。
+soviet3.vqa	278	341		Perhaps, but eleven months over schedule.	也许吧，不过是比原计划晚了十一个月。
+soviet3.vqa	344	446		It is vital to the public and our efforts that we take Berlin before Comrade Stalin's birthday.	为了鼓舞民心、推进大业，必须在斯大林同志生日前拿下柏林。
+soviet3.vqa	449	539		Comrade Gradenko, did you not report all our nerve gas sites secure?	格拉年科同志，你不是汇报说我们所有的神经毒气设施都很安全吗？
+soviet3.vqa	542	565		I inspected them myself.	我亲自检查过。
+soviet3.vqa	568	631		Then how did the Allied dogs eliminate our Sovrensk facility!?	那盟军走狗是怎么端掉我们索夫伦斯克设施的！？
+soviet3.vqa	634	658		Impossible, my security was-	不可能，我的安保——
+soviet3.vqa	661	684		Inefficient as we feared.	果然如我们所料，效率低下。
+soviet3.vqa	687	724		That plant was our primary site.	那座工厂是我们的主要基地。
+soviet3.vqa	727	803		Will there be enough nerve gas left to proceed with our plan?	剩下的毒气还够我们按计划行动吗？
+soviet3.vqa	806	830		What about Einstein?	爱因斯坦怎么样了？
+soviet3.vqa	833	896		Is his propulsion system research still on schedule?	他的推进系统研究还按计划进行吗？
+soviet3.vqa	899	911		Well?	说呀？
+soviet3.vqa	912	949		I-I uhm, must report.	我——我……必须报告。
+soviet3.vqa	952	1015		A few hours ago, Einstein was kidnapped.	几小时前，爱因斯坦被绑架了。
+soviet3.vqa	1018	1030		I know.	我知道。
+soviet3.vqa	1031	1054		We are recovering him as we speak!	我们正在设法把他抢回来！
+soviet3.vqa	1057	1069		Good.	很好。
+soviet3.vqa	1071	1083		Good!	很好！
+soviet3.vqa	1084	1147		I do not wish to kill so committed an officer as you, Gradenko.	我可不想杀了你这么尽心尽力的军官，格拉年科。
+soviet3.vqa	1150	1200		I don't know where Einstein is, yet.	我还不知道爱因斯坦在哪。
+soviet3.vqa	1203	1239		But I do know who betrayed our cause.	但我知道谁背叛了我们的事业。
+soviet3.vqa	1242	1345		We have tracked him down inland where he undoubtedly waits to rendezvous with resistance forces.	我们已追踪他到内陆，他肯定在等着与抵抗组织碰头。
+soviet3.vqa	1348	1398		He must die a traitor's death.	他必须作为叛徒而死。
+soviet3.vqa	1401	1520		Get to Kyriagin and use your dogs to sniff out the coward before he can take refuge in a safehouse.	赶到基里亚金，用你的军犬在那个懦夫躲进安全屋之前把他搜出来。
+soviet4.vqa	22	71		Good work dealing with that spy.	干得好，解决了那个间谍。
+soviet4.vqa	74	136		You please Stalin, make sure you never disappoint him.	你让斯大林高兴了，可千万别让他失望。
+soviet4.vqa	139	174		Now, I have a special task for you.	现在，我给你一项特殊任务。
+soviet4.vqa	177	213		We are amassing for our attack on Berlin.	我们正在集结兵力，准备进攻柏林。
+soviet4.vqa	216	291		The Allies are aware of this so we are are going to, how do they say, throw them a bone?	盟军已经察觉，所以我们打算——用他们的话说——抛根骨头给他们？
+soviet4.vqa	294	330		I want you to create a diversion.	我要你制造一次牵制性进攻。
+soviet4.vqa	333	421		Occupy their troops until we can drop soldiers behind their lines.	牵制他们的部队，直到我们把士兵空投到他们后方。
+soviet4.vqa	424	524		Once the troops are in, use the soldiers to cut off Allied communications.	部队着陆后，就用他们切断盟军的通讯。
+soviet4.vqa	527	592		With no early warning, we can take Berlin by surprise.	没有预警，我们就能出其不意拿下柏林。
+soviet5.vqa	7	47		When you kill one, it is a tragedy.	杀一个人，是悲剧。
+soviet5.vqa	50	132		When you kill ten million, it is a statistic.	杀一千万人，只是个数字。
+soviet5.vqa	135	325		They call me killer, but I live only to serve the people, and the people's history will judge me.	他们叫我屠夫，可我只为人民而活，人民的历史会评判我。
+soviet5.vqa	328	389		Where the Romans failed, I will succeed.	罗马人做不到的事，我会做到。
+soviet5.vqa	392	560		Russia's borders will stretch from coast to coast; for a united Russia is our destiny!	俄罗斯的疆域将从海岸延伸到海岸；统一的俄罗斯是我们的宿命！
+soviet5.vqa	563	816		Those lands were taken away by corrupt Tsarist diplomats and criminal military officers, they were the enemies of the people!...	那些土地是被腐败的沙皇外交官和罪恶的军官夺走的，他们是人民的敌人！……
+soviet5.vqa	819	838		But enough of this.	好了，不说这些了。
+soviet5.vqa	841	880		You have served me well.	你为我立下了大功。
+soviet5.vqa	883	1009		Continue to do so, and your future is as bright as the star of the Soviet Union.	继续保持，你的前途将如苏联之星般灿烂。
+soviet5.vqa	1012	1116		As a reward for your service to the people, I wish to promote you.	为表彰你为人民所作的贡献，我要晋升你。
+soviet5.vqa	1119	1265		Your first order as field captain is to proceed to Khalkis Island.	你作为战地上校的第一道命令，是前往哈尔基斯岛。
+soviet5.vqa	1268	1351		We need the ore there for a special project.	我们需要那里的矿石用于一项特殊工程。
+soviet5.vqa	1354	1586		In addition, we need to capture the Allied communications center, we must know what those Allied dogs are up to!	另外，还要占领盟军通讯中心，我们必须知道那群盟军走狗在打什么主意！
+soviet5.vqa	1589	1607		Godspeed.	一路顺风。
+soviet5.vqa	1610	1653		Do what you must for the people.	为了人民，去做你该做的事。
+soviet6.vqa	23	112		You said this would not happen, no matter how many we kill they keep coming!	你说过这不会发生，可我们杀得再多，他们还是源源不断！
+soviet6.vqa	115	177		The United Nations begins to back their cause.	联合国开始支持他们的事业。
+soviet6.vqa	180	255		Then damn them to Hell, incinerate them before they grow stronger!	那就让他们下地狱去，趁他们还没强大起来，把他们烧成灰！
+soviet6.vqa	258	270		You!...	你！……
+soviet6.vqa	271	283		You are failing me.	你让我失望了。
+soviet6.vqa	284	347		The bombs are almost ready, Comrade Stalin.	炸弹快准备好了，斯大林同志。
+soviet6.vqa	350	425		The final elements are being transported from Gorzów airbase.	最后的部件正从戈祖夫空军基地运来。
+soviet6.vqa	428	440		How?	怎么运？
+soviet6.vqa	441	478		By truck convoy, here.	用卡车车队，走这里。
+soviet6.vqa	481	504		You guard them with your life.	你要拿命去护送。
+soviet6.vqa	507	543		They must get through to Gorzów.	他们必须抵达戈祖夫。
+soviet6.vqa	546	572		If you fail, do not return!	要是失败，就别回来了！
+soviet7.vqa	12	106		The Allies attacked the Komensk nuclear reactor.	盟军袭击了科门斯克核反应堆。
+soviet7.vqa	109	125		I'm on my way.	我马上过去。
+soviet7.vqa	128	164		No, it's too important.	不，这事太重要了。
+soviet7.vqa	167	183		You go.	你去。
+soviet7.vqa	186	338		They shut off the coolant systems, the core will soon go critical.	他们关闭了冷却系统，反应堆核心很快就会临界。
+soviet7.vqa	341	477		You must get inside the reactor and get the coolant towers back online.	你必须进入反应堆，让冷却塔重新运转。
+soviet8.vqa	311	375		I promised you Berlin, Joseph.	我答应过给你柏林，约瑟夫。
+soviet8.vqa	378	397		Did you doubt me?	你怀疑我？
+soviet8.vqa	400	420		If I did I would kill you.	我要是怀疑，早就把你杀了。
+soviet8.vqa	423	554		How better to show you my love than to give you a city for your birthday?	还有什么比送你一座城市当生日礼物更能表达我的爱意？
+soviet8.vqa	557	621		I could think of a few possibilities.	我能想到几种别的办法。
+soviet8.vqa	624	643		Yes...	是的……
+soviet8.vqa	646	666		What?...	什么？……
+soviet8.vqa	669	755		Some things you are not cleared to see.	有些东西不该让你看到。
+soviet8.vqa	758	822		Come, we are late for the briefing.	来吧，汇报要迟到了。
+soviet8.vqa	825	934		What is so important you interrupt a private briefing Gradenko?	格拉年科，什么事这么重要，竟敢打断我们的私人会面？
+soviet8.vqa	937	1023		What, you waste our time with magic shows?	怎么，你拿魔术表演来浪费我们的时间？
+soviet8.vqa	1026	1180		This is Elba Island, reconnaissance detected an Allied transport landing.	这是厄尔巴岛，侦察机发现一架盟军运输机降落。
+soviet8.vqa	1183	1314		Our agents went there, saw this, shot the videotape, and then... nothing.	我们的特工赶到那里，看到了这个，拍下录像，然后……什么都没了。
+soviet8.vqa	1317	1381		It hadn't moved, we would have caught them.	它要是移动过，我们早就能追到。
+soviet8.vqa	1384	1425		It simply disappeared.	它就是凭空消失了。
+soviet8.vqa	1428	1470		Show me again.	再放一遍。
+soviet8.vqa	1473	1493		Impossible.	不可能。
+soviet8.vqa	1496	1537		Whole units!	整整一支队伍啊！
+soviet8.vqa	1540	1604		I must know what can do this Nadia.	我必须搞清楚什么东西能做到这种事，娜迪雅。
+soviet8.vqa	1607	1649		If it is a weapon I must have it.	如果那是武器，我一定要得到它。
+soviet8.vqa	1652	1783		It could prove a formidable companion to our Iron Curtain project.	它可能成为我们铁幕计划的绝佳搭档。
+soviet8.vqa	1786	1828		Iron Curtain?	铁幕？
+soviet8.vqa	1831	1962		You don't need to know about this Comrade Kukov.	这你不需要知道，库可夫同志。
+soviet8.vqa	1965	2029		Do we control Elba Island?	厄尔巴岛在我们控制下吗？
+soviet8.vqa	2032	2185		The area's resistance continues to offer the Allies support, but we have been dealing with these-	当地的抵抗组织仍在支援盟军，不过我们正在处理这些——
+soviet8.vqa	2188	2230		No excuses, Comrade!	不要找借口，同志！
+soviet8.vqa	2233	2275		We need that island.	我们必须拿下那个岛。
+soviet8.vqa	2278	2319		No Gradenko, you stay.	不，格拉年科，你留下。
+soviet8.vqa	2322	2387		Send the Captain to handle this.	派那位上尉去处理。
+soviet8.vqa	2390	2613		Use our subs to keep more Allied units from landing, and eliminate our enemies from the island.	用潜艇阻止更多盟军登陆，并肃清岛上的敌人。
+soviet9.vqa	68	92		Shh...	别出声……
+soviet9.vqa	95	172		No one must hear of this, hmm?	这事不能让任何人知道，嗯？
+soviet9.vqa	175	226		Do you recognize these names?	这些名字你认识吗？
+soviet9.vqa	229	333		They are your generals, but I don't see my name?	他们都是你的将军，可怎么没有我的名字？
+soviet9.vqa	336	440		Be thankful, I named these men as traitors.	你该庆幸，是我把这些人定为叛徒。
+soviet9.vqa	443	521		They're plotting to kill me.	他们密谋要杀我。
+soviet9.vqa	524	628		They think I will destroy Mother Russia.	他们认为我会毁掉俄罗斯母亲。
+soviet9.vqa	631	708		But you... you have always stood by me.	而你……你始终站在我这边。
+soviet9.vqa	711	869		When I regain the lands stolen by the Europeans and the Chinese you were there.	当我夺回被欧洲人和中国人抢走的土地时，你在身边。
+soviet9.vqa	872	1003		You fought nobly to make my dream come true.	你英勇奋战，让我的梦想成真。
+soviet9.vqa	1006	1111		So now, I'm going to give this honor to you.	所以现在，我要把这份荣耀交给你。
+soviet9.vqa	1114	1164		Death warrants?	死刑令？
+soviet9.vqa	1167	1191		Sign them.	签了吧。
+soviet9.vqa	1194	1245		Reaffirm your loyalty to me.	以此再次表明你对我的忠诚。
+soviet9.vqa	1248	1325		I'm ridding Russia of her enemies.	我在为俄罗斯清除敌人。
+soviet9.vqa	1328	1352		Curious...	奇怪……
+soviet9.vqa	1355	1539		Stalin said nothing about the truck Gradenko abandoned.	斯大林没提格拉年科丢下的那辆卡车。
+soviet9.vqa	1542	1647		Containing elements of Iron Curtain.	车上装着铁幕的部件。
+soviet9.vqa	1650	1673		Yes.	是的。
+soviet9.vqa	1676	1727		We must get it back.	我们必须把它弄回来。
+soviet9.vqa	1730	1942		I'm sure you'll find a suitable way to handle Comrade Gradenko.	我相信你会找到合适的办法处置格拉年科同志。
+soviet9.vqa	1945	2076		The truck and its contents were abandoned somewhere in this region.	卡车和车上的东西被遗弃在这一带的某处。
+soviet9.vqa	2079	2236		The Allies captured the truck and brought it to this way station.	盟军截获了卡车，把它带到了这个中转站。
+soviet9.vqa	2239	2424		They intend to move it to safe territory and study its contents carefully.	他们打算把它转移到安全地区，仔细研究车上的东西。
+soviet9.vqa	2427	2505		This cannot be allowed to happen.	绝不能让他们得逞。
+soviet9.vqa	2508	2665		We cannot risk recapturing the truck, it is now a liability.	不能冒险去抢回卡车，它现在已经是个累赘。
+soviet9.vqa	2668	2856		Do not allow the truck or any Allied unit to leave the area.	不要让卡车或任何盟军单位离开这一区域。
+prolog.vqa	65	248		You stop playing with that thing.	别再捣鼓那玩意儿了。
+prolog.vqa	249	643		I've just got to adjust this. Give me the sequence calculations now.	我只是调整一下。快把顺序计算结果给我。
+prolog.vqa	644	699		They're already done. I hope it doesn't rain.	早就算好了。希望别下雨。
+prolog.vqa	1018	1032		Stand by.	待命。
+prolog.vqa	1033	1067		Herr Hitler?	希特勒先生？
+prolog.vqa	1081	1110		Yes? I don't have time...	嗯？我没时间……
+prolog.vqa	1133	1150		Then just say hello.	那就打个招呼吧。
+prolog.vqa	1359	1473		Did you find him?	你找到他了吗？
+prolog.vqa	1474	1566		Hitler is out of the way. Congratulations, Professor!	希特勒已经不会再挡路了。恭喜您，教授！
+prolog.vqa	1567	1644		Time will tell.	时间会证明一切。
+prolog.vqa	1648	1766		Sooner or later, time will tell.	迟早，时间会证明一切。
+tanya1.vqa	177	191		Such a pretty face.	这张脸可真漂亮。
+tanya1.vqa	235	246		Where is Professor Einstein?	爱因斯坦教授在哪？
+tanya1.vqa	263	281		Professor Einstein.	爱因斯坦教授。
+tanya1.vqa	312	328		I was hoping you'd say that.	我就等你说这句。
+tanya1.vqa	816	865		I'm afraid the effects are quite... permanent.	恐怕这药效会……永久生效。
+ally10b.vqa	0	71		Commander, as you are well aware, Stalin has launched four atomic missiles.	指挥官，如您所知，斯大林已经发射了四枚原子导弹。
+ally10b.vqa	72	182		The only way to stop them now is to get into the command center. Each missile is controlled by a launch terminal.	现在阻止它们的唯一办法就是攻进指挥中心。每枚导弹都由一个发射终端控制。
+ally10b.vqa	183	241		Deactivate all the launch terminals and stop those missiles.	关闭所有发射终端，阻止那些导弹。
