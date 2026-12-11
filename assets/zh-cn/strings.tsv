@@ -1,0 +1,1737 @@
+# RA Simplified Chinese unified translation table.
+# Single source for UI strings and string-table ids.
+# [STRINGS] keys are case-folded on lookup: one row replaces all case variants.
+# Sections: [STRINGS] <english>\t<chinese>; [IDS] <id>\t<chinese>.
+# Cutscene subtitles live in separate SRT files under subtitles/.
+# Literal \r, \n, \t and \\ are decoded on load. Lines starting with # are comments.
+[STRINGS]
+ Bases	 基地
+ Crates	 箱子
+ Ore Regenerates	 矿物再生
+%3d.%02d	%3d.%02d
+%dh %dm	%d小时%d分
+%s changed game options!	%s 改变了游戏选项!
+%s declares war on %s	%s 向 %s 宣战!
+%s has allied with %s	%s 与 %s 结盟!
+%s has been banned from the channel	%s 已被禁止进入该频道!
+%s has been defeated!	%s 被击败了!
+%s has formed a new game.	%s 开了一个新游戏
+%s has left the game.	%s 离开了游戏
+%s playing %s	%s 正在游戏 %s
+%s's Game	%s 的游戏
+%s's game is now in progress.	%s 的游戏正在进行中
+(old)	（旧）
+< Back	< 返回
+>> NOT FOUND <<	>> 未找到 <<
+A Path Beyond (Lg)	另辟蹊径（大）
+A Pattern Of Islands (Large 8 players)	群岛格局（大，8 人）
+A Pattern of Islands (Lg 8 players)	群岛格局（大，8 人）
+A Soviet convoy of Sarin nerve gas has stopped at a riverside outpost for refuelling. This is a perfect opportunity to destroy the Sarin shipment, and remove the Soviet threat in the area. Use your forces to destroy the convoy trucks and the base. It is imperative that none of the convoy trucks escape. The Soviets keep their convoy information in their radar center. If a spy was to infiltrate the facility, it may help us locate the convoy escape routes.	一支运送沙林毒气的苏军车队停在河岸哨站\n加油。这是摧毁这批毒气、消除当地苏军\n威胁的绝佳机会。@@率部摧毁车队卡车和基地，绝不能让一辆卡车\n逃脱。@@苏军把车队情报存放在雷达中心。派间谍潜入，\n或可找到车队逃跑路线。
+A Soviet force has holed up in a small town, threatening to kill a hostage every 5 minutes until their demands are met. We do not negotiate with terrorists -- explain this to them. Locate the hostages, free as many of them as you can, and get them safely to a nearby abandoned church. Once done, return to your drop-off point, signal for reinforcements, and finish off the Soviet forces.	一股苏军部队盘踞小镇，威胁每5分钟杀死\n一名人质，直到要求得到满足。我们不与\n恐怖分子谈判——去告诉他们。@@找到人质，尽可能多地解救并安全送到附近\n废弃教堂。完成后返回空投点，呼叫援军，\n消灭苏军部队。
+A convoy truck escaped	一辆运输卡车逃走了
+A critical cargo held in this supply truck must reach the waystation atop this mountain. The way is blocked by Allied squads, but do not let that deter you -- the cargo must reach its destination. In addition, the onset of nightfall has brought sub-zero temperatures with it. The Allies are prepared for this -- our units are not. The life expectancy of your troops in these extremes is limited. Infantry may last 20 minutes, while vehicles could survive for up to an hour. You have little time. Go.	卡车上的重要货物必须送达山顶补给站。\n道路被盟军小队封锁，但不能因此退缩——\n货物必须送达。@@入夜后气温骤降至零下。盟军有准备，\n我们没有。部队在这种环境下的存活时间有限：\n步兵约20分钟，车辆最多一小时。@@时间不多。立即出发。
+A critical supply convoy is due through this area in 25 minutes, but Soviet forces have blocked the road in several places. Unless you can clear them out, those supplies will never make it to the front. The convoy will come from the northwest, and time is short so work quickly.	25分钟内一支重要补给车队将经过此地，\n但苏军在多处路段设障。若不清除，\n补给无法抵达前线。车队从西北方向来，\n时间紧迫，务必迅速行动。
+A longtime thorn in our side, the Greek commander Stavros, has finally been cornered. He has taken refuge in an underground bunker full of his Chronosphere technology. Prove to him that no Allied tricks can stop the wrath of the Soviet Union. Track him down, and eliminate him. Return with results -- we do not want to hear of his escape... only the creative manner of his demise. We have provided you with engineers that, given the opportunity, can use Chronosphere technology. Do not squander them.	长期困扰我们的希腊指挥官斯塔夫罗斯终于被\n围住。他躲进一座藏有超时空技术的地下掩体。\n让他明白，盟军的伎俩挡不住苏军的怒火。\n找到他，消灭他。@@带着结果回来——我们不想听到他逃脱的消息，\n只想知道他死得有多有创意。@@我们给你配备了工程师，有机会就能使用\n超时空技术。别浪费他们。
+A pitiful excuse for resistance has blockaded itself in this village. Stalin has decided to make an example of them. Kill them all and destroy their homes. You will have Yak aircraft to use in teaching these rebels a lesson.	一群乌合之众的抵抗者盘踞在这个村庄里。\n斯大林决拿他们杀一儆百。消灭他们所有人，\n摧毁他们的家园。你将拥有雅克战机，\n用它们好好教训一下这些叛乱者。
+A player in the game does not have this expansion scenario.	游戏中某位玩家没有此资料片任务。
+A radical faction of our forces has stolen a biological weapon, threatening to use it on Allied emplacements. Since the weapon is highly unstable, it could destroy us all if released. The facility must be destroyed, but the weapon must be neutralized first. Destroy the island's defenses, then use Volkov to assist our scientist in reaching the bio- research center. If either are killed before the weapon is neutralized, the mission is a failure. Once the scientist completes his mission, destroy the base.	我方一个激进派系偷走了生物武器，\n威胁用于盟军阵地。该武器极不稳定，\n一旦释放可能毁灭所有人。@@必须摧毁设施，但要先解除武器。摧毁岛屿\n防御，再让沃尔科夫协助科学家抵达生物研究\n中心。若武器解除前任一人身亡，任务即失败。@@科学家完成任务后，摧毁基地。
+A small border town has been voicing support for the Allied cause. These people are no longer soviets, but enemies to our great empire. As enemies, they must be destroyed. Take Stalin's elite shock troopers and show them the iron might of the Soviet army. No doubt, the rabble will seek help from the minute allied influence in the area. Whatever pathetic support they can muster, it will not be enough. Crush them all -- let nothing stop you.	一座边境小镇一直在为盟军摇旗呐喊。\n这些人已不再是苏维埃公民，而是伟大帝国的\n敌人。作为敌人，必须消灭。@@带上斯大林的精锐突击兵，让他们见识苏军的\n钢铁意志。这群乌合之众定会向附近盟军求援。@@他们能拼凑的支援绝不足以阻止你。\n全部碾碎——畅通无阻。
+AA Gun	防空炮
+AI Players	电脑玩家
+AI Players:	电脑玩家:
+ATHENS	雅典
+Abdul's House	阿卜杜勒家
+Abort	放弃
+Abort Mission	放弃任务
+Accept	接受
+Access code error detected.	检测到访问码错误。
+Accomplished	完成
+Acquire money to build your base	筹集资金建立你的基地
+Acting on misinformation we've provided, the Soviets have sent a division into our area to deal with what they think is a heavy weapons facility. It's not -- it's a fake, but we want them to believe it's real. Defend our fake base until reinforcements can arrive to assist you. When they arrive, destroy their radar dome to prevent reinforcements, then finish them off.	根据我们提供的假情报，苏军派一个师进入\n我方区域，以为这里是一座重武器设施。\n其实是假的，但我们要让他们信以为真。@@守住假基地直到援军抵达。援军到达后摧毁其\n雷达站切断增援，然后歼灭他们。
+Action Message	动作资讯
+Activated	已激活
+Advanced	高级
+Advanced Guard Tower	高级哨戒塔
+Advanced Power Plant	先进发电厂
+Aftermath Missions	余波任务
+Air Strike	空袭
+Aircraft	飞行器
+Airfield	机场
+Airstrip	机场跑道
+Aksum's Hut	阿克苏姆小屋
+Alert!!! Alert!!!	警报！！！警报！！！
+Ali's House	阿里家
+All Engineers killed	所有工程师阵亡
+All fake structures destroyed.	所有假建筑都被摧毁。
+All hostages were killed.	所有人质都被杀害。
+All specialists killed	所有专家都被杀
+All trucks destroyed!	所有卡车都被摧毁！
+Allied Tech Center	盟军科技中心
+Allies	盟军
+Allies: Absolut M.A.D.ness	盟军：绝对疯狂
+Allies: Caught In the Act	盟军：当场抓获
+Allies: Fall of Greece 1: Personal War	盟军：希腊陷落 1：个人战争
+Allies: Fall of Greece 2: Evacuation	盟军：希腊陷落 2：撤离
+Allies: Harbor Reclamation	盟军：港口重建
+Allies: In the Nick of Time	盟军：千钧一发
+Allies: Monster Tank Madness	盟军：怪物坦克狂潮
+Allies: Negotiations	盟军：谈判
+Allies: Production Disruption	盟军：破坏生产
+Allies: Sarin Gas 1: Crackdown	盟军：沙林毒气 1：封锁
+Allies: Sarin Gas 2: Down Under	盟军：沙林毒气 2：南方大陆
+Allies: Sarin Gas 3: Controlled Burn	盟军：沙林毒气 3：控制燃烧
+Allies: Siberian Conflict 1: Fresh Tracks	盟军：西伯利亚冲突 1：新的轨迹
+Allies: Siberian Conflict 2: Trapped	盟军：西伯利亚冲突 2：陷入重围
+Allies: Siberian Conflict 3: Wasteland	盟军：西伯利亚冲突 3：荒原
+Allies: Time Flies	盟军：时光飞逝
+Allow running from	允许从…撤退
+Allow separate helipad	允许独立直升机坪
+Allow targeting of trees.	允许攻击树木。
+Allow undeploy of	允许收起
+An Allied spy has bypassed our security, damaged our base, and is now seeking to escape. Use your attack dogs to track him down and exterminate him. The civilians are aiding the spy and will have set traps for your men. If the spy escapes you, your life is forfeit.	一名盟军间谍绕过警戒、破坏了基地，\n正试图逃跑。用攻击犬追踪并消灭他。\n平民在协助间谍，还会给你的部下设下陷阱。\n若让间谍逃脱，你就以命抵罪。
+Answer	应答
+Answer Modem	应答
+Answering Canceled	应答已取消
+Answering...	正在应答...
+Anti-Personnel Mine	反步兵地雷
+Anti-Vehicle Mine	反载具地雷
+Are you sure you want to remove user '%s' from the login list?	您确定要从登录列表中删除用户"%s"吗?
+Are you sure you want to reset the hotkey assignments?	您确定要重置快捷键分配吗?
+Are you sure you wish to delete this scenario?	确定要删除这个场景吗？
+Arena Valley Extreme (Mega 8 players)	竞技谷·极限（超大，8 人）
+Artic Wasteland (Mega 8 players)	北极荒原（超大，8 人）
+Artillery	榴弹炮
+Ashes To Ashes (Large 6 players)	尘归尘（大，6 人）
+Ashes to Ashes (Lg 6 players)	尘归尘（大，6 人）
+Atom Bomb	原子弹
+Attack Dog	军犬
+Await	等待
+BRIGHTNESS:	亮度：
+BUILDINGS LOST	建筑损失
+Back	返回
+Backup power online.	备用电力已接通。
+Badger Bomber	獾式轰炸机
+Baptism of Fire (Large 6 players)	战火洗礼（大，6 人）
+Baptism of Fire (Lg 6 players)	战火洗礼（大，6 人）
+Barbed Wire	铁丝网
+Barbwire Fence	带刺铁丝网
+Barracks	兵营
+Barrel	油桶
+Barrier to Entry (Lg)	入门壁垒（大）
+Barrier to entry	入门壁垒
+Barry	巴里
+Base	基地
+Base Defense Compromised! Mission Aborted!	基地防线失守！任务中止！
+Bases	基地
+Bases:	基地
+Battles Won:	胜利场次：
+Baud:	波特率:
+Behind The lines	敌后
+Better	更好
+Big Fish, Small Pond (Large 6 players)	大鱼小塘（大，6 人）
+Big Fish, Small Pond (Lg 6 players)	大鱼小塘（大，6 人）
+Bigfoot	大脚怪
+Bio-Research Laboratory	生物研究实验室
+Blossom Tree	花树
+Blue Lakes (Large 8 players)	蓝色湖泊（大，8 人）
+Blue Lakes (Lg 8 players)	蓝色湖泊（大，8 人）
+Booby Traps (Mega 8 players)	诡雷（超大，8 人）
+Bridge	桥梁
+Bridge over the River Grotzny	格罗茨尼河上的桥
+Bridge over the River VizchGoi	维兹霍伊河上的桥
+Briefing	任务简报
+Brightness	亮度
+Bring Kosygin back to your base	将科西金带回你的基地
+Bring down the Allied communications.	切断盟军的通讯。
+Brother! Come here! Guards report a	兄弟！过来！卫兵报告说
+Brothers in Arms	并肩作战
+Build your base	建立你的基地
+Building	建造中
+Buildings	建筑
+Buildings Destroyed By	建筑摧毁方
+C4 before building will explode	建筑前放置 C4 将会爆炸
+CASUALTIES	伤亡
+CASUALTIES:	伤亡
+CRITICAL OVERLOAD!! MELTDOWN IN 45 MIN.	严重过载！！45分钟后发生核熔毁。
+Call Waiting String:	呼叫等待字符串：
+Camel Trader	骆驼商贩
+Camo. Pillbox	伪装碉堡
+Cancel	取消
+Capture Allied Chronosphere.	夺取盟军的超时空传送仪。
+Capture Allied helicopter	夺取盟军直升机
+Capture Radar Dome	占领敌人的通讯中心
+Capture Sarin facilities	占领沙林毒气设施
+Capture The Flag	夺旗
+Capture all Tech centers	占领所有的技术中心
+Capture the Chronosphere!	占领超时空传送仪！
+Capture the Command center!	占领指挥中心！
+Capture the Flag:	夺旗：
+Capture the other tech centers	占领其余的技术中心
+Captured Commander: All right! Now get me to your drop-off site and into the evac unit.	被俘指挥官: 好吧! 现在带我去你的空投点, 送我撤离
+Celery Field	芹菜地
+Central Conflict Extreme (Mega 8 players)	中央冲突·极限（超大，8 人）
+Chain Link Fence	铁丝网
+Channel Password:	频道密码:
+Charge placed on Generator	把炸弹放到发电机旁
+Chinook Helicopter	支奴干直升机
+Chinook will arrive	支奴干直升机会赶到
+Choose Your Side	选择你的阵营
+Choose your side.	选择你的阵营。
+Chrono Tank	超时空坦克
+Chronoshift	超时空转移
+Chronosphere	超时空传送仪
+Chronosphere self-destructed	超时空传送仪自毁
+Church	教堂
+Circles of Death (Mega 8 players)	死亡圆圈（超大，8 人）
+Citizens within the Grunyev province have been speaking out against Soviet involvement in Western Europe. Silence them. Take a force into the area and eliminate any dissidents. We have recieved reports that the civilians may be armed, but against the might of the Soviet Empire, no force they can muster will protect them. See to it that they serve as an example to others. Eliminate them all -- men, women, and children.	格鲁涅夫省的居民公开反对苏联介入西欧。\n让他们闭嘴。@@率部队进入该地区，消灭所有持不同政见者。\n我们收到报告称平民可能持有武器，\n但在苏维埃帝国的力量面前，他们拼凑的武力\n保护不了自己。@@务必让他们成为他人的前车之鉴。全部消灭\n——男人、女人和孩子。
+Civilian	平民
+Civilian Base located in Northwest	在区域西北角发现一处
+Civilian Building	民用建筑
+Civilian Town is under Attack!	平民城镇遭到攻击！
+Civilian town under attack	平民城镇遭到攻击
+Civilians evacuated	平民已撤离
+Civilians were killed	平民被杀害
+Clear	清除
+Clear the area of all opposition.	清除该区域的所有敌人。
+Clear the naval channel	消灭河道上的敌人
+Clear the way for the convoy	为运输车队清除障碍
+Clear the way!	清出一条路来！
+Click to Continue	点击继续
+Cold Front (Med 6 players)	冷锋（中，6 人）
+Cold Front (Medium 6 players)	冷锋（中，6 人）
+Cold Pass (Med 4 players)	寒冷关隘（中，4 人）
+Cold Pass (Medium 4 players)	寒冷关隘（中，4 人）
+Color:	颜色:
+Combat Zones (Mega 8 players)	战区（超大，8 人）
+Come this way! Hurry!	这边走！快点！
+Command Center destroyed	指挥中心被摧毁
+Command Directive: 543-Prochnov Authorization: Moscow Premier Directive : The Allies have stolen vital data on the design of our MIG aircraft. We have learned that the Allies are constructing a Mig of their own with a nuclear payload. We have established a base in the area, now it is up to you to destroy their prototype aircraft and the bases defending it. You have been given a group of our new Tesla tanks to facilitate your task. They are irreplacable, so do not waste them.	命令：543-Prochnov@@授权：莫斯科最高指挥部@@指令：盟军窃取了米格战机设计的关键数据。\n据悉他们正制造带核弹头的米格。我方已在该\n地区建立基地，现在由你摧毁其原型机和保卫\n它的基地。@@你获准使用新型磁暴坦克协助行动。\n它们不可替代，切勿浪费。
+Commander	指挥官
+Commander:	指挥官
+Communications re-activated.	通讯已恢复。
+Complete	完成
+Computer	电脑
+Concrete	混凝土
+Concrete Wall	水泥墙
+Confirmation	确认
+Conflict Cove (Sm 4 players)	冲突海湾（小，4 人）
+Conflict Cove (Small 4 players)	冲突海湾（小，4 人）
+Connecting to Westwood Online	连接到Westwood网络
+Connecting...	连接...
+Connection	连接
+Connection error! Check	连接错误！请检查
+Connection error! Check your cables. Attempting to Reconnect...	连接错误! 请检查网线. 并尝试重新连接...
+Connection error! Redialing...	连接错误! 重新拨号...
+Connection error! Waiting	连接错误！正在等待
+Connection error! Waiting for Call...	连接错误! 等待来电...
+Connection to %s lost!	与 %s 的连接丢失!
+Constructing	建造中
+Construction	建造中
+Construction Yard	建造厂
+Containment Team	封控小队
+Continue	继续
+Contrast:	对比度：
+Control	控制
+Convoy approaching	运输队到了
+Convoy destroyed	运输车队被摧毁
+Convoy truck attempting to escape!	运输卡车正试图逃跑！
+Core of the matter	问题的核心
+Corn Field	玉米地
+Counterstrike Missions	反戈一击任务
+Covert Order 24-H: The Soviets are developing a new tank that sends shockwaves throughout the area, damaging everything around it. We must halt development of this weapon. Direct your spy into all 3 Soviet Intel centers, which will reveal the location of the tank's remote control station. Once found, destroy it. This will stop production of the tanks, allowing you to destroy the facility. The Soviet tank's are protected by the Iron Curtain -- be sure to destroy it.	秘密命令24-H：@@苏军正在研发一种能向四周释放冲击波、\n摧毁周围一切的新式坦克。我们必须阻止这种\n武器研制成功。@@派间谍潜入全部三座苏军情报中心，\n即可获知坦克遥控站的位置。找到后将其摧毁，\n坦克的生产便会停止，你就能摧毁该设施。@@苏军坦克受铁幕保护——务必先摧毁铁幕。
+Crater	弹坑
+Crates	板条箱
+Crates:	板条箱
+Credits	制作组
+Credits:	资金:
+Cruiser	巡洋舰
+Crush	碾压
+Crush them all	把他们全部碾碎
+Culloden Moor (Med 8 players)	卡洛登荒原（中，8 人）
+Culloden Moor (Medium 8 players)	卡洛登荒原（中，8 人）
+Custom	自定义
+Custom Settings	自定义设置
+DESTROY THE TOWN! KILL EVERYTHING!	摧毁城镇！杀光一切！
+Damnation Alley (Mega 8 players)	诅咒小巷（超大，8 人）
+Damon's pub	达蒙酒馆
+Daniel, you idiot! You killed the dogs!	丹尼尔，你这个白痴！你把狗杀了！
+Data Compression	数据压缩
+Data Queue Overflow	数据队列溢出
+Data recieved & Triangulation complete.	数据已收到，三角定位完成。
+Database	数据库
+Deactivate Tech Center	关闭技术中心
+Death Valley (Mega 8 players)	死亡谷（超大，8 人）
+Default	默认
+Default Settings	默认设置
+Defend Command Center	守卫指挥中心
+Defend base until reinforcements arrive.	守住基地，等待增援到达。
+Defender has the advantage.	防守方占优。
+Delete	删除
+Delete Map	删除地图
+Delete Mission	删除任务
+Delete this file?	删除此文件?
+Demolition	爆破
+Demolition Truck	自爆卡车
+Demolitioner	爆破手
+Dense	密集
+Deploy	部署
+Description	描述
+Destination game version is	目标游戏版本为
+Destination game version is outdated.	目标游戏版本已过时.
+Destroy Allied naval base	摧毁盟军的海军基地
+Destroy Radar domes	摧毁雷达站
+Destroy Sub Pens	摧毁所有的造船厂
+Destroy all Allied units and structures	消灭所有的盟军军队，摧毁所有的盟军建筑
+Destroy all SAM sites	摧毁所有防空导弹阵地
+Destroy all Soviet units and structures	摧毁苏联所有部队和建筑
+Destroy all bridges	摧毁所有桥梁
+Destroy all convoy trucks	摧毁所有运输卡车
+Destroy all remaining forces.	摧毁所有剩余部队。
+Destroy all technology centers.	摧毁所有技术中心。
+Destroy civilian forces and town	消灭所有的反抗力量和城镇
+Destroy convoy truck	摧毁运输卡车
+Destroy power to Tesla Coils	切断磁暴线圈的电力
+Destroy the 7 SAM sites on the ridge to clear the way for our dropships.	摧毁山脊上的7个萨姆飞弹发射台, 为我们的运输机扫清道路
+Destroy the Iron Curtain	摧毁铁幕
+Destroy the Molotov Brothers' base.	摧毁莫洛托夫兄弟的基地。
+Destroy the two missile silos.	摧毁两座导弹发射井。
+Destroyer	驱逐舰
+Destruction Derby (Mega 8 players)	撞车大赛（超大，8 人）
+Dial	拨号
+Dial Modem	拨号
+Dialing Canceled	拨号已取消
+Dialing...	正在拨号...
+Diamonds Aren't Forever (Mega 8 players)	钻石并非永恒（超大，8 人）
+Difficulty	难度
+Disable building "bib"	禁用建筑地基贴图
+Disconnect	断开连接
+Display	显示
+Disrupt Allied communications	破坏盟军的通讯设施
+Do you want to abort the	是否中止此次
+Do you want to abort the mission?	你想放弃当前任务吗?
+Do you want to delete %d	是否删除 %d 项
+Do you want to delete %d files?	是否删除 %d 个文件？
+Do you want to delete this	是否删除此项
+Do you want to delete this file?	是否删除此文件？
+Do you wish to replace the existing scenario named %s?	是否要替换名为 %s 的现有场景？
+Do you wish to surrender?	是否投降？
+Don't Drink The Water	别喝这水
+Don't let the Missile Subs escape!	不要让导弹潜艇逃脱！
+Dr. Demitri, creator of a new Soviet Super Tank, wants to defect. We planned to extract him while the Soviets were testing their new weapon, but something has gone wrong. The Super Tanks are out of control, and Demitri is missing -- likely hiding in the village to the far south. Find our outpost and start repairs on it, then find and evacuate Demitri. As for the tanks, we can reprogram them. Send a spy into the Soviet radar dome in the NE, turning the tanks on their creators.	新型苏军超级坦克的研制者德米特里博士想要\n叛逃。我们原想在苏军测试新武器时接应他，\n但出了岔子。@@超级坦克失控，德米特里失踪——很可能藏在\n最南端的村庄。找到我方哨站并修复它，\n然后找到并撤离德米特里。@@至于坦克，可以重新编程。派间谍潜入东北方\n苏军雷达站，让坦克倒戈。
+Duplicate names are not	名称不得重复
+Duplicate names are not allowed.	名称不得重复。
+Dwight	德怀特
+ECONOMY:	经济
+ENDING CREDITS:	结局积分：
+Easy	简单
+Eavesdrop on the Molotov Brothers.	窃听莫洛托夫兄弟的谈话。
+Economy	经济
+Edit	编辑
+Einstein is held somewhere within this Soviet complex. Infiltrate the compound and find Einstein. Once found, evacuate him via helicopter. Einstein and Tanya must be kept alive. Beware of the Soviet's Tesla Coil weapons -- destroy power plants to take the weapons off-line.	爱因斯坦被关押在这座苏军设施内的某处。\n潜入基地找到他，找到后用直升机将其撤离。\n爱因斯坦和谭雅必须安然无恙。当心苏军的\n磁暴线圈——摧毁发电厂使其断电。
+Einstein was in tech center	爱因斯坦在技术中心内
+Einstein was killed	爱因斯坦被杀
+Employ smarter self defense	采用更智能的自卫
+End Credits Theme	片尾主题曲
+Enemy	敌方
+Enemy Soldier	敌方步兵
+Enemy Structure	敌方建筑
+Enemy Unit	敌方单位
+Enemy Vehicle	敌方载具
+Enemy:	敌方：
+Engineer	工程师
+England	英国
+Enter Red Alert access code to gain access.	请输入红色警戒访问码以获得准入。
+Equal Shares (Large 4 players)	均分（大，4 人）
+Equal Shares (Lg 4 players)	均分（大，4 人）
+Erik	埃里克
+Error - Modem did not respond to initialisation string.	错误 - 调制解调器没有响应初始化字符串.
+Error - Modem failed to	错误 - 调制解调器未能
+Error - Modem failed to respond to compression command.	错误 - 调制解调器未响应压缩命令。
+Error - Modem failed to respond to compression command. Your Windows configuration may be incorrect.	错误——调制解调器未能响应压缩命令。你的 Windows 配置可能有误。
+Error - Modem failed to respond to compression disable command. Your Windows configuration may be incorrect.	错误 - 调制解调器未能响应压缩禁用命令. 您的Windows配置可能不正确.
+Error - Modem failed to respond to compression enable command. Your Windows configuration may be incorect.	错误 - 调制解调器无法响应压缩启用命令. 您的Windows配置可能不正确.
+Error - Modem failed to respond to error correction command.	错误 - 调制解调器未响应纠错命令。
+Error - Modem failed to respond to error correction command. Your Windows configuration may be incorrect.	错误——调制解调器未能响应纠错命令。你的 Windows 配置可能有误。
+Error - Modem failed to respond to error correction disable command. Your Windows configuration may be incorrect.	错误 - 调制解调器未能响应错误纠正禁用命令. 您的Windows配置可能不正确.
+Error - Modem failed to respond to error correction enable command. Your Windows configuration may be incorrect.	错误 - 调制解调器未能响应纠错启用命令. 您的Windows配置可能不正确.
+Error - Modem failed to respond to flow control command.	错误 - 调制解调器未响应流控命令。
+Error - Modem failed to respond to flow control command. Your Windows configuration may be incorrect.	错误 - 调制解调器未能响应流控制命令. 您的Windows配置可能不正确.
+Error - Modem returned error status.	调制解调器返回错误状态.
+Error - TIme out waiting for connect.	错误 - 等待连接超时.
+Error - Too many errors	错误 - 错误过多
+Error - Too many errors initialising modem - Aborting.	错误 - 初始化调制解调器时错误太多 - 中止.
+Error - Unable to disable modem auto answer.	错误 - 无法禁用调制解调器自动应答.
+Error - modem did not	错误 - 调制解调器未
+Error - modem did not respond to 'echo' command.	错误 - 调制解调器未响应「回显」命令。
+Error - modem did not respond to 'verbose' command.	错误 - 调制解调器未响应「详细」命令。
+Error - modem did not respond to result code enable command.	错误 - 调制解调器未响应结果码启用命令。
+Error - modem is not responding.	错误 - 调制解调器无响应。
+Error - other player does not have this expansion scenario.	错误 - 其他玩家没有这个扩展场景.
+Error - unable to disable	错误 - 无法禁用
+Error Correction	误差修正
+Error in the InitString	初始化字符串错误
+Error loading game!	加载游戏时出错!
+Error saving game!	保存游戏失败！
+Escort Stavros to Allied base	护送斯塔夫罗斯前往盟军基地
+Escort the civilians to the ORCA transports for an immediate airlift.	护送平民到奥卡运输机并立即撤离
+Evac civilians to island	把平民撤离到岛上
+Evacuate the base!	撤离基地！
+Exercise Complete! Proceed to...	演习结束！请前往……
+Exit Game	退出游戏
+Face the Enemy 1	直面敌人 1
+Face the Enemy 2	直面敌人 2
+Failed	失败
+Fake Construction Yard	假建造厂
+Fake Factory in the East! Look for the	假兵工厂里！寻找信号弹，带上
+Fake Naval Yard	假船坞
+Fake Radar Dome	假雷达站
+Fake Sub Pen	假潜艇基地
+Fake War Factory	假战车工厂
+Fall of Greece 1: Personal War	希腊陷落 1：私战
+Fall of Greece 2: Evacuation	希腊陷落 2：撤离
+Fallow Field	休耕地
+Faster	更快
+Field Medic	战地医护兵
+Find & steal the vehicle plans.	找到并窃取战车图纸。
+Find Einstein.	找到爱因斯坦。
+Find and Rescue captured Engineers	找到并营救被俘的工程师
+Find and evacuate Dr. Demetri.	找到并撤离德米特里博士。
+Find and repair Allied outpost.	找到并修复盟军前哨站。
+First Objective: Find and evacuate any civilians in the area.	目标一: 找到并疏散该地区的平民
+First convoy due in 20 minutes	第一支运输车队将在20分钟后到达
+Flag Location	旗帜位置
+Flame Tower	火焰塔
+Flamethrower	喷火兵
+Flares & infiltrate it with scientists!	科学家潜入那里！
+Floating	浮游
+Fogger	迷雾
+Follow	跟随
+Follow me!	跟我来！
+Forest under fire (Lg)	战火中的森林（大）
+Forward Command Post	前沿指挥所
+Fran's House	弗兰家
+France	法国
+Friendly	友方
+Friendly units avoid friendly mines	友军单位避开友军地雷
+From %s:%s	来自 %s：%s
+From Computer:	来自电脑：
+From Computer: It's just	来自电脑：这不过是
+From Computer: It's just you and me now!	来自电脑: 现在只有你和我了!
+Frost Bitten (Mega 8 players)	冻伤（超大，8 人）
+Frozen Valley (Med 6 players)	冰封山谷（中，6 人）
+Frozen Valleys (Medium 6 players)	冰封山谷（中，6 人）
+GPS Satellite	GPS 卫星
+GPS satelite becomes available	GPS 卫星可用
+Game Controls	游戏控制
+Game Settings	游戏设置
+Game Speed	游戏速度
+Game Speed:	游戏速度:
+Game Type	游戏类型
+Game is closed.	游戏已关闭.
+Game is full.	已经满员了.
+Game versions incompatable. To make sure you have the latest version, visit www.westwo	游戏版本不兼容。确保你有最新的游戏版本，访问www.westwood.com
+Game versions incompatable. To make sure you have the latest version, visit www.westwood.com	游戏版本不兼容。若要确认你使用的是最新版本，请访问 www.westwood.com
+Game versions incompatible.	游戏版本不兼容。
+Game versions incompatible. To make sure you have the latest version, visit www.westwood.com	游戏版本不兼容. 为确保您拥有最新版本, 请访问www.westwood.com
+Game was cancelled.	游戏被取消了
+Games	游戏
+Games are out of sync!	游戏不同步！
+Gap Generator	裂缝产生器
+Gems	宝石
+General	将军
+General Stavros has elected you to lead an attack on a strategic harbor the Soviets have overrun and fortified. You will have to move quickly, for the minute that the Soviets realize that you are in the area, all hell will break loose. The nearby town is somewhat sympathetic to the Soviet cause so you may want to keep close watch on them. If any of them try to inform the Soviets of your presence, you have permission to terminate the informants.	斯塔夫罗斯将军指派你进攻苏军占领并设防的\n战略港口。@@必须迅速行动——苏军一旦发现你在这里，\n就会天翻地覆。@@附近小镇偏向苏军，务必盯紧。若有人向苏军\n通报你的行踪，你有权清除这些告密者。
+Germany	德国
+Get Einstein to the helicopter	使爱因斯坦登上直升运输机。
+Get Spy into War Factory	使间谍进入战争工厂
+Get Stavros to evac point	把斯塔夫罗斯带到撤离点
+Get Tanya to the helicopter	让谭雅登上直升机
+Get a spy into Command Center	让一个间谍进入敌人的指挥中心
+Get engineers to control computers	让工程师去控制敌人的计算机
+Get engineers to coolant stations!	让工程师使冷冻机运转起来！
+Get hostages to church	把人质带到教堂
+Get spy into enemy tech center	让间谍进入敌人的技术中心
+Get the convoy across the map	让护航队通过地图区域
+Get the scientists to safety.	把科学家带到安全地带。
+Get to other side of facility	到达设施另一端
+Get trucks to other shore	让运输车队到达对面的海岸
+Glacial Valley (Sm 4 players)	冰川谷（小，4 人）
+Glacial Valley (Small 4 players)	冰川谷（小，4 人）
+Gloom	阴郁
+Gold	金色
+Gold Coast (Med 6 players)	黄金海岸（中，6 人）
+Gold Coast (Medium 6 players)	黄金海岸（中，6 人）
+Gold Rush (Large 4 players)	淘金热（大，4 人）
+Gold Rush (Lg 4 players)	淘金热（大，4 人）
+Greece	希腊
+Grenadier	掷弹兵
+Gretchin's House	格雷钦家
+Ground Wire	地线
+Guard	警戒的
+Guard Tower	哨戒塔
+Gun Boat	炮艇
+Gunboat	炮艇
+Hades Frozen Over (Sm 4 players)	冰封冥界（小，4 人）
+Hades Frozen Over (Small 4 players)	冰封冥界（小，4 人）
+Hall of Fame	名人堂
+Hamburger Hill (Mega 8 players)	汉堡包山（超大，8 人）
+Han's and Gretel's	汉斯与格蕾特之家
+Hangar turret powering up. Standby	机库炮塔正在充能，请待命
+Hard	困难
+Hardware Flow Control	硬件流控制
+Harvester	采矿车
+Have you heard from our customers?	我们的客户有消息吗？
+Haystack	干草堆
+Haystacks	干草堆群
+Head Northeast immediately	立即向东北方向前进
+Heavy Tank	重型坦克
+Helicarrier	空中航母
+Helipad	停机坪
+Hell March	地狱进行曲
+Help	帮助
+Help us Please! They are killing kids.	请帮帮我们！他们在杀害孩子。
+Here they come. Please do not attack	他们来了，请不要攻击
+Hewitt's Manor	休伊特庄园
+Hey! Who's that?! He's not one of ours!	嘿！那人是谁？！他不是我们的人！
+Higher	更高
+Hind	雌鹿直升机
+Hmm. You may be right. Let's discuss	嗯，也许你是对的。我们找个
+Holding	待命
+Holy Grounds (Mega 8 players)	圣地（超大，8 人）
+Hospital	医院
+Host Serial Game	建立串口游戏
+Hurry and leave!	赶快离开！
+I Am	我在
+INCOMING TRANSMISSION	收到来电
+IRQ already in use	IRQ已在使用中
+IRQ:	中断号：
+Ignore	忽略
+In the Nick of Time	千钧一发
+Incompatable scenario file detected. The scenario may be corrupt.	检测到不兼容的场景文件. 场景可能已损坏.
+Incompatible scenario file detected. The scenario may be corrupt.	检测到不兼容的任务文件，文件可能已损坏。
+Infantry	步兵
+Infiltrate Bio-Research facility.	潜入生物研究设施。
+Infiltrate the Radar Dome.	潜入雷达站。
+Infiltrate the research center.	潜入研究中心。
+Information on our new Advanced Tactical Submarine was leaked to the Allies, and they have invaded our territory, determined to stop us. You must stop them. Regain control of our bases as they are revealed by the signal flares. Do not let any Allied attacks stop you. We have received word that a detachment of cruisers is on its way here. Once you recover the sub pen, use the new ATS to prevent the cruisers from destroying our operation.	新型先进战术潜艇的情报泄露给盟军，\n他们已入侵我国领土，誓要阻止我们。@@必须阻止他们。按照信号弹指示夺回我方基地，\n不让盟军进攻得逞。@@据报一支巡洋舰分队正在赶来。夺回潜艇基地\n后，用新型战术潜艇阻止巡洋舰摧毁我们的\n行动。
+Inherit previous map	沿用上一张地图
+Init String	初始化字符串
+Init String:	初始化字符串
+Initializing Modem...	正在初始化调制解调器…
+Insufficient Disk Space to	磁盘空间不足，无法
+Insufficient Disk Space to run Red Alert.	磁盘空间不足，无法运行《红色警戒》。
+Insufficient disk space to save a game.	磁盘空间不足，无法保存游戏。
+Insufficient disk space to save a game. Please delete a previous save to free up some disk space and try again.	磁盘空间不足，无法保存游戏。请删除先前的存档以释放空间后重试。
+Insufficient disk space to save a game. Please delete a previous saved games to free up some disk space and try again.	磁盘空间不足, 无法保存游戏. 请删除以前保存的游戏释放一些磁盘空间后再试.
+Insufficient disk space to save scenario. Please delete a previous scenario to free up some disk space and try again.	磁盘空间不足，无法保存场景。请删除先前的场景以释放空间后重试。
+Intelligence indicates that a large portion of the Allied Naval Fleet will stop for refueling at a base in this area. Destroy the fleet and the base. Beware the long range of their cruisers.	情报显示盟军舰队大部将在这一地区的基地\n补给。摧毁舰队和基地。当心他们的巡洋舰\n射程很远。
+Interface	界面
+Interior	室内
+Internet	互联网
+Internet Game	互联网游戏
+Intro	开场
+Intro & Sneak Peek	简介/先睹为快
+Intro Theme	开场主题曲
+Intruder Alert! Release the dogs!	入侵警报！放出军犬！
+Invalid Port and/or IRQ	端口或中断号无效
+Invalid Port and/or IRQ settings	端口或中断号设置无效
+Invalid Port or Port is in use	端口无效或端口正在使用中
+Invalid Port/Address. COM	端口/地址无效。COM
+Invalid Port/Address. COM 1-4 OR ADDRESS	COM端口1-4或地址无效.
+Invulnerability Device	无敌装置
+Iron Curtain	铁幕
+Island Plateau (Large 4 players)	岛屿高地（大，4 人）
+Island Plateau (Lg 4 players)	岛屿高地（大，4 人）
+Island Wars Extreme (Mega 8 players)	岛屿战争·极限（超大，8 人）
+Island hoppers (4)	跳岛作战（4）
+Isle of Fury (6-8)	狂怒之岛（6-8）
+Isle of Fury (Lg)	狂怒之岛（大）
+It came from RA! 2: Rescue!	它来自红警！2：营救！
+It's safe to move now. Let's go.	现在可以安全行动了，我们走。
+January	一月
+Join	加入
+Join Network Game	加入联机游戏
+Join Serial Game	加入串口游戏
+Karen	凯伦
+Keep off the Grass (Sm)	勿踏草坪（小）
+Keep off the grass	勿踏草坪
+Keep the Chronosphere on-line	让超时空传送仪保持工作状态
+Keep the bridge intact.	保持桥梁完好。
+Kennel	犬舍
+Keyboard	键盘
+Khalkis island contains a large quantity of ore that we need. The Allies are well aware of our plans, and intend to establish their own base there. See to it that they fail. In addition, capture their radar center so we can track Allied activity in this area.	哈尔基斯岛蕴藏大量我们需要的矿石。\n盟军很清楚我们的计划，也打算在那里建立\n基地。务必让他们失败。此外占领他们的雷达\n中心，以便监视这一地区的盟军活动。
+Kill the enemy spy	杀死敌人的间谍
+Kills:	击杀:
+King of the Hills (Lg)	山丘之王（大）
+King of the Hills Extreme (Mega 8 players)	山丘之王·极限（超大，8 人）
+Kosygin has indicated that this is the sight of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed yet. Take the facility off-line and then destroy any atomic weapons that exist.	柯西金指出，这里就是斯大林主要原子武器\n工厂的所在地。接近苏军基地时务必万分谨慎\n——我们不知道是否已有原子弹处于待发状态。\n先让设施瘫痪，再摧毁其中所有核武器。
+Kosygin has indicated that this is the site of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed yet. Take the facility off-line and then destroy any atomic weapons that exist.	科西金透露这一地区是敌方最主要的\r核武器制造工厂，接近敌人的基地必须非常小\r心，因为还不知道敌人的核武器是否已经瞄准\r什么目标。切断敌人的能源供应，然后消灭敌\r人的核武器设施。
+Kosygin killed	科西金被杀
+LANDCOM 16 HQS. TOP SECRET. TO: FIELD COMMANDER A9 CONGRATULATIONS. CAPTURING TECH CENTERS HAS REVEALED AN UNDERGROUND WEAPONS FACILITY. PLACE EXPLOSIVE CHARGES ON ALL GENERATORS. RESULTING EXPLOSIONS SHOULD DESTROY FACILITY. GET OUT BEFORE NERVE GAS IS USED. TRANSMISSION ENDS.	16号文件最高机密至：\rA9军团\r\r恭喜。占领敌人的技术中心后发现一个\r地下的武器设施。将炸弹放在所有的\r发电机旁，以炸毁整个设施。\r必须抓紧时间在敌人施放神经毒气前出来。
+LANDCOM 16 HQS. TOP SECRET. TO: FIELD COMMANDER A9 CONGRATULATIONS. CAPTURING TECH CENTERS HAS REVEALED AN UNDERGROUND WEAPONS FACILITY. PLACE EXPLOSIVE CHARGES ON ALL GENERATORS. RESULTING EXPOSIONS SHOULD DESTROY FACILITY. GET OUT BEFORE NERVE GAS IS USED. TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9@@恭喜你。占领科技中心后，我们发现了一座\n地下武器设施。在所有发电机上安放炸药，\n引发的爆炸应能摧毁整座设施。@在神经毒气\n释放前撤离。@@通讯结束。
+LANDCOM 16 HQS. TOP SECRET. TO: FIELD COMMANDER A9 INTELLIGENCE RECON SHOWS HEAVY SOVIET MOVEMENT IN YOUR AREA. NEARBY BRIDGES ARE KEY TO SOVIET ADVANCEMENT. DESTROY ALL BRIDGES ASAP. TANYA WILL ASSIST. KEEP HER ALIVE AT ALL COSTS. CONFIRMATION CODE 1612. TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9。@@侦察显示你所在区域苏军调动频繁。\n附近桥梁是苏军推进的关键，立即摧毁所有\n桥梁。谭雅将协助你，必须不惜一切保证她的\n安全。@@确认代码1612。@@通讯结束。
+LANDCOM 16 HQS. TOP SECRET. TO: FIELD COMMANDER A9 INTERCEPTION OF SOVIET COMMUNIQUE INDICATES THEIR IRON CURTAIN RESEARCH WAS SET BACK BY ESPIONAGE. EXCELLENT WORK, COMMANDER! COMMUNIQUE WAS TRACED BACK TO SECRET SOVIET BASE IN BORNHOLM. INVESTIGATE POSSIBLE CONNECTION WITH IRON CURTAIN RESEARCH. CAPTURE RADAR CENTER AND DESTROY SUB PRODUCTION CAPABILITY. CONFIRMATION CODE 1138. TRANSMISSION ENDS.	陆军司令部第16总部。绝密。致：野战指挥官\nA9。截获的苏军通讯表明，他们的铁幕研究因\n间谍活动受挫。干得漂亮，指挥官！\n通讯溯源至博恩霍尔姆的苏军秘密基地。\n调查其与铁幕研究的关联，占领雷达中心并\n摧毁潜艇生产能力。确认代码1138。\n通讯结束。
+LEADERSHIP:	指挥：
+LOST:	损失：
+Lake Land (Lg 8 players)	湖泊之地（大，8 人）
+Land Locked (Lg 8 players)	内陆封锁（大，8 人）
+Land Locked (Medium 8 players)	内陆封锁（中，8 人）
+Legacy of Tesla	特斯拉的遗产
+Lesson in Blood	血的教训
+Let us send out our women and children!	让我们把妇女和儿童派出去！
+Let's Make a Steal	咱们去偷一把
+Light Tank	轻型坦克
+Line busy.	线路繁忙.
+Load	加载
+Load Map	加载地图
+Load Mission	加载任务
+Loading	载入中
+Lobby	大厅
+Locate & evacuate with the transport.	找到目标并用运输载具撤离。
+Locate & free the hostages.	找到并解救人质。
+Location of control center is in the	控制中心位于
+Longbow Helicopter	长弓直升机
+Look for the flares	寻找信号弹
+Lost connection to Westwood Online, outside users will not be able to page you.	与Westwood Online的连接中断, 外部用户将无法呼叫您.
+Low Power	电力不足
+Low Power: AA-Guns offline	电力不足：防空炮离线
+Low Power: Tesla Coils offline	电力不足：磁暴线圈离线
+Ludwig's House	路德维希家
+M.A.D. Tank	疯狂坦克
+Mad Tank detonation imminent!	疯狂坦克即将引爆！
+Main Menu	主菜单
+Mambo's Hut	曼博小屋
+Mammoth Tank	猛犸坦克
+Map Selection	地图选择
+Map: %s	地图: %s
+Maria	玛丽亚
+Mayor: Yes, yes. I will see to it that	市长: 是的, 是的. 我会注意的
+Mech Man 2	机械人 2
+Mechanic	机械师
+Medium	中
+Medium Tank	中型坦克
+Meltdown Imminent!	即将发生核熔毁！
+Menelik's House	孟尼利克家
+Message:	消息:
+Middle Ground (Med 8 players)	中间地带（中，8 人）
+Middle Ground (Medium 8 players)	中间地带（中，8 人）
+Mig Attack Plane	米格攻击机
+Mine Layer	布雷车
+Missile Silo	导弹发射井
+Missile Sub	导弹潜艇
+Mission	任务
+Mission Accomplished	任务完成
+Mission Description	任务说明
+Mission Failed	任务失败
+Mission Objective	任务目标
+Mission Saved	任务已保存
+Mission is	任务正在
+Mission is loading. Please	任务载入中，请稍候
+Mission is loading. Please wait...	正在加载任务.请稍等...
+Mission is restarting. Please wait...	任务正在重启，请稍候…
+Mobile Construction Vehicle	移动工程车
+Mobile Gap Generator	机动裂缝产生器
+Modem Initialization	调制解调器初始化
+Modem/Serial	调制解调器 / 串口
+Moderate production speed.	限制生产速度。
+Move to waypoint A. Shown by flare.	移动到A路点，信号弹已标示。
+Move to waypoint B. Shown by flare.	移动到B路点，信号弹已标示。
+Move to waypoint C. Shown by flare.	移动到C路点，信号弹已标示。
+Move to waypoint D. Shown by flare.	移动到D路点，信号弹已标示。
+Movies	影片
+Mubasa's Hut	穆巴萨小屋
+Multiplay Map	多人地图
+Multiplayer	多人游戏
+Multiplayer Game	多人游戏
+Multiplayer Map	多人游戏地图
+Music Factory	音乐工厂
+Music Volume	音乐音量:
+Music Volume:	音乐音量:
+NEUTRAL:	中立：
+NORTH BY NORTHWEST (4-8)	西北偏北（4-8）
+Name:	名称:
+Naval Conquests (Mega 8 players)	海征服（超大，8 人）
+Naval Yard	船坞
+Nest gassed	巢穴已被毒气覆盖
+Network	网络
+Network Game Setup	联机游戏设置
+New Chat	新聊天
+New Game	新游戏
+New Missions	新任务
+No Sound Card Detected	没有检测到声卡
+No carrier.	无载波.
+No dial tone. Ensure your	无拨号音，请检查
+No dial tone. Ensure your modem is connected to the phone line and try again.	没有拨号音. 确保调制解调器已连接到电话线, 然后再试一次.
+No files available	没有可用文件
+No more objects of this type are available.	此类型的对象已无可用的了。
+No registered modem	未注册调制解调器
+No saved games available.	没有可用存档。
+No theme	无主题
+Normal	正常
+North By Northwest (Lg)	西北偏北（大）
+Not a Null Modem Cable	不是空调制解调器线缆
+Not a Null Modem Cable Attached! It is a modem or loopback cable.	没有一个调制解调器电缆连接! 它是调制解调器或环回电缆.
+Not enough available power	电力不足
+Nothing to join!	没什么可加入!
+Now that the complex has been infiltrated, the launch control centers must be deactivated. Get your engineers to the control centers and deactivate them before the missiles reach their targets. Enemy technicians can help in locating the control centers if they are kept alive.	设施已被渗透，现在必须关闭发射控制中心。\n让工程师赶在导弹命中目标前抵达并关闭它们。\n若能保全敌方技术人员，他们可协助定位\n控制中心。
+Null Modem	调制解调器
+Number invalid.	号码无效.
+Number:	数量:
+OK	确定
+Objective 1 Complete	目标一完成
+Objective 2 Complete	任务2完成
+Objective 3 Complete	目标三完成
+Objective Failed. Stavros has escaped.	任务失败，斯塔夫罗斯已经逃脱。
+Obsolete saved game.	存档版本过旧。
+Official	官方
+Official chat channels	官方聊天频道
+Oil Pump	抽油机
+Oil Tanker	油罐车
+On Your Marks (Medium 4 players)	各就各位（中，4 人）
+On your Marks (Med 4 players)	各就各位（中，4 人）
+One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We will extract him from the Riga compound where he is stationed. Use a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, guide him back to your base any way you can.	斯大林首席核战略家弗拉基米尔·柯西金有意\n叛逃，他掌握的情报对我们极为宝贵。\n要把他从驻地里加营地转移出来。@@派间谍潜入苏军指挥中心与柯西金接触，\n他离开大楼后，不惜一切把他带回我方基地。
+One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We wish to "extract" him from the Riga compound, where he is stationed. Use a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, get him back to your base any way you can.	斯大林首席核战略家弗拉基米尔·柯西金有意\n叛逃。他掌握的斯大林核战略情报对我们极为\n宝贵。我们要把他从驻地里加营地「转移」\n出来。派间谍潜入苏军指挥中心与柯西金接触；\n他离开大楼后，不惜一切把他带回我方基地。
+One of our key European command centers had been sabotaged. The Saboteur has planted charges in key structures, and can detonate them at will. If the charges are detonated, our base will be rendered defenseless to the Allied presence in the area, and our command center will fall. You must prevent this. Track down the saboteur and eliminate him. Once done, remove the nearby Allied threat and ensure our command center remains intact.	我方一处重要欧洲指挥中心遭到破坏。\n破坏者已在关键建筑安放炸药，可随时引爆。@@一旦引爆，我方基地将在盟军面前失去防御，\n指挥中心也会陷落。必须阻止此事。@@追捕并消灭破坏者，随后清除附近盟军威胁，\n确保指挥中心完好。
+Only one player?	只有一个玩家?
+Only the host can modify this option.	只有房主可以修改此选项.
+Oops!	哦欧!
+Open Warfare (Mega 8 players)	公开交战（超大，8 人）
+Opponent	对手:
+Opponent:	对手:
+Options	选项
+Options Menu	选项菜单
+Ore Harvested By	矿石采集方
+Ore Mine	矿场
+Ore Refinery	矿石精炼厂
+Ore Regenerates	矿石再生
+Ore Silo	矿石筒仓
+Ore Truck	采矿车
+Ore grows quickly.	矿石快速再生。
+Ore:	矿石：
+Other player has left the	其他玩家已离开
+Other player has left the game.	其他玩家已离开游戏。
+Other system not	对方系统未
+Other system not responding!	其他系统没有响应!
+Our assault on the USSR is underway, although our efforts are being hindered by large pockets of soviet armor. To counter this we need to move warships up the Volga river, but there is a bottleneck near Volograd which you must clear so our naval vessels can move in. Good Luck.	我军对苏联的进攻正在进行，但大批苏军装甲部队严重\r阻碍了攻势。为此我们需要让战舰沿伏尔加河溯流而上，\r但伏尔加格勒附近有一处咽喉要道，你必须将其清除，\r好让海军舰艇通过。祝你好运！
+Our assault on the USSR is underway, although our efforts are being hindered by large pockets of soviet armor. To counter this we need to move warships up the Volga river, but there is also a bottleneck near Volograd which you must clear so our naval vessels can move in. You have one hour. Good Luck.	我军对苏联的进攻正在进行，但大批苏军\n装甲部队阻碍了攻势。需让战舰沿伏尔加河\n溯流而上，但伏尔加格勒附近有一处咽喉要道\n必须清除，海军舰艇才能通过。你有一小时。\n祝你好运。
+Our latest technology, the Chronosphere, is housed in this research station. The timer represents the appointed time for the completion of a vital experiment. The Soviets have learned of this and are moving in. Protect the Chronosphere and the Advanced-Tech research center. Make sure the base is fully powered at the appointed time. If not, all will be lost!	我们最新的科技——超时空传送仪——就\n安置在这座研究站里。计时器显示的正是关键\n实验预定完成的时刻。苏军已得知此事，\n正在向我方推进。保护超时空传送仪与高科技\n研究中心，并确保在预定时刻基地供电充足。\n否则，一切都将付诸东流！
+Our spy has informed us of a new technology the Allied forces are developing. Stalin wishes to acquire it. Use Volkov to steal this prototype vehicle, and make sure they will not be able to reproduce it. Destroy the production facility after stealing the plans for the vehicle, and then bring Stalin his new toy. Do not fail us.	间谍报告盟军正在研发一项新技术，\n斯大林想据为己有。@@派沃尔科夫盗取该原型载具，并确保他们无法\n复制。窃取设计图后摧毁生产设施，\n然后把斯大林的新玩具带回来。@@不要让我们失望。
+Pablo's Wicked Pub	巴勃罗酒馆
+Packet received too late!	收到数据包太晚了!
+Page User	呼叫用户
+Palette	调色板
+Parabombs	伞投炸弹
+Parachute Saboteur	空降破坏者
+Paratroopers	伞兵
+Password:	密码:
+Patch	地表补丁
+Phase Transport	相位运输车
+Phil	菲尔
+Phone List	电话列表
+Phone Listing	电话簿
+Pillbox	碉堡
+Planes "passing by" don't concern me.	"路过"的飞机可不关我的事。
+Plans stolen... erasing all data.	图纸被偷……正在删除所有数据。
+Play	播放
+Player	玩家
+Players	玩家
+Players:	玩家:
+Please Stand By...	请稍候...
+Please Wait	请稍候
+Please insert CD %d (%s)	请插入第 %d 张光盘（%s）
+Please insert CD %d (%s) into the CD-ROM drive.	请将CD %d(%s)插入CD-ROM驱动器.
+Please insert CD 1 (RED ALERT DISK 1) into the CD-ROM drive.	请将第一张CD1(RED ALERT CD #1)放入光驱中
+Please insert CD 2 (RED ALERT DISK 2) into the CD-ROM drive.	请将第二张CD 2(RED ALERT CD#2）放入光驱中
+Please insert a Red Alert CD into the CD-ROM drive.	请将《红色警戒》光盘放入光驱。
+Please select 'Settings' to	请选择「设置」以
+Please select 'Settings' to setup default configuration	请选择"设置"以还原默认配置
+Please set the difficulty level.	请设置游戏难度.
+Please set the difficulty level. It will be used throughout this campaign.	请设置战役难度。它将在整个战役中被使用。
+Please wait %02d seconds.	请等待 %02d 秒。
+Points	点
+Poison Allied water supply.	在盟军水源中投毒。
+Port:	端口:
+Portions of the map that don't fit on the new size will be deleted! Resize the map?	地图中超出新尺寸的部分将被删除！要调整地图大小吗？
+Potato Field	马铃薯地
+Power Output	电力输出
+Power Output (low)	电力输出（低）
+Power Plant	发电厂
+Power failure... backup power in 5 min.	电力故障……备用电力5分钟后接通。
+Powering up vehicle.	载具启动中。
+Press ESC to cancel.	按 ESC 取消。
+Prestor John's House	祭司王约翰家
+Primary	主要
+Priority One is to establish a base and get your spy into one of the Soviet tech centers in the base across the gulf. Data on the Iron Curtain is in there and we need it. Once you get the data complete your mission... wipe out everything.	首要任务是建立基地，派间谍潜入海湾对岸的\n苏军科技中心。铁幕资料就在那里，\n必须取得。拿到资料后即完成任务——把所有\n东西夷为平地。
+Priority One is to establish a base and get your spy into one of the Soviet tech centers in the base across the gulf. Data on the Iron Curtain is in there and we need it. Once you get the data complete your mission...wipe out everything.	首先建立一个基地，然后派间谍到敌方海\r湾附近的技术中心去窃取敌人的“特种装\r甲生成器”技术情报，然后消灭敌人所有\r的作战部队和建筑！
+Prison	监狱
+Prisoners executed.	俘虏已被处决。
+Prisoners freed.	战俘已获救。
+Prof. Einstein	爱因斯坦教授
+Protect Command Center at all costs!!!	不惜一切代价保护指挥中心！！！
+Pulse Dial	脉冲拨号
+Pulse Dialing	脉冲拨号
+Radar Dome	雷达站
+Radar Dome was destroyed	雷达站被摧毁
+Radar Jammer	雷达干扰器
+Radio 2	电台 2
+Random	随机
+Random Violence (Mega 8 players)	随机暴力（超大，8 人）
+Ranger	游骑兵
+Re-program all generator computers	改变动力系统计算机的程序
+Receiving scenario from host.	从主机接收场景.
+Reconnecting to %s	正在重新连接 %s
+Reconnecting to %s.	正在重新连接 %s。
+Red Alert is unable to detect your CD ROM drive.	《红色警戒》无法检测到光驱。
+Red Alert was unable to run the registration software.	《红色警戒》无法运行注册程序。
+Red Alert was unable to run the registration software. You need to install Westwood Chat from the Red Alert CD to register.	红色警戒无法运行注册程序。你需要从红警光盘安装 Westwood Chat 才能注册。
+Red Alert! Civilian heavy weaponry	红色警报！发现平民重武器，
+Redirecting Badger Bombers.	獾式轰炸机正在改变航向。
+Register	注册
+Reinforcements arrive in 10 minutes.	增援部队将在10分钟后到达。
+Reinforcements arrive in 30 minutes	增援部队将在30分钟后到达
+Reinforcements arriving to the northeast	增援部队正从东北方向赶来
+Reinforcements arriving to the northwest	增援部队正从西北方向赶来
+Reinforcements.	增援部队。
+Reject	拒绝
+Relay Station	中继站
+Release	释放
+Repair	维修
+Repeat	重复
+Request denied.	请求被拒绝.
+Rescue Einstein from the Headquarters inside this Soviet complex. Once found, evacuate him via the helicopter at the signal flare. Einstein and Tanya must be kept alive at all costs. Beware the Soviet's Tesla Coils. Direct Tanya to destroy the westmost power plants to take them off-line.	从这座苏军设施的总部救出爱因斯坦，\n带到信号弹处的直升机撤离。爱因斯坦和谭雅\n必须不惜代价保全。当心苏军磁暴线圈，\n指挥谭雅摧毁最西侧发电厂使其断电。
+Rescue Tanya. Your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet Base where he will hijack a truck and free Tanya. With Tanya's help, take out the air defenses on the island and a Chinook will arrive to rescue her. Then destroy all remaining Soviet buildings and units.	营救谭雅。你的间谍可以绕过除军犬外的任何\n敌方单位而不被发现。让他潜入附近苏军\n基地的兵工厂，劫持一辆卡车并救出谭雅。\n在谭雅协助下摧毁岛上的防空设施，\n随后会有支奴干直升机前来接应。之后摧毁\n所有剩余的苏军建筑与单位。
+Rescue the scientists.	营救科学家。
+Research Facility	研究设施
+Reset Values	重置数值
+Resign Game	认输
+Restart	重新开始
+Restore full power	恢复完整的能量供给
+Resume	继续
+Resume Mission	恢复任务
+Retrieval Failed! Volkov has been re-	回收失败！沃尔科夫已被重新
+Return To Zion (Medium)	返回锡安（中）
+Return to Zion (Lg)	返回锡安（大）
+Return to game	返回游戏
+Ricktor's House	里克托家
+Rifle Infantry	步枪兵
+Rikitikitembo's Hut	里基提基坦博小屋
+Ring of Land (Lg)	环陆（大）
+River	河流
+River Crossing (Sm 4 players)	渡河（小，4 人）
+River Crossing (Small 4 players)	渡河（小，4 人）
+River Rampage (Mega 8 players)	河流狂暴（超大，8 人）
+River Rapids (Large 6 players)	河流急滩（大，6 人）
+River Rapids (Lg 6 players)	河流急滩（大，6 人）
+Rivers Wild (Mega 8 players)	狂野之河（超大，8 人）
+Road	道路
+Road Bib	道路边缘
+Roarke's Hut	罗克小屋
+Rock	岩石
+Rocket Soldier	火箭兵
+Roll Out	出动
+Rorkes Drift (Large 4 players)	罗克渡口（大，4 人）
+Rorkes Drift (Lg 4 players)	罗克渡口（大，4 人）
+Rumors abound that the Soviet Iron Curtain is nearing completion. In addition, an even more powerful version of that weapon is also in the works. One research facility is more protected than the rest - find out why. Capture all technology centers, and destroy any Iron Curtain prototype that you encounter. Our newly developed Longbow Helicopter should be able to assist your attacks.	有传言称苏军铁幕即将完成，更强大的版本\n也在研发。其中一座研究设施戒备格外森严\n——要查明原因。占领所有科技中心，\n遇到铁幕原型就摧毁它。@@我们新研制的长弓直升机可支援你的进攻。
+Run SETUP program first.	请先运行 SETUP 程序。
+Run for Your Life	逃命
+Run for it!	快跑！
+Russia	苏联
+SAM Site	萨姆导弹阵地
+SELECT TRANSMISSION	选择通讯
+STOP THEM!	拦住他们！
+Saboteur	破坏者
+Sala's House	萨拉家
+Sandbags	沙袋
+Sarin facility destroyed	沙林毒气设施被摧毁
+Save	保存
+Save Game	保存游戏
+Save Game...	保存游戏
+Save Map	保存地图
+Save Mission	保存任务
+Save game options are not	存档选项不可用
+Save game options are not allowed during a multiplayer session.	联机对战中不能使用存档功能。
+Scatter	分散
+Scenario Options	任务选项
+Scenario authentication code missing or invalid. Re-save scenario to correct it.	场景验证码缺失或无效。请重新保存场景以修正。
+Scenario:	场景:
+Scenarios	任务场景
+Scenarios don't match.	场景不匹配
+Scientist	科学家
+Scorch Mark	焦痕
+Score Theme	结算主题曲
+Score: %d	得分：%d
+Scroll Rate	滚动速率
+Scroll Rate:	滚动速率:
+Search	搜索:
+Secondary	副武器
+Secure the middle island	占领中间的那个小岛
+Select	选择
+Select Multiplayer Game	选择多人游戏
+Select Object	选择物件
+Select Serial Game	选择串口游戏
+Select a target	选择目标
+Selection	选择
+Self Destruct Sequence Activated!	自毁程序已启动！
+Sell	出售
+Sell Structure	出售建筑
+Selling	出售中
+Send Message	发送消息
+Sending scenario to remote players.	向远程玩家发送场景.
+Service Depot	维修坪
+Settings	设置
+Shelly	雪莉
+Shock Trooper	磁暴步兵
+Shore	海岸
+Show true object names.	显示真实物件名称。
+Shroud Regrows	迷雾重新覆盖
+Shroud:	战争迷雾：
+Shuffle	随机
+Sidebar	侧边栏
+Signal for reinforcements	发出增援信号
+Signal for reinforcements!	发出增援信号！
+Skirmish	遭遇战
+Slope	斜坡
+Slower	更慢
+Smash	粉碎
+Smugglers Cove (Large 6 players)	走私者海湾（大，6 人）
+Snake	蛇
+Sniper	狙击手
+Snow Garden (Sm 2 players)	雪之花园（小，2 人）
+Snow Garden (Small 2 players)	雪之花园（小，2 人）
+Snowball fight (Lg)	打雪仗（大）
+So Yuri, what did they want now? More	尤里，他们这次要什么？还要
+Sonar Pulse	声呐脉冲
+Sound Controls	音效设置
+Sound Volume	音量:
+Sound Volume:	音量:
+Soviet	苏联
+Soviet Tech Center	苏联科技中心
+Soviet activity in Siberia is increasing. A large shipment of atomic material is on its way through this area, and we need it stopped. Destroy all of the Soviet convoy trucks and prevent the Soviets from furthering their atomic testing. Be careful of the convoy truck cargo -- atomic material is highly unstable. The mission is complete when all the convoy trucks from each of the seven convoys have been destroyed.	苏军在西伯利亚活动加剧，一批核材料正途经\n此地，必须拦截。摧毁所有苏军车队卡车，\n阻止其核试验。@@小心车队货物——核材料极不稳定。@@七支车队的所有卡车均被摧毁后即完成任务。
+Soviet forces approaching.	苏军部队正在逼近。
+Soviet forces are moving into rural Athens, threatening the civilian population. Evacuate at least one person from each of the four towns to the island in the northeast of the map. The civilians are hiding in the town churches, and will only come out when you enter the town. Get in, get them out of the town, and to the island. The civilians are your primary objective here -- removing the Soviet threat is optional.	苏军正向雅典郊外推进，威胁平民。\n每座城镇至少救出一人，送到地图东北方的\n岛屿。@@平民藏在镇上教堂里，只有你进入城镇才会\n出来。进去、带出城镇、送上岛。@@平民是首要目标——消灭苏军是可选任务。
+Soviet forces are trying to retake the pass you cleared for our convoys. Don't let this happen. Hold the pass and prevent the Soviets from from taking this vital area. Destroy all Soviet units and buildings in this region.	苏军企图夺回你为车队打通的隘口，\n绝不能让他们得逞。守住隘口，阻止苏军占领\n这一要地，歼灭该地区所有苏军单位和建筑。
+Soviet forces are trying to retake the pass you cleared for our convoys. Don't let this happen. Hold the pass and prevent the Soviets from taking this vital area. Destroy all Soviet units and buildings in this region.	苏联试图夺回你为补给运输队清除的路段。\r粉碎苏联的企图，坚守这块重要的阵地。\r摧毁该区域的所有苏联设施。
+Soviet structures detected. Destroy	建筑。摧毁该基地及所有
+Soviet: Besieged	苏联：围城
+Soviet: Brothers in Arms	苏联：血脉相连
+Soviet: Deus Ex Machina	苏联：天外救星
+Soviet: Don't Drink The Water	苏联：请勿饮用此水
+Soviet: Grunyev Revolution	苏联：格鲁涅夫革命
+Soviet: Legacy of Tesla	苏联：特斯拉的遗产
+Soviet: Let's Make a Steal	苏联：偷天换日
+Soviet: Mousetrap	苏联：捕鼠器
+Soviet: Nuclear Escalation	苏联：核升级
+Soviet: Paradox Equation	苏联：悖论方程
+Soviet: Proving Grounds	苏联：试验场
+Soviet: Shock Therapy	苏联：休克疗法
+Soviet: Situation Critical	苏联：形势危急
+Soviet: Soviet Soldier Volkov & Chitzkoi	苏联：苏军战士沃尔科夫与契特卡伊
+Soviet: Test Drive	苏联：试车
+Soviet: Testing Grounds	苏联：试验场
+Soviet: Top o' the world	苏联：世界之巅
+Spain	西班牙
+Special 1	特殊 1
+Special 2	特殊 2
+Special Options	特殊选项
+Spy Info	间谍消息
+Spy Plane	侦察机
+Spy escaped	间谍逃走了
+Spy killed	间谍被击毙
+Squish mark	压痕
+Stalin wishes to field-test a newly acquired vehicle against the Allied dogs. This vehicle is capable of bending light around it's hull, "phasing" out of the visible spectrum. Take this vehicle, and infiltrate the Allied base. For this test, destroy their radar dome and tech center, bringing their communications down. Once you have done this, reinforcements will be sent in to wipe out the base. If you do not return with the vehicle intact, do not return at all.	斯大林想用新获得的载具对抗盟军军犬，\n进行实战测试。该载具能使光线绕过车身，\n从可见光谱中“消失”。@@驾驶它潜入盟军基地，摧毁雷达站和科技中心，\n切断其通讯。完成后援军将进入消灭基地。@@若载具不能完好带回，就别回来了。
+Start New Game	开始新游戏
+Starting Credits	初始资金
+Starting Credits:	初始资金：
+Stavros was killed	斯塔夫罗斯被杀
+Steel Crate	钢制箱
+Steve	史蒂夫
+Stop	停止
+Stop him! Release the dogs!	拦住他！把军犬放出去！
+Strathearn Valley (Large 6 players)	斯特拉森山谷（大，6 人）
+Strathearn Valley (Lg 6 players)	斯特拉森山谷（大，6 人）
+Structures	建筑
+Sub Pen	潜艇基地
+Submarine	潜艇
+Super Bridgehead (Mega 8 players)	超级桥头堡（超大，8 人）
+Super Mekong (Mega 8 players)	超级湄公河（超大，8 人）
+Super Ore Garden (Mega 8 players)	超级矿石园（超大，8 人）
+Super Ore Gardens (Mega 8 players)	超级矿石园（超大，8 人）
+Supply Truck	补给卡车
+Surrender	投降
+TO: FIELD COMMANDER A9 RE: TANYA COVERT OP. SOVIETS HAVE DISCOVERED OUR ATTEMPT TO HINDER NEW WEAPON DEVELOPMENT. TANYA IN JEOPARDY. HOWEVER, MISSION MUST BE COMPLETED. ALL SOVIET RESEARCH CENTERS MUST BE DESTROYED. REINFORCEMENTS WILL BE PROVIDED WHEN POSSIBLE. EXPECT SOME HELP FROM FORCES AMONG THE LOCALS. COMPLETE MISSION, AND GET TANYA BACK IN ONE PIECE.	致：野战指挥官A9。事由：谭雅秘密行动。@@苏军发现我们试图阻止其新武器研发，\n谭雅陷入危险，但任务必须完成：摧毁所有\n苏军研究中心。@@援军将在可能时派出，当地人也会提供帮助。@@完成任务，并把谭雅完整带回。
+TO: Field Commander S7 FROM:Soviet Command PRIORITY ONE We received this garbled transmission from a scout group sent into a suspected Allied test site: <TRANSMISSION BEGINS> All... te.t area di..overed! Chonos... test g... crazy! Weapons... effected by... air units inop... Area unst.ble! Ch...osphere must be affect... <TRANSMISSION LOST> You are to investigate this. If the Chronosphere is indeed behind it, this is a perfect opportunity to capture it. See that it happens.	致：野战指挥官S7。发自：苏军司令部。\n最优先。@@我们收到侦察小队从疑似盟军试验场发来的\n杂乱电文：@@<通讯开始>@全部…测试区已发现！超时空…\n试验进行中！武器…失效，空中单位失联…\n区域不稳定！传送仪似乎受影响…@@<通讯中断>@@命你调查。若确为超时空传送仪所致，\n正是夺取它的绝佳机会。务必成功。
+TOP SCORES	最高分
+TOTAL SCORE:	总得分：
+Tanya	谭雅
+Tanya was killed	谭雅被杀了
+Targeting flash visible to	瞄准闪光对…可见
+Team Members	队伍成员
+Tech Level	科技等级
+Tech Level:	科技等级:
+Tech center was destroyed	技术中心被摧毁
+Technician	技术员
+Technicians: We can shut that fencing down for you, just get us into one of the fence power arrays. The first one is across the water.	技术人员: 我们可以帮你关掉栅栏, 只要把我们弄到一个栅栏电源阵列里. 第一个在水的对面
+Technology Center	科技中心
+Temperate	温和的
+Terminate	终结
+Tesla Coil	磁暴线圈
+Tesla Tank	磁暴坦克
+Thank you! I'll help you get into town!	谢谢你！我帮你进城！
+The Allied base in this region is proving to be problematic. Your mission is to take it out so that we can begin to move forces through this area. As long as they have communications they will be able to call upon heavy reinforcements. Crush their communications, and they should be easier to remove.	这一地区的盟军基地成了麻烦。你的任务是\n拔掉它，好让我们能向此地调兵。只要通信\n还在，他们就能召来重型增援。摧毁其通信\n设施，之后解决他们就容易多了。
+The Allied forces have intercepted and destroyed a convoy that carried parts for our secret weapon. One truck remains, but they have captured that last truck and its cargo. This is not acceptable! You are to destroy that truck before the Allies leave the area with it.	盟军截获并摧毁了一支运送秘密武器部件的\n车队。只剩一辆卡车，但他们已连车带货一并\n俘获。这绝不能容忍！必须在盟军把车带出该\n地区之前将其摧毁。
+The Allies are developing a new Chrono-based weapon at a nearby facility. Crushing them would be a simple matter, but they are well defended, and all our attempts at assault have met with defeat. Time for a new approach. Capture the chronosphere, and use it to send an MCV to the large island. Once there, capture the research facility, and destroy the base. Use the supply truck to poison the water supply via the waterfalls above the town. With the base dead, it will be easy to capture the chronosphere.	盟军正在附近设施研发新型超时空武器。\n碾碎他们本是小事，但他们防守严密，\n我们历次进攻均告失败。该换个办法了。@@占领超时空传送仪，用它把基地车送到大岛。\n抵达后占领研究设施并摧毁基地。@@用补给卡车经镇上瀑布向下游水源投毒。\n基地瘫痪后，占领传送仪就容易了。
+The Allies are testing a new air-fuel bomb in this area. Terminate their tests. Destroy the Allied presence in the area, but be wary of their test-runs. The target coordinates for the tests are kept in their relay station in the western base. If you take control of the station, the location of the tests will be revealed to you. The runs themselves can be stopped by destroying the tech center in the northeast base. Do not fail us.	盟军正在此地测试新型燃料空气炸弹，\n必须终止其试验。@@消灭该地区盟军，但提防他们的试爆。@@试验目标坐标存放在西面基地的中继站。\n占领该站即可获知试验地点。@@摧毁东北基地的科技中心即可阻止试爆。@@不要让我们失望。
+The Allies have captured Volkov in an attempt to learn the secrets of his construction. This is not allowed. Destroy the four Allied radar sites in the area, allowing us to reactivate our tracking devices and locate Volkov. Once located, send a scientist into the structure to reactivate him. Guide him to our chinook, where he will be airlifted out of the area. Once safe, destroy all Allied forces in the area. Hurry. If the Allies discover Volkov's control codes, he will have to be destroyed as well.	盟军俘获了沃尔科夫，企图破解他的制造秘密。\n这绝不允许。@@摧毁该地区四座盟军雷达站，让我们重启追踪\n设备定位沃尔科夫。找到后派科学家进入设施\n重新启动他，引他到我们的支奴干直升机撤离。\n安全后消灭该地区所有盟军。@@动作要快。若盟军破解了沃尔科夫的控制密码，\n他也必须被摧毁。
+The Allies have infiltrated one of our nuclear reactors! They have tampered with the core so that a meltdown is imminent within 30 minutes. They must not succeed! Enter the base and find any remaining technicians. Guide them to the 4 coolant stations so they can activate them, then activate the main computer. The security systems have been armed so beware. Kill any Allies you find.	盟军已潜入我方一座核反应堆！他们破坏了\n堆芯，30分钟内就会发生核熔毁，绝不能让\n他们得逞！进入基地，找到所有剩余的技术员，\n带他们启动4座冷却站，然后启动主计算机。\n安全系统已经启动，务必当心，遇到盟军一律\n消灭。
+The Allies have stolen a new armor plating from us. With it, they can make structures nearly invulnerable. Their processing plant must be destroyed. For this critical a mission, we are allowing you access to Soldier Volkov. Use him and his cybernetic dog to sabotage the Allied control center, allowing our units in the southeast access to the alloy facility. The mission is a success when Volkov destroys the control center, and our units destroy the alloy facility.	盟军偷走了我们的新型装甲板，有了它他们能\n让建筑近乎无敌。必须摧毁其加工厂。@@这次关键任务准许你使用沃尔科夫。\n派他和他的机械犬破坏盟军控制中心，\n让我方东南部队能进入合金设施。@@沃尔科夫摧毁控制中心、我方部队摧毁合金\n设施后，任务即告成功。
+The Barn	谷仓
+The Great Lakes	五大湖
+The Great Lakes (Med)	五大湖（中）
+The Hills Have Eyes (Mega 8 players)	山中有人（超大，8 人）
+The Lake District (Lg)	湖区（大）
+The Lake District (Medium)	湖区（中）
+The Linked Lands	相连的陆地
+The Linked lands (Lg)	相连的陆地（大）
+The Molotov brothers, prominent arms dealers for our comrades in foreign lands, are suspected of having dealings with the Allies. Such an idea is preposterous, but the Molotov brothers have access to sensitive information, and we must know the truth of the matter. Use your spy to infiltrate the compound and observe the brothers activities. If they are indeed involved with the Allies, return to your drop-off point, signal for reinforcements, and deal with them as all traitors are. Kill them.	莫洛托夫兄弟是我国海外同志的重要军火商，\n涉嫌与盟军有来往。这种想法荒谬，\n但他们掌握敏感情报，我们必须查明真相。@@派间谍潜入庄园，观察兄弟俩的活动。@@若他们确实与盟军勾结，返回空投点呼叫援军，\n按叛徒的下场处置他们。杀了他们。
+The Soviets are beginning construction of a new class of submarine capable of launching sea-to-ground missiles. We don't have to tell you the amount of devestation these could cause. Take a small squad of troops and infiltrate their power grid. When it is down, additional reinforcements will be sent in. When ready, head north and destroy their Sub pen, preventing further construction of these subs. If any are built, they must not be allowed to escape!	苏军开始建造一种可发射潜地导弹的新型潜艇。\n无需多言它能造成多大破坏。@@带一小队人潜入其电网，断电后援军即到。@@准备好后向北推进，摧毁潜艇基地，\n阻止继续建造。若已有潜艇建成，绝不能让\n它们逃走！
+The Soviets are planning an A-bomb strike on London. Their silos are located on an island that has only one beach access point, which is guarded. We could air lift in units, but SAM sites on nearby islands prevent this. Our only option is the Chronotank. Use the tank's ability to chronoshift itself to destroy the radar domes that control the SAM sites. Once dealt with, Tanya will arrive to soften the large island's defenses. With power down, an MCV will arrive to help you destroy the missile site.	苏军计划用核弹袭击伦敦。发射井在一座仅有\n一处海滩入口的岛上，防守严密；附近岛屿的\n防空导弹阵地使空运不可行。唯一办法是使用\n超时空坦克。@@用其传送能力摧毁控制防空阵地的雷达站，\n谭雅随后抵达削弱防御。断电后基地车到来，\n助你摧毁导弹阵地。
+The Studio	工作室
+The Woods Today (Lg)	今日林地（大）
+The Woods Today .... (Medium)	今日林地……（中）
+The allied pigs have developed a new weapon called the Chronotank. This weapon appears to share tehnology with their despised Chronosphere, allowing it to chronoshift by itself. They are testing this new weapon on an island that rightfully belongs to the Soviet Empire. New weapon or not, this island will be ours. Establish a base and deploy your troops accordingly. The allies have the advantage of a natural ridge barrier, but do not let it stop you. Let no trace of the allies remain on our island.	盟军研制出一种名为超时空坦克的新武器，\n似乎沿用其臭名昭著的超时空技术，\n可自行传送。@@他们正在本属于苏维埃帝国的岛屿上测试。\n不管是不是新武器，这座岛必须归我们。@@建立基地并相应部署部队。盟军占据天然山脊，\n但别被它挡住。岛上不能留下任何盟军痕迹。
+The church was destroyed.	教堂被摧毁。
+The convoys have been traced back to a Soviet atomic processing station. We need this facility destroyed, and all of the nuclear cargo safely neutralized. Establish your base, and destroy the Soviet processing center. In addition, no Soviet convoy trucks must be allowed to leave the area -- we can't have our operations into Moscow threatened by nuclear attack.	车队行踪已追溯到一座苏军核材料加工站。\n必须摧毁该设施，并安全处置所有核货物。@@建立基地，摧毁苏军加工中心。同时不能让\n任何苏军卡车离开——我们的莫斯科行动不能\n受到核打击威胁。
+The display mode will be changed. If there is a problem with the new display mode then wait and the old mode will be restored.	显示模式将更改. 如果新显示模式有问题, 请等待恢复旧模式.
+The last of the Soviet's Siberian forces have wandered out onto the ice wastes, where they've established a base. Finish off their fortifications so our Allied forces will have no trouble moving through this area on their way to Moscow. The mission is complete when all Soviet forces and structures are destroyed.	苏军西伯利亚残部已流窜到冰原并建立基地。\n摧毁其防御工事，让盟军能顺利穿过此地向\n莫斯科推进。@@消灭所有苏军部队和建筑即完成任务。
+The other system hung up.	对方系统已挂断。
+The other system hung up. Do you wish to attempt an emergency game save? Both players must save for this to work.	对方已挂断。是否尝试紧急存档？双方都必须存档才能生效。
+The other system is not responding.	对方系统无响应。
+The other system is not responding. Do you wish to attempt an emergency game save? Both players must save for this to work.	对方没有响应。是否尝试紧急存档？双方都必须存档才能生效。
+The situation is critical! The Soviets have taken over a small research base in the north. During the conflict, a chronosphere was badly damaged. We fear it could explode. Inside the base is a group of scientists that were captured during the takeover. They must be rescued before the chronosphere explodes. Fight your way back into the base and retrieve them. Be careful -- there is only one way in and out of the base, a lone bridge. It must be protected to ensure evacuation.	情况危急！苏军占领了北方一座小型研究基地，\n交火中一台超时空传送仪严重受损，\n恐有爆炸危险。@@基地内有一批被俘科学家，必须在爆炸前救出。\n打回基地，把他们带出来。@@小心——基地只有一座桥进出，必须守住它以\n保障撤离。
+The source of the ant's activity has been pinpointed in this area. We suspect that their nests are in this area -- they must be destroyed A team of civilian specialists are en-route to your location. Use them to gas all the ant nests in the area. In addition, destroy all ants that you encounter. Be careful -- these things can chew through anything. Good luck.	蚂蚁活动的源头已在本地区锁定。我们怀疑\n它们的巢穴就在这里——必须将其彻底摧毁。@@一支平民专家小队正前往你的位置。\n用他们向所有蚁巢施放毒气。此外，\n消灭你遇到的所有蚂蚁。@@小心——这些东西能啃穿任何障碍。\n祝你好运。
+There is a special cargo that needs to be transported to a nearby Soviet base in the northeast. Make sure the trucks reach their destination intact. Along the way, there is a bridge which the Allies may have destroyed. If so, use the Naval options at your disposal. Our attack subs will make short work of any Allied boats you discover.	有一批特殊货物需要运往东北方附近的苏军\n基地。必须确保卡车完好抵达目的地。\n沿途有一座桥可能已被盟军炸毁；若真如此，\n就动用你掌握的海军。我们的攻击潜艇能轻松\n解决你发现的任何盟军舰艇。
+There is a special cargo that needs to be transported to a nearby Soviet base in the northeast. Make sure the trucks reach their destination intact. Along the way, there is a bridge which the Allies may have destroyed. If so, use the Navy at your disposal. Our attack subs will make short work of any Allied boats you discover.	有一批特殊货物要运往东北方向的附近苏军\n基地。确保卡车完好抵达。途中一座桥梁可能\n已被盟军炸毁；若真如此，就动用你手上的\n海军。我们的攻击潜艇能轻松解决发现的任何\n盟军舰艇。
+They are getting too demanding!	他们越来越贪心了！
+They are only women and children!	他们只是妇女和儿童！
+They're asking for more information.	他们要求提供更多情报。
+Thief	盗贼
+Things to Come (Lg)	未来之事（大）
+This is it -- the final confrontation! The Soviets have no where to run now. The only thing that remains is topple the Soviet seat of power. Destroy everything to make sure that no one takes Stalin's place. No sorrow. No pity. No remorse.	决战时刻到了！苏军已无处可逃，只剩推翻其\n权力核心。摧毁一切，别让任何人取代斯大林。\n不悲伤，不怜悯，不留情。
+This is it -- the final confrontation! The Soviets have nowhere to run now. The only thing that remains is to topple the Soviet seat of power. Destroy everything to make sure that no one takes Stalin's place. No sorrow. No pity. No remorse.	最终的决战到了！敌军已无处可逃。你唯一要\r做的是推翻敌人的政权，摧毁所有的东西，不\r能让任何人取代其首脑而同盟军作对。无须哀\r惜，怜悯，自责。
+This war is wrong! Down with Stalin!	这场战争是错误的！打倒斯大林！
+Threaten Civilians	威胁平民
+Time	时间
+Time Remaining:	剩余时间:
+Time allowed: %02d seconds	允许时间:%02d秒
+Time is running out!	时间快用完了！
+Time ran out	时间耗尽
+Time:	时间:
+Time:%02d:%02d	时间:%02d:%02d
+Time:%02d:%02d:%02d	时间:%02d:%02d:%02d
+Tint:	色调：
+Title Movie	片头影片
+To %s:	致 %s:
+To All:	致所有人:
+To play Red Alert via the internet you must be connected	要通过互联网玩《红色警戒》必须先联网
+To play Red Alert via the internet you must be connected to an internet services provider and be registered with Planet Westwood	通过Internet玩"Red Alert"你必须同一个Internet服务\r提供者进行联系，并用Planet Westwood进行登记.
+Tomorrow, the attack on Germany begins, but today, we must protect our facility from Allied attacks. Keep the Command Center intact at all costs, and destroy any Allied fortification you might find.	明天就要对德国发起进攻，但今天我们必须\n守住设施，防止盟军袭击。不惜一切代价保全\n指挥中心，发现盟军防御工事就将其摧毁。
+Tone Dial	按键式拨号
+Tone Dialing	音频拨号
+Tournament	锦标赛
+Tournament Game	锦标赛游戏
+Toymaker's	玩具匠小屋
+Traction	牵引
+Trader Ted's	商人泰德家
+Transport	运输艇
+Tree	树
+Trenches	战壕
+Trucks drop crate when destroyed?	卡车被毁时掉落箱子？
+Tundra	冻土
+Turkey	土耳其
+Turret	炮塔
+Turret deactivated	炮塔已失效
+Twin	双子
+Twin Rivers (Sm 4 players)	双河（小，4 人）
+Twin Rivers (Small 4 players)	双河（小，4 人）
+Uh oh, a patrol is coming this way.	不好，一支巡逻队正往这边来。
+Ukraine	乌克兰
+Umboto Gorge (Large 4 players)	翁博托峡谷（大，4 人）
+Umtumbo Gorge (Lg 4 players)	乌姆通博峡谷（大，4 人）
+Unable to find modem. Check	找不到调制解调器，请检查
+Unable to find modem. Check power and cables.	找不到调制解调器. 检查电源和电缆.
+Unable to initialize	无法初始化
+Unable to initialize network!	无法初始化网络！
+Unable to play	无法播放
+Unable to play; scenario	无法进行游戏；任务
+Unable to play; scenario not found.	无法继续; 未找到场景.
+Unable to read scenario!	无法加载场景!
+Unable to to initialize system timer. Please restart windows.	无法初始化系统计时器，请重新启动 Windows。
+Unauthorized units have entered the area!!!	有未经许可的部队进入该区域！！！
+Unit Count	单位数量
+Unit Count:	单位数量:
+Units	单位
+Units Destroyed By	单位摧毁方
+Unknown	未知的
+Unrevealed Terrain	未探索之地形
+Upgrade	升级
+Use engineers to operate computers	让工程师去使计算机运转起来
+Use main terminal to shut down core	用主终端关闭反应堆核心
+Use the LST to the north.	使用北方的登陆艇。
+Use three point turn logic.	使用三点转向逻辑。
+User chat channels	用户聊天频道
+User signed off!	用户已签名:
+V2 Rocket	V2 火箭发射车
+Valuable Minerals	贵重矿物
+Vector	矢量
+Vega's base is secreted on an island in this sector. Reaching it will be difficult, as there is only one overland access. Your best chance of success lies in the use of amphibious APCs to land on the island and penetrate Vega's defenses. Once on the island, destroy Vega's facility and command center.	维加的基地在这里一个岛上. 要从陆上到达那里会很困难, 因为只有一条通道. 而你最好选择使用运兵车登陆岛屿并穿过维加的防御. 上岛之后, 立即摧毁维加的设施和指挥中心.
+Video	影片
+Village Well	村中水井
+Visual Controls	画面设置
+Volkov Contacted! His location is in a	已联络到沃尔科夫！他就在东部的
+Volkov located & reprogramming aborted,	已定位沃尔科夫，重编程已中止，
+Volume	音量
+Waiting for Call...	等待电话...
+Waiting for Opponent	等待对手
+Waiting for connections...	正在等待连接...
+Waiting to Connect...	正在等待连接...
+War Factory	战车工厂
+Warfare	战争
+Warlords Lake (Small 4 players)	军阀之湖（小，4 人）
+Warning	警告
+Wasteland	荒原
+Watch Your Step Extreme (Mega 8 players)	小心脚下·极限（超大，8 人）
+Water	水体:
+Water Crate	水上补给箱
+Water Werks (Mega 8 players)	水利工厂（超大，8 人）
+Waterloo Revisited (Large 6 players)	重返滑铁卢（大，6 人）
+Waterloo Revisited (Lg 6 players)	重返滑铁卢（大，6 人）
+Waystation	中转站
+Wchat not installed. Please	未安装 Wchat，请
+Wchat not installed. Please install it from either CD.	未安装 Wchat，请从光盘安装。
+We are Stalin's personal guard. We are	我们是斯大林的贴身卫队，我们
+We have another chance to capture the Chronosphere. Take out the Radar Domes to cut the link between them and the Chronosphere. Then capture it!	我们又有机会夺取超时空传送仪。先摧毁雷达\n穹顶，切断它们与传送仪之间的联系，\n然后占领它！
+We have become aware of an imprisoned commander in this region who WAS loyal to Hassan. Free him and his forces and they should be sympathetic to our cause -- and help in the capture of Hassan. The commander may have information vital to my.......your movement.	我们得知在这个地区有一个被囚禁的指挥官, 他曾忠于哈桑. 释放他和他的军队并加以利用, 这应该能帮助我们抓住哈桑. 这位指挥官可能有对我...你的事业至关重要.
+We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire. You must ensure that the island ceases to be under Allied control. Destroy all Allied units on and around the island. The local population has been aiding the Allies as well. There is only one punishment for helping the enemy - Death.	我们侦测到盟军在厄尔巴岛上的活动。\n盟军计划以该岛为跳板进攻苏维埃帝国。\n你必须确保这座岛不再受盟军控制。@@消灭岛上及周边所有盟军单位。当地居民也在\n协助盟军。帮助敌人的下场只有一个——死亡。
+We have infiltrated the Soviet's Sarin facility. However, the main entrance is guarded by a wall of Tesla coils. We can't move a large force in until they are taken down. Infiltrate the power grid to the east and destroy the power plants. Once done, reinforcements will arrive. Destroy the Soviet compound, but capture all of the Sarin processor buildings intact -- we can't have a chemical spill.	我们已渗透苏军沙林设施，但正门被一排磁暴\n线圈封锁。必须先摧毁它们，大部队才能进入。@@破坏东侧电网，摧毁发电厂，随后援军抵达。@@摧毁苏军基地，但必须完整占领所有沙林加工\n建筑——不能发生化学品泄漏。
+We have learned the location of the Chronosphere weapon, and we want to capture it. The Allies have boobytrapped the Chronosphere to explode if approached. Capturing the tech centers BEFORE taking the Chronosphere may allow you to defuse any traps. Use extreme caution.	我们已获知超时空传送仪的位置，打算将其\n夺取。盟军在传送仪上动了手脚，一旦靠近\n就会爆炸。先占领技术中心，再夺取传送仪，\n或许能拆除陷阱。务必万分小心。
+We have received	我们已收到
+We received this	我们收到这份
+We stand on our own. Leave us be!	我们靠自己，别管我们！
+We wish freedom from the Regime!	我们要摆脱政权的统治，争取自由！
+We've discovered a series of tunnels underneath the ruined base. Now that we've cut off their escape routes, the ants have nowhere left to run to. Perform a sweep and clear of all the tunnels, and find the cause of these abominations. Destroy anything that isn't human! The power to the tunnel lights has been knocked out, which will limit visibility. Find the generator controls, and you can re-activate the lights.	我们在废墟基地下发现一系列隧道。\n退路已被切断，蚂蚁无处可逃。@@清扫所有隧道，查明这些怪物的根源。\n凡非人类者，一概消灭！@@隧道照明电源已被破坏，视野受限。\n找到发电机开关即可恢复照明。
+We've lost contact with one of our outposts. Before it went off-line, we recieved a brief communique about giant ants. We're unsure what to make of this report, so we want you to investigate. Scout the area, bring the outpost back on-line, and report your findings. If there is a threat, reinforcements will be sent in to help you. Keep the base functional and radio contact open -- we don't want to lose the outpost again.	我们与一处前哨站失去了联系。它断线前发来\n一份关于巨型蚂蚁的简短通报。我们无法判断\n这份报告的可靠性，希望你前往调查。@@侦察周边区域，恢复前哨站运转，并汇报你的\n发现。若确实存在威胁，我们会派增援协助你。@@保持基地运作、无线电畅通——我们不想再次\n失去这座前哨站。
+We've traced the convoy's route to this underground facility. We suspect that this is a hidden access to the Soviet's main Sarin plant. Lead your troops through the tunnels and remove any opposition you may find. Be careful -- the Soviets are conducting all kinds of research in this facility, and we don't know what they may throw at you. Use spies to scout and infiltrate factories where they can steal vehicles. The mission is complete when your forces reach the far exit of the facility.	我们追踪车队来到这座地下设施，怀疑这里是\n苏军主要沙林工厂的秘密入口。@@率部队穿过隧道，消灭沿途抵抗。小心——\n苏军在此进行各种研究，谁也不知道他们会\n拿出什么武器。@@派间谍侦察并潜入工厂盗取车辆。@@部队抵达设施另一端出口即完成任务。
+Weapons Factory	兵工厂
+Web Page	网页
+Westwood Online options	Westwood在线选项
+Wheat Field	麦田
+Who would've believed it -- Giant Ants. Now that your MCV has arrived, we must evacuate the civilians in the area -- they don't stand a chance against these ants. There are two villages in your immediate area. Locate them and evacuate the civilians to the island in the northwest. You'll also have to take out all the bridges in this area to stop the ants from completely overrunning you. You must destroy the bridges, and evac at least one civilian from each town for the mission to be a success.	谁会相信——巨型蚂蚁。@@既然你的基地车已经抵达，我们必须疏散当地\n平民——他们根本不是这些蚂蚁的对手。@@你附近有两座村庄。找到它们，把平民撤往\n西北方向的岛屿。你还必须摧毁该地区所有\n桥梁，阻止蚂蚁彻底淹没你的部队。@@摧毁所有桥梁，并从每座城镇至少救出一名\n平民，任务即告成功。
+Witch Doctor's Hut	巫医小屋
+With the fighting fast approaching Athens, Stavros has insisted that he be allowed to survey the damage in his own hometown in Greece. You must escort Stavros through the town and to a nearby friendly outpost. Once you reach it, evacuate Stavros to safety. If anything should happen, get Stavros to safety any way possible. He must be kept alive.	战火逼近雅典，斯塔夫罗斯坚持要亲自查看\n希腊家乡的灾情。@@你必须护送他穿过城镇，到达附近的友军哨站，\n再将他安全撤离。@@若情况有变，也要不惜一切把他送到安全地带。\n他必须活着。
+Wood Crate	木箱
+Wood Fence	木栅栏
+Workmen	工人
+World Domination Tour games use your Battle Clan affiliation to determine which side you are fighting for. If you do not wish to join a Battle Clan, select which side you wish to fight for.	世界统治之旅使用你的Battle Clan隶属关系来确定你为哪一方而战. 如果你不想加入Battle Clan, 请选择你的阵营.
+Would you like to launch your web browser to visit this page?	您想启动web浏览器访问此页面吗?
+Would you like to replay	是否重播
+Would you like to replay this mission?	您想重玩此任务吗?
+Yak Attack Plane	雅克攻击机
+Yellow	黄色
+Yes. They're getting nervous about the	是的。他们对你方在东部边境的
+You can't reject yourself!	你不能拒绝自己!
+You have not saved your changes! Create a new map?	你的更改尚未保存！要新建地图吗？
+You have not saved your changes! Exit Scenario Editor?	你的更改尚未保存！要退出场景编辑器吗？
+You have not saved your changes! Load Another file?	你的更改尚未保存！要载入其他文件吗？
+You must defend a Soviet convoy is moving through Allied occupied territory. Using the new MIG jet and a compliment of Yaks, get the convoy through the area intact. Be careful -- your resources for this mission are very limited. If at least one truck makes it through to the other side, the mission will be a success.	你必须护送一支正穿越盟军占领区的苏军车队。\n利用新型米格战机和一支雅克战机编队，\n确保车队完好通过。@@小心——本次任务可用资源极为有限。\n只要至少有一辆卡车抵达另一侧，任务即告\n成功。
+You must defend a Soviet convoy that is moving through Allied occupied territory. Using the new MIG jet and a complement of Yaks, get the convoy through the area intact. Be careful -- your resources for this mission are very limited. If at least one truck makes it through to the other side, the mission will be a success.	你必须保护正在盟军占领区运行的苏联护航。\r使用新的MIG喷气机以及辅助的Yaks战\r斗机，使得护航舰队安全的通过该地区。注意\r你对于这次任务的资源是非常有限的，只要有\r一辆卡车穿过敌军势力到达另外一边，这次任\r务就成功的。
+You must enter a	你必须输入
+You must enter a description!	您必须输入描述!
+You must enter a name!	你必须输入一个名称!
+You must have %d megabytes	你需要 %d 兆可用空间
+You must have %d megabytes of free disk space.	你需要 %d 兆可用磁盘空间。
+You must select a game!	你必须选择一个游戏!
+You must select a player to	你必须选择一名玩家
+You must select a player to reject.	您必须选择要拒绝的玩家.
+You must select a user to kick/ignore/ban them.	你必须选择一个用户来踢/忽略/禁止他们.
+You tell that General Stavros tha--	你告诉那个斯塔夫罗斯将军——
+You've been detected.	你已被发现。
+You've been temporarily banned. Would you like to open your web browser to get more information?	你被暂时封禁了. 您想打开web浏览器以获取更多信息吗?
+You:	我方：
+Your Color:	你的颜色:
+Your Location	你的位置
+Your Name:	你的名字:
+Your Serial number is currently in use. Would you like to open your web browser to get more information?	您的序列号当前正在使用中. 您想打开web浏览器以获取更多信息吗?
+Your Side:	你的阵营:
+Your account has been temporarily disabled. Make sure the Email address you registered with is correct. Would you like to open your web browser to get more information?	您的帐户已被暂时禁用. 请确保您注册的电子邮件地址是正确的. 您想打开浏览器获取更多信息吗?
+Your final test is at hand. The destiny of the Soviet union rests on the shores of England. Here lies the final resting place of the Allies pitiful resistance. Crush them and attain your place at the right hand of Stalin.	最终考验到了。苏联的命运取决于英格兰海岸。\n那里是盟军可怜抵抗的最后归宿。粉碎他们，\n在斯大林身边赢得你的位置。
+Your game name must be	游戏名称必须
+Your game name must be unique.	您的游戏名称必须是唯一的.
+Your game version is	你的游戏版本为
+Your game version is outdated.	您的游戏版本已经过时.
+Your name must be unique.	你的名字必须是唯一的.
+[%s's Game]	[%s 的游戏]
+[EMPTY SLOT]	[空槽位]
+[OBSOLETE]	[过时]
+anyone & everyone. Eliminate him!	所有人。消灭他！
+but he is now unstable and is attacking	但他现在很不稳定，正在攻击
+corner of this region. Allied and	平民基地，内有盟军和苏军
+destroy the center!	摧毁中心！
+detected. Head Northeast immediately	立即向东北方向前进
+east immediately for reinforcements!	方向前进领取增援！
+for reinforcements. Repeat! Head north-	领取增援。重复！立即向东北
+here to insure that "ALL" of the enemy	在此确保"所有"敌人
+information on troop movements?	部队调动的情报吗？
+is destroyed. Do Not Get In Our Way!	都被消灭。不要挡我们的路！
+it came from ra! 1: Discovery	它来自红警！1：发现
+it came from ra! 3: hunt!	它来自红警！3：追猎！
+it came from ra! 4: exterminate!	它来自红警！4：灭绝！
+plane passed by recently!	最近有一架飞机飞过！
+programmed. Destroy him and all Allies!	编程。消灭他和所有盟军！
+southeast. Look for the flares &	东南方。寻找信号弹并
+the SAM Sites.	摧毁 SAM 阵地。
+the base and all enemy units!	敌方部队！
+this somewhere a bit more private. Come.	更隐蔽的地方谈。跟我来。
+troop massings on the eastern borders.	大军集结越来越紧张了。
+visit our web site at www.westwood.com	请访问我们的网站 www.westwood.com
+[IDS]
+1	%3d.%02d
+2	时间:%02d:%02d:%02d
+3	时间:%02d:%02d
+4	出售
+5	出售建筑
+6	维修
+7	我方：
+8	敌方：
+9	建筑摧毁方
+10	单位摧毁方
+11	矿石采集方
+12	得分：%d
+13	是
+14	否
+15	任务完成
+16	任务失败
+17	开始新游戏
+18	简介/先睹为快
+19	取消
+20	岩石
+21	平民
+22	封控小队
+23	确定
+24	树
+29	清除
+30	水体:
+31	道路
+32	斜坡
+33	地表补丁
+34	河流
+35	加载任务
+36	保存任务
+37	删除任务
+38	加载
+39	保存
+40	删除
+41	游戏控制
+42	音效设置
+43	恢复任务
+44	画面设置
+45	放弃任务
+46	退出游戏
+47	选项
+48	压痕
+49	弹坑
+50	焦痕
+51	亮度：
+52	音乐音量:
+53	音量:
+54	色调：
+55	对比度：
+56	游戏速度:
+57	滚动速率:
+58	颜色:
+59	返回游戏
+60	敌方步兵
+61	敌方载具
+62	敌方建筑
+63	轻型坦克
+64	重型坦克
+65	中型坦克
+66	猛犸坦克
+67	萨姆导弹阵地
+68	游骑兵
+69	支奴干直升机
+70	采矿车
+71	榴弹炮
+72	步枪兵
+73	掷弹兵
+74	火箭兵
+75	喷火兵
+76	长弓直升机
+77	雌鹿直升机
+78	装甲运兵车
+79	哨戒塔
+80	雷达站
+81	停机坪
+82	机场
+83	矿石筒仓
+84	建造厂
+85	矿石精炼厂
+86	教堂
+87	汉斯与格蕾特之家
+88	休伊特庄园
+89	里克托家
+90	格雷钦家
+91	谷仓
+92	达蒙酒馆
+93	弗兰家
+94	音乐工厂
+95	玩具匠小屋
+96	路德维希家
+97	干草堆群
+98	干草堆
+99	麦田
+100	休耕地
+101	玉米地
+102	芹菜地
+103	马铃薯地
+104	萨拉家
+105	阿卜杜勒家
+106	巴勃罗酒馆
+107	村中水井
+108	骆驼商贩
+109	教堂
+110	阿里家
+111	商人泰德家
+112	孟尼利克家
+113	祭司王约翰家
+114	村中水井
+115	巫医小屋
+116	里基提基坦博小屋
+117	罗克小屋
+118	穆巴萨小屋
+119	阿克苏姆小屋
+120	曼博小屋
+121	工作室
+122	科技中心
+123	炮塔
+124	炮艇
+125	移动工程车
+126	发电厂
+127	先进发电厂
+128	医院
+129	兵营
+130	抽油机
+131	油罐车
+132	沙袋
+133	铁丝网
+134	水泥墙
+135	带刺铁丝网
+136	木栅栏
+137	战车工厂
+138	高级哨戒塔
+139	生物研究实验室
+140	维修坪
+141	侧边栏
+142	选项
+143	数据库
+144	未探索之地形
+145	选项菜单
+146	停止
+147	播放
+148	随机
+149	重复
+150	音乐音量:
+151	音量:
+152	开
+153	关
+154	多人游戏
+155	没有可用文件
+156	是否删除此文件？
+157	是否删除 %d 个文件？
+158	重置数值
+159	你想放弃当前任务吗?
+160	任务说明
+161	乔
+162	巴里
+163	雪莉
+164	玛丽亚
+165	凯伦
+166	史蒂夫
+167	菲尔
+168	德怀特
+169	埃里克
+170	爱因斯坦教授
+171	道路边缘
+172	更快
+173	更慢
+174	空袭
+175	钢制箱
+176	木箱
+177	水上补给箱
+178	旗帜位置
+179	无法加载场景!
+180	加载游戏时出错!
+181	存档版本过旧。
+182	您必须输入描述!
+183	保存游戏失败！
+184	删除此文件?
+185	[空槽位]
+186	选择多人游戏
+187	调制解调器 / 串口
+188	网络
+189	无法初始化网络！
+190	加入联机游戏
+191	新建
+192	加入
+193	发送消息
+194	你的名字:
+195	你的阵营:
+196	你的颜色:
+197	游戏
+198	玩家
+199	场景:
+200	>> 未找到 <<
+201	初始资金：
+202	基地
+203	矿石：
+204	板条箱
+205	电脑玩家:
+206	请求被拒绝.
+207	无法继续; 未找到场景.
+208	没什么可加入!
+209	你必须输入一个名称!
+210	名称不得重复。
+211	您的游戏版本已经过时.
+212	目标游戏版本已过时.
+213	%s 的游戏
+214	[%s 的游戏]
+215	联机游戏设置
+216	拒绝
+217	你不能拒绝自己!
+218	您必须选择要拒绝的玩家.
+219	基地
+220	板条箱
+221	电脑玩家
+222	任务场景
+223	资金:
+224	只有一个玩家?
+225	哦欧!
+226	致 %s:
+227	致所有人:
+228	消息:
+229	与 %s 的连接丢失!
+230	%s 离开了游戏
+231	%s 被击败了!
+232	正在等待连接...
+233	连接错误! 请检查网线. 并尝试重新连接...
+234	连接错误! 重新拨号...
+235	连接错误! 等待来电...
+236	选择串口游戏
+237	拨号
+238	应答
+239	调制解调器
+240	设置
+241	端口:
+242	中断号：
+243	波特率:
+244	初始化字符串
+245	呼叫等待字符串：
+246	音频拨号
+247	脉冲拨号
+248	建立串口游戏
+249	对手:
+250	用户已签名:
+251	加入串口游戏
+252	电话列表
+253	添加
+254	编辑
+255	拨号
+256	默认
+257	默认设置
+258	自定义设置
+259	电话簿
+260	名称:
+261	数量:
+262	找不到调制解调器. 检查电源和电缆.
+263	无载波.
+264	线路繁忙.
+265	号码无效.
+266	其他系统没有响应!
+267	游戏不同步！
+268	收到数据包太晚了!
+269	其他玩家已离开游戏。
+270	来自 %s：%s
+271	时间：
+272	指挥：
+273	经济
+274	总得分：
+275	伤亡
+276	中立：
+277	建筑损失
+278	建筑
+279	损失：
+280	最高分
+281	结局积分：
+282	%d小时%d分
+283	%d分
+284	正在拨号...
+285	拨号已取消
+286	等待电话...
+287	应答已取消
+288	工程师
+289	间谍
+290	没有一个调制解调器电缆连接! 它是调制解调器或环回电缆.
+291	地图
+292	花树
+293	任务简报
+294	电脑
+295	单位数量:
+296	科技等级:
+297	对手:
+298	击杀:
+299	显示
+300	科学家
+301	夺旗
+302	任务目标
+303	任务
+304	没有可用存档。
+305	民用建筑
+306	技术员
+307	联机对战中不能使用存档功能。
+308	特殊 1
+309	您想重玩此任务吗?
+310	正在重新连接 %s。
+311	请等待 %02d 秒。
+312	是否投降？
+313	选择通讯
+314	您的游戏名称必须是唯一的.
+315	游戏已关闭.
+316	你的名字必须是唯一的.
+317	正在重新连接 %s
+318	正在等待连接...
+319	允许时间:%02d秒
+320	按 ESC 取消。
+321	来自电脑: 现在只有你和我了!
+322	夺旗：
+323	特殊 2
+324	%s 与 %s 结盟!
+325	%s 向 %s 宣战!
+326	选择目标
+327	认输
+328	矿石快速再生。
+329	正在应答...
+330	正在初始化调制解调器…
+331	场景不匹配
+332	电力输出
+333	电力输出（低）
+334	继续
+335	数据队列溢出
+336	%s 改变了游戏选项!
+337	请将《红色警戒》光盘放入光驱。
+338	请将CD %d(%s)插入CD-ROM驱动器.
+339	《红色警戒》无法检测到光驱。
+340	没有检测到声卡
+341	未知的
+342	（旧）
+343	磁盘空间不足，无法运行《红色警戒》。
+344	你需要 %d 兆可用磁盘空间。
+345	请先运行 SETUP 程序。
+346	等待对手
+347	请选择"设置"以还原默认配置
+348	监狱
+349	任务已保存
+350	磁盘空间不足，无法保存游戏。
+351	COM端口1-4或地址无效.
+352	端口或中断号设置无效
+353	IRQ已在使用中
+354	放弃
+355	重新开始
+356	任务正在重启，请稍候…
+357	正在加载任务.请稍等...
+358	初始化字符串错误
+359	战争迷雾：
+360	反载具地雷
+361	反步兵地雷
+362	新任务
+363	盗贼
+364	雷达干扰器
+365	裂缝产生器
+366	碉堡
+367	伪装碉堡
+368	超时空传送仪
+369	英国
+370	德国
+371	西班牙
+372	苏联
+373	乌克兰
+374	希腊
+375	法国
+376	土耳其
+377	海岸
+378	选择物件
+379	潜艇
+380	驱逐舰
+381	巡洋舰
+382	运输艇
+383	炮艇
+384	大厅
+385	游戏
+386	保存游戏
+387	已经满员了.
+388	你必须选择一个游戏!
+389	%s 正在游戏 %s
+390	只有房主可以修改此选项.
+391	游戏被取消了
+392	%s 开了一个新游戏
+393	%s 的游戏正在进行中
+394	磁暴线圈
+395	机动裂缝产生器
+396	火焰塔
+397	防空炮
+398	犬舍
+399	苏联科技中心
+400	獾式轰炸机
+401	米格攻击机
+402	雅克攻击机
+403	铁丝网
+404	战地医护兵
+405	破坏者
+406	将军
+407	谭雅
+408	伞投炸弹
+409	伞兵
+410	空降破坏者
+411	船坞
+412	潜艇基地
+413	任务选项
+414	侦察机
+415	侦察机
+416	军犬
+417	间谍消息
+418	建筑
+419	单位
+420	步兵
+421	飞行器
+422	补给卡车
+423	无敌装置
+424	铁幕
+425	盟军科技中心
+426	V2 火箭发射车
+427	前沿指挥所
+428	爆破手
+429	布雷车
+430	假建造厂
+431	假战车工厂
+432	假船坞
+433	假潜艇基地
+434	假雷达站
+435	大脚怪
+436	碾压
+437	直面敌人 1
+438	直面敌人 2
+439	地狱进行曲
+440	逃命
+441	粉碎
+442	战壕
+443	工人
+444	等待
+445	密集
+446	地图选择
+447	迷雾
+448	泥泞
+449	电台 2
+450	出动
+451	蛇
+452	终结
+453	双子
+454	矢量
+455	队伍成员
+456	桥梁
+457	油桶
+458	友方
+459	敌方
+460	金色
+461	宝石
+462	片头影片
+463	影片
+464	室内
+465	声呐脉冲
+466	导弹发射井
+467	GPS 卫星
+468	原子弹
+469	简单
+470	困难
+471	正常
+472	请设置难度等级，该设置将贯穿整个战役。
+473	盟军
+474	苏联
+475	开场主题曲
+476	迷雾重新覆盖
+477	矿石再生
+478	结算主题曲
+479	互联网游戏
+480	冰面
+481	板条箱
+482	遭遇战
+483	选择你的阵营。
+484	贵重矿物
+485	忽略
+486	错误 - 调制解调器无响应。
+487	错误 - 调制解调器未响应结果码启用命令。
+488	错误 - 调制解调器没有响应初始化字符串.
+489	错误 - 调制解调器未响应「详细」命令。
+490	错误 - 调制解调器未响应「回显」命令。
+491	错误 - 无法禁用调制解调器自动应答.
+492	错误 - 初始化调制解调器时错误太多 - 中止.
+493	调制解调器返回错误状态.
+494	错误 - 等待连接超时.
+495	完成
+496	点击继续
+497	从主机接收场景.
+498	向远程玩家发送场景.
+499	错误 - 调制解调器未响应流控命令。
+500	错误 - 调制解调器未响应压缩命令。
+501	错误 - 调制解调器未响应纠错命令。
+502	要通过互联网玩《红色警戒》必须先联网
+503	未安装 Wchat，请从光盘安装。
+504	注册
+505	矿场
+506	未注册调制解调器
+507	超时空转移
+508	端口无效或端口正在使用中
+509	没有拨号音. 确保调制解调器已连接到电话线, 然后再试一次.
+510	错误 - 其他玩家没有这个扩展场景.
+511	请稍候...
+512	片尾主题曲
+513	电力不足：防空炮离线
+514	电力不足：磁暴线圈离线
+515	电力不足
+516	指挥官
+517	胜利场次：
+518	游戏版本不兼容。
+519	检测到不兼容的任务文件，文件可能已损坏。
+520	连接...
+521	调制解调器初始化
+522	数据压缩
+523	误差修正
+524	硬件流控制
+525	高级
+534	对方系统无响应。
+535	对方系统已挂断。
+536	《红色警戒》无法运行注册程序。
+537	游戏中某位玩家没有此资料片任务。
+538	导弹潜艇
+539	磁暴步兵
+540	机械师
+541	超时空坦克
+542	磁暴坦克
+543	疯狂坦克
+544	自爆卡车
+545	相位运输车
+546	沼泽
+547	浮游
+548	阴郁
+549	地线
+550	机械人 2
+551	搜索:
+552	牵引
+553	荒原
+554	空中航母

@@ -1,0 +1,7 @@
+#include <windows.h>
+
+// 应用图标（ID 1，同时用于窗口标题栏、任务栏与桌面快捷方式）
+1 ICON "launcher.ico"
+
+// 内嵌汉化 DLL，运行时由启动器释放到游戏目录并注入
+101 RCDATA "vc_i18n_inject.dll"

@@ -1,0 +1,47 @@
+# 构建产物与中间文件
+build/
+build_inject/
+*.obj
+*.res
+*.pdb
+*.map
+*.exe
+*.dll
+
+# 调试截图与临时图片
+*.png
+*.jpg
+*.bmp
+*.gif
+
+# 游戏原始文件与大体积参考资料（不属于本项目）
+*.mix
+*.vqa
+*.wav
+*.srt
+SUN_I18N/
+Vanilla-Conquer/
+test_td/
+vc_i18n_build/
+vc_zh_cn_inject/
+
+# 一次性诊断脚本与本地路径工具
+*.ps1
+*.log
+*.tmp
+
+# 备份与中间产物（不分发）
+*.bak
+*.bak.*
+*.bak_*/
+backup/
+work/
+# FMV 语料与翻译中间表（中间数据不随仓库分发）
+tools/fmv_*.tsv
+tools/legacy_tables/
+tools/mix_whitelist.txt
+tools/mix_rescue_keys.tsv
+translations/
+
+# 发布 zip（以 Release 附件提供）
+*.zip
