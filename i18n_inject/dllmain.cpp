@@ -28,6 +28,9 @@ typedef int  (*BufferPrintFn)(void* thisptr, const char* str, int x, int y, int 
 typedef unsigned (*StringPixelWidthFn)(const char* str);
 typedef int  (*CharPixelWidthFn)(char ch);
 typedef int  (*BGMessageBoxFn)(const char* msg, int btn1, int btn2);
+typedef int  (*WWMessageBoxProcessFn)(void* self, const char* msg,
+                                      const char* b1, const char* b2,
+                                      const char* b3, bool preserve);
 typedef void (*ProgEndFn)(const char* why, bool fatal);
 typedef bool (*ForceCDFn)(int cd);
 // Cutscene (VQA) hooks. VQA_Open(handle, name, config) carries a VQAConfig*
@@ -48,6 +51,7 @@ static hook::Hook  g_hookBufferPrint;
 static hook::Hook  g_hookStringWidth;
 static hook::Hook  g_hookCharWidth;
 static hook::Hook  g_hookBGMessageBox;
+static hook::Hook  g_hookWWMessageBox;
 static hook::Hook  g_hookProgEnd;
 static hook::Hook  g_hookForceCD;
 static hook::Hook  g_hookVQAOpen;
@@ -59,6 +63,7 @@ static BufferPrintFn g_origBufferPrint = nullptr;
 static StringPixelWidthFn g_origStringWidth = nullptr;
 static CharPixelWidthFn g_origCharWidth = nullptr;
 static BGMessageBoxFn g_origBGMessageBox = nullptr;
+static WWMessageBoxProcessFn g_origWWMessageBox = nullptr;
 static ProgEndFn g_origProgEnd = nullptr;
 static ForceCDFn g_origForceCD = nullptr;
 static VQAOpenFn g_origVQAOpen = nullptr;
@@ -967,7 +972,12 @@ static unsigned Hooked_StringWidth(const char* str)
 static int Hooked_CharPixelWidth(char ch)
 {
     if (!g_origCharWidth) return 0;
-    if (g_briefActive && vc_i18n::Active()) {
+    // Format_Window_String() measures text with Char_Pixel_Width(), not
+    // String_Pixel_Width(). Once WWMessageBox::Process hands Chinese text to
+    // the upstream layout code, this is the only place that can give it the
+    // real CJK advance; otherwise every UTF-8 byte is charged as one Latin
+    // glyph and the dialog stays (or grows) far too wide.
+    if (vc_i18n::Active()) {
         const unsigned char c = static_cast<unsigned char>(ch);
         if (c >= 0x80) {
             const size_t lead = Utf8LeadLength(c);
@@ -1050,6 +1060,55 @@ static int Hooked_BGMessageBox(const char* msg, int btn1, int btn2)
     g_briefPrintNeed = 0;
     g_briefWidthNeed = 0;
     return ret;
+}
+
+// ---- hooked WWMessageBox::Process(char const*, ...) ----------------------
+// The int-ID overload (scenario.cpp: WWMessageBox().Process(TXT_TO_REPLAY,
+// TXT_YES, TXT_NO)) resolves the English strings and jumps here. Translating
+// at draw time is too late: Format_Window_String() has already sized the box
+// from the English text, so the Chinese dialog keeps the wide English box and
+// its buttons end up at opposite corners. Mirror the upstream i18n build:
+// translate before the layout code measures the string.
+static int Hooked_WWMessageBoxProcess(void* self, const char* msg,
+                                      const char* b1, const char* b2,
+                                      const char* b3, bool preserve)
+{
+    if (!g_origWWMessageBox) return 0;
+
+    static thread_local std::string tmsg;
+    static thread_local std::string tb1;
+    static thread_local std::string tb2;
+    static thread_local std::string tb3;
+
+    auto translated = [](const char* s) -> const char* {
+        if (!s || !vc_i18n::Active()) return s;
+        const char* t = vc_i18n::TranslateNs(vc_i18n::NS_NONE, -1, s);
+        return (t && *t) ? t : s;
+    };
+
+    const char* useMsg  = translated(msg);
+    const char* useB1   = translated(b1);
+    const char* useB2   = translated(b2);
+    const char* useB3   = translated(b3);
+
+    // Own the bytes for the whole call: TranslateNs returns a pointer into a
+    // shared lookup buffer which a nested call could overwrite.
+    tmsg = useMsg ? useMsg : "";
+    tb1  = useB1  ? useB1  : "";
+    tb2  = useB2  ? useB2  : "";
+    tb3  = useB3  ? useB3  : "";
+    const char* pMsg = msg ? tmsg.c_str() : nullptr;
+    const char* pB1  = b1  ? tb1.c_str()  : nullptr;
+    const char* pB2  = b2  ? tb2.c_str()  : nullptr;
+    const char* pB3  = b3  ? tb3.c_str()  : nullptr;
+
+    Log("msgbox msg=[%s] -> [%s] buttons=[%s|%s|%s] -> [%s|%s|%s]",
+        msg ? msg : "(null)", pMsg ? pMsg : "(null)",
+        b1 ? b1 : "(null)", b2 ? b2 : "(null)", b3 ? b3 : "(null)",
+        pB1 ? pB1 : "(null)", pB2 ? pB2 : "(null)", pB3 ? pB3 : "(null)");
+
+    return hook::CallOriginal(g_hookWWMessageBox, g_origWWMessageBox,
+                              self, pMsg, pB1, pB2, pB3, preserve);
 }
 
 // ---- fatal-exit interception --------------------------------------------
@@ -1667,6 +1726,32 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
         Log("BGMessageBox support unavailable for this build");
     }
 
+    // Message boxes (Yes/No, OK, save/load confirmations) must be translated
+    // BEFORE Format_Window_String measures them, otherwise the Chinese text
+    // sits in a box sized for the original English sentence.
+    if (g_sym.WWMessageBoxProcess && g_sym.mbPatchSize >= 14) {
+        static const unsigned char kMbSig[] = {
+            0x41, 0x57, 0x41, 0x56, 0x41, 0x55, 0x41, 0x54
+        };
+        const unsigned char* mb =
+            reinterpret_cast<const unsigned char*>(g_sym.WWMessageBoxProcess);
+        if (!memcmp(mb, kMbSig, sizeof(kMbSig)) && mb[12] == 0x48) {
+            if (hook::Install(g_hookWWMessageBox, reinterpret_cast<void*>(g_sym.WWMessageBoxProcess),
+                              reinterpret_cast<void*>(Hooked_WWMessageBoxProcess), g_sym.mbPatchSize)) {
+                g_origWWMessageBox = reinterpret_cast<WWMessageBoxProcessFn>(g_sym.WWMessageBoxProcess);
+                Log("WWMessageBox::Process hook installed at %llx",
+                    (unsigned long long)g_sym.WWMessageBoxProcess);
+            } else {
+                Log("WWMessageBox::Process hook failed");
+            }
+        } else {
+            Log("WWMessageBox::Process signature MISMATCH at %llx - hook skipped",
+                (unsigned long long)g_sym.WWMessageBoxProcess);
+        }
+    } else {
+        Log("WWMessageBox::Process unavailable for this build");
+    }
+
     // Optional third hook: swallow the game's deliberate fatal-error crash.
     // Safety check: a mis-scanned ProgEnd once pointed at
     // BuildingTypeClass::Occupy_List (both contain `sub rsp,0x28` +
@@ -1751,8 +1836,8 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
     }
     Log("FMV subtitle table: %d movie(s) loaded", (int)vc_i18n::FmvMovieCount());
 
-    Log("hooks installed (BufferPrint +%d / StringWidth +%d / CharWidth +%d / BriefMsg +%d)",
-        g_sym.bpPatchSize, g_sym.swPatchSize, g_sym.cwPatchSize, g_sym.bgPatchSize);
+    Log("hooks installed (BufferPrint +%d / StringWidth +%d / CharWidth +%d / BriefMsg +%d / MsgBox +%d)",
+        g_sym.bpPatchSize, g_sym.swPatchSize, g_sym.cwPatchSize, g_sym.bgPatchSize, g_sym.mbPatchSize);
     return 0;
 }
 
@@ -1764,6 +1849,7 @@ extern "C" __declspec(dllexport) int VC_Inject_Shutdown()
     hook::Remove(g_hookForceCD);
     hook::Remove(g_hookProgEnd);
     hook::Remove(g_hookBGMessageBox);
+    hook::Remove(g_hookWWMessageBox);
     hook::Remove(g_hookCharWidth);
     hook::Remove(g_hookStringWidth);
     hook::Remove(g_hookBufferPrint);

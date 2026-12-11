@@ -16,6 +16,11 @@ struct GameSymbols {
     uint64_t ProgEnd;           // redalert/startup.cpp::Prog_End(why, fatal), 0 if unknown
     uint64_t ForceCD;           // Force_CD_Available(int), 0 if unknown
     uint64_t BGMessageBox;      // redalert/scenario.cpp::BGMessageBox(msg, btn1, btn2)
+    // redalert/msgbox.cpp::WWMessageBox::Process(char const*, int, int, int, bool)
+    // Hooked so the message and button labels are Chinese BEFORE the upstream
+    // Format_Window_String() measures the dialog; otherwise the box keeps the
+    // (much wider) English layout and the buttons end up far apart.
+    uint64_t WWMessageBoxProcess;
     uint64_t VisiblePage;       // GraphicViewPortClass global, 0 if unknown
     uint64_t HiddenPage;        // GraphicViewPortClass global, 0 if unknown
     uint64_t GamePalette;       // PaletteClass (256 RGBClass entries), 0 if unknown
@@ -38,6 +43,7 @@ struct GameSymbols {
     int      swPatchSize;       // instruction boundary, >= 14
     int      cwPatchSize;       // instruction boundary, >= 14, 0 if unknown
     int      bgPatchSize;       // instruction boundary, >= 14, 0 if unknown
+    int      mbPatchSize;       // instruction boundary, >= 14, 0 if unknown
     int      swRipDispOffset;   // start of RIP-relative instruction in SW prolog, or -1
     int      profile;           // 1..6 = known build, 7 = signature scan
     bool     valid;

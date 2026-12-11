@@ -25,6 +25,8 @@
 //   ProgEnd=0x...               (optional)
 //   BGMessageBox=0x...          (optional)
 //   bgPatchSize=16
+//   WWMessageBoxProcess=0x...   (optional)
+//   mbPatchSize=19
 // ---------------------------------------------------------------------------
 static uint64_t ParseHexValue(const char* s)
 {
@@ -55,8 +57,8 @@ static bool LoadProfileFile(uint32_t ts, uint32_t img, uint64_t moduleBase,
     char line[256];
     uint64_t xlat = 0, fh = 0, bp = 0, sw = 0, cw = 0, cd = 0, pe = 0, bg = 0;
     uint64_t vqaOpen = 0, vqaPlay = 0;
-    uint64_t scoreCtor = 0, scoreUpdate = 0, extractString = 0;
-    int bpPatch = 19, swPatch = 19, cwPatch = 0, bgPatch = 0;
+    uint64_t scoreCtor = 0, scoreUpdate = 0, extractString = 0, msgBoxProcess = 0;
+    int bpPatch = 19, swPatch = 19, cwPatch = 0, bgPatch = 0, mbPatch = 0;
     int vqaOpenPatch = 0, vqaPlayPatch = 0;
     bool haveSwRip = false;
     // -1 = full-length patch (MSVC StringPixelWidth has no RIP-relative op in
@@ -89,6 +91,8 @@ static bool LoadProfileFile(uint32_t ts, uint32_t img, uint64_t moduleBase,
         else if (!strcmp(p, "ProgEnd"))     { pe = v; }
         else if (!strcmp(p, "BGMessageBox")){ bg = v; }
         else if (!strcmp(p, "bgPatchSize")) { bgPatch = (int)v; }
+        else if (!strcmp(p, "WWMessageBoxProcess")) { msgBoxProcess = v; }
+        else if (!strcmp(p, "mbPatchSize")) { mbPatch = (int)v; }
         else if (!strcmp(p, "VQAOpen"))     { vqaOpen = v; }
         else if (!strcmp(p, "VQAOpenPatch")){ vqaOpenPatch = (int)v; }
         else if (!strcmp(p, "VQAPlay"))     { vqaPlay = v; }
@@ -110,12 +114,14 @@ static bool LoadProfileFile(uint32_t ts, uint32_t img, uint64_t moduleBase,
     out.ForceCD = cd ? moduleBase + cd : 0;
     out.ProgEnd = pe ? moduleBase + pe : 0;
     out.BGMessageBox = bg ? moduleBase + bg : 0;
+    out.WWMessageBoxProcess = msgBoxProcess ? moduleBase + msgBoxProcess : 0;
     out.bpPatchSize = bpPatch >= 14 ? bpPatch : 19;
     out.swPatchSize = swPatch >= 14 ? swPatch : 19;
     // 0 means "key absent" and lets a built-in profile keep its verified value.
     out.swRipDispOffset = haveSwRip ? ((swRipDisp == 0) ? -1 : swRipDisp) : 0;
     out.cwPatchSize = cwPatch;
     out.bgPatchSize = bgPatch;
+    out.mbPatchSize = mbPatch >= 14 ? mbPatch : 0;
     out.VQAOpen = vqaOpen ? moduleBase + vqaOpen : 0;
     out.VQAPlay = vqaPlay ? moduleBase + vqaPlay : 0;
     out.vqaOpenPatchSize = vqaOpenPatch;
@@ -374,6 +380,10 @@ static void OverlaySymbols(GameSymbols& dst, const GameSymbols& src)
     if (src.ProgEnd)          dst.ProgEnd = src.ProgEnd;
     if (src.ForceCD)          dst.ForceCD = src.ForceCD;
     if (src.BGMessageBox)     dst.BGMessageBox = src.BGMessageBox;
+    if (src.WWMessageBoxProcess) {
+        dst.WWMessageBoxProcess = src.WWMessageBoxProcess;
+        if (src.mbPatchSize >= 14) dst.mbPatchSize = src.mbPatchSize;
+    }
     if (src.VisiblePage)      dst.VisiblePage = src.VisiblePage;
     if (src.HiddenPage)       dst.HiddenPage = src.HiddenPage;
     if (src.GamePalette)      dst.GamePalette = src.GamePalette;
@@ -406,6 +416,14 @@ static void ApplyScorePrintFallback(uint32_t ts, uint32_t img,
     const uint64_t bpRva = out.BufferPrint ? (out.BufferPrint - moduleBase) : 0;
     if (img != 0x33e000 || bpRva != 0x181f40) return;
     if (!out.ExtractString)    out.ExtractString    = moduleBase + 0x180670;
+    // WWMessageBox::Process(char const*, int, int, int, bool). Translating the
+    // message here (before the upstream Format_Window_String call) is what
+    // makes the dialog shrink to the Chinese text instead of keeping the wide
+    // English layout. 19-byte prolog ends on an instruction boundary.
+    if (!out.WWMessageBoxProcess) {
+        out.WWMessageBoxProcess = moduleBase + 0x0d4fa0;
+        out.mbPatchSize = 19;
+    }
     if (out.ScorePrintCtor || out.ScorePrintUpdate) return; // profile supplied them
     out.ScorePrintCtor = moduleBase + 0x0ffee0;
     out.ScorePrintUpdate = moduleBase + 0x0ff1c0;
