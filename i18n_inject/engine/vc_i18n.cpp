@@ -3,6 +3,7 @@
 
 #include "vc_i18n.h"
 
+#define NOMINMAX   // Windows.h would otherwise redefine min/max macros
 #include <algorithm>
 #include <cctype>
 #include <cstdio>
@@ -12,6 +13,7 @@
 #include <sstream>
 #include <unordered_map>
 #include <vector>
+#include <windows.h>   // subtitle directory scan (FindFirstFileA)
 
 namespace vc_i18n {
 
@@ -46,6 +48,7 @@ const char* kFontFiles[] = {"fnt8.ckf",
                             "fnt16.ckf",
                             "fnt17.ckf",
                             "fnt20.ckf",
+                            "fnt32.ckf",
                             "fnt10ro.ckf",
                             "fnt12r.ckf",
                             "fnt12ro.ckf",
@@ -62,7 +65,9 @@ std::unordered_map<std::string, std::string> g_by_text_fold;
 bool g_active = false;
 int g_init_attempts = 0;
 
-// Frame-accurate FMV captions (fmv_zh-cn.tsv).
+// Frame-accurate FMV captions. All movies share one SRT file under
+// <i18n dir>/subtitles.srt, split by "# movie:" headers; timecodes convert
+// to VQA frames.
 struct FrameSubtitle
 {
     int start;
@@ -72,6 +77,27 @@ struct FrameSubtitle
 std::unordered_map<std::string, std::vector<FrameSubtitle> > g_fmvTable;
 std::string g_fmvCurrentMovie;
 std::string g_fmvCurrentText;
+
+// All RA95 VQA movies run at 15 fps (verified from every VQHD header).
+static const int kFmvFps = 15;
+
+// "HH:MM:SS,mmm" or "HH:MM:SS.mmm" -> frame number.
+static bool ParseSrtTimecode(const std::string& s, int& out_frame)
+{
+    // Minimum "0:00:00,000". Split on ':' then on ',' or '.'.
+    if (s.size() < 10) return false;
+    const size_t c2 = s.find(':', s.find(':') + 1);
+    if (c2 == std::string::npos) return false;
+    const size_t dot = s.find_last_of(",.");
+    if (dot == std::string::npos || dot < c2) return false;
+    const int hh = std::atoi(s.substr(0, s.find(':')).c_str());
+    const int mm = std::atoi(s.substr(s.find(':') + 1, c2 - s.find(':') - 1).c_str());
+    const int ss = std::atoi(s.substr(c2 + 1, dot - c2 - 1).c_str());
+    const int mmm = std::atoi(s.substr(dot + 1).c_str());
+    const double seconds = hh * 3600.0 + mm * 60.0 + ss + mmm / 1000.0;
+    out_frame = static_cast<int>(seconds * kFmvFps + 0.5);
+    return out_frame >= 0;
+}
 
 /*
 **	Ink override. -1 means "let Buffer_Print work the colour out of the ramp";
@@ -291,10 +317,101 @@ static std::string NormalizeMovieName(const char* name)
 }
 
 // --- Frame-accurate FMV captions -------------------------------------------
-// Single unified translation table. One file, three sections:
+// ALL cutscene subtitles ship in ONE file: <dir>/subtitles.srt. Each cutscene
+// is a "# movie: <vqa name>" section followed by standard SRT cues. Keeping
+// timing here (not in strings.tsv) lets every caption be anchored to the real
+// ASR speech timeline; timecodes convert to VQA frames at kFmvFps.
+
+// Load the combined subtitle file into g_fmvTable. Returns the number of
+// movies that received at least one caption. A missing file simply disables
+// captions and never fails i18n init.
+static size_t LoadSubtitleFile(const std::string& dir)
+{
+    const std::string path = dir +
+        (dir.empty() || dir[dir.size() - 1] == '/' ? "" : "/") + "subtitles.srt";
+    std::ifstream fi(path.c_str(), std::ios::binary);
+    if (!fi) return 0;
+    std::string raw((std::istreambuf_iterator<char>(fi)),
+                    std::istreambuf_iterator<char>());
+    fi.close();
+    // Strip UTF-8 BOM if present.
+    if (raw.size() >= 3 && (unsigned char)raw[0] == 0xEF &&
+        (unsigned char)raw[1] == 0xBB && (unsigned char)raw[2] == 0xBF) {
+        raw.erase(0, 3);
+    }
+
+    std::string movie;
+    std::vector<std::string> block;
+    std::vector<std::string> movies;
+
+    // Commit the current cue (if any) into g_fmvTable.
+    auto flush = [&]() {
+        if (block.empty()) return;
+        size_t ti = 0;
+        for (; ti < block.size(); ++ti) {
+            if (block[ti].find("-->") != std::string::npos) break;
+        }
+        if (ti >= block.size() || movie.empty()) { block.clear(); return; }
+        const std::string& timing = block[ti];
+        const size_t arrow = timing.find("-->");
+        std::string a = timing.substr(0, arrow);
+        std::string b = timing.substr(arrow + 3);
+        while (!a.empty() && a[0] == ' ') a.erase(0, 1);
+        while (!a.empty() && a[a.size() - 1] == ' ') a.erase(a.size() - 1);
+        while (!b.empty() && b[0] == ' ') b.erase(0, 1);
+        while (!b.empty() && b[b.size() - 1] == ' ') b.erase(b.size() - 1);
+        int sframe = 0, eframe = 0;
+        if (!ParseSrtTimecode(a, sframe) || !ParseSrtTimecode(b, eframe) ||
+            eframe <= sframe) { block.clear(); return; }
+        std::string text;
+        for (size_t k = ti + 1; k < block.size(); ++k) {
+            if (!text.empty()) text += "\n";
+            text += block[k];
+        }
+        if (!text.empty()) {
+            FrameSubtitle sub;
+            sub.start = sframe;
+            sub.end = eframe;
+            sub.text = text;
+            g_fmvTable[movie].push_back(sub);
+        }
+        block.clear();
+    };
+
+    std::stringstream ss(raw);
+    std::string line;
+    while (std::getline(ss, line)) {
+        if (!line.empty() && line[line.size() - 1] == '\r')
+            line.erase(line.size() - 1);
+        // Section header: "# movie: ally1.vqa" switches the current movie.
+        if (line.size() >= 8 && line.compare(0, 8, "# movie:") == 0) {
+            flush();
+            std::string name = line.substr(8);
+            while (!name.empty() && name[0] == ' ') name.erase(0, 1);
+            while (!name.empty() && name[name.size() - 1] == ' ')
+                name.erase(name.size() - 1);
+            movie = NormalizeMovieName(name.c_str());
+            if (!movie.empty()) {
+                bool seen = false;
+                for (size_t i = 0; i < movies.size(); ++i) {
+                    if (movies[i] == movie) { seen = true; break; }
+                }
+                if (!seen) movies.push_back(movie);
+            }
+            continue;
+        }
+        if (!line.empty() && line[0] == '#') continue;   // other comment lines
+        if (line.empty()) { flush(); continue; }
+        block.push_back(line);
+    }
+    flush();
+    return movies.size();
+}
+
+// Single unified UI translation table. Two sections:
 //   [STRINGS]  <english>\t<chinese>      already-expanded text lookup
 //   [IDS]      <id>\t<chinese>           RA TXT_ numeric ids
-//   [FMV]      movie\tstart\tend\tspeaker\tenglish\tchinese
+// Cutscene subtitles now live in one combined SRT file (see LoadSubtitleFile).
 // Fields use the same \r \n \t \\ escapes as the old separate tables. The
 // [STRINGS] section is written in final expanded form by the generator, so
 // no NormalizeKey/FlattenKey expansion happens here.
@@ -348,34 +465,8 @@ size_t LoadUnifiedTable(const std::string& path)
             ++added;
             continue;
         }
-
-        if (section == SEC_FMV) {
-            if (line.compare(0, 6, "movie\t") == 0) {
-                continue;
-            }
-            std::string field[6];
-            std::stringstream ss(line);
-            for (int i = 0; i < 6; ++i) {
-                if (!std::getline(ss, field[i], '\t')) field[i].clear();
-            }
-            const std::string movie = NormalizeMovieName(field[0].c_str());
-            if (movie.empty() || field[5].empty()) {
-                continue;
-            }
-            std::string text = UnescapeTsv(field[5]);
-            for (size_t q = 0; (q = text.find("\\n", q)) != std::string::npos; q += 1) {
-                text.replace(q, 2, "\n");
-            }
-            FrameSubtitle sub;
-            sub.start = std::atoi(field[1].c_str());
-            sub.end = std::atoi(field[2].c_str());
-            sub.text = text;
-            if (sub.end <= sub.start) {
-                continue;
-            }
-            g_fmvTable[movie].push_back(sub);
-            ++added;
-        }
+        // [FMV] is legacy: subtitles now come from independent SRT files.
+        // The section is skipped so an old table still loads its UI strings.
     }
     return added;
 }
@@ -464,11 +555,11 @@ size_t LoadFonts(const std::string& slash)
     return g_fonts.size();
 }
 
-// Loads fonts and the single unified translation table from one directory.
-// strings.tsv contains [STRINGS] (already-expanded English-literal map),
-// [IDS] (RA TXT_ numeric ids) and [FMV] (frame subtitles). There is no
-// layering any more: the file is generated in final, authoritative form by
-// tools/make_unified_table.py. Red Alert only.
+// Loads fonts, the single unified translation table and the combined
+// subtitle file from one directory. strings.tsv contains [STRINGS]
+// (already-expanded English-literal map) and [IDS] (RA TXT_ numeric ids);
+// cutscene captions live in subtitles.srt. No layering: both files are
+// generated in final, authoritative form. Red Alert only.
 bool TryInitFrom(const std::string& dir, std::string& used_dir)
 {
     const std::string slash = dir.empty() ? std::string() : (dir + "/");
@@ -481,16 +572,21 @@ bool TryInitFrom(const std::string& dir, std::string& used_dir)
     if (!LoadUnifiedTable(slash + "strings.tsv")) {
         return false;
     }
+    // Cutscene subtitles come from one file: <dir>/subtitles.srt.
+    // A missing file simply disables captions; it never fails init.
+    const size_t srt_movies = LoadSubtitleFile(dir);
     used_dir = dir;
     g_active = true;
     if (getenv("VC_I18N_PROBE")) {
         FILE* fp = fopen("vc_i18n.log", "a");
         if (fp) {
             fprintf(fp,
-                    "i18n ready dir=[%s] by_id=%d by_text=%d Repair=[%s] Sell=[%s]\n",
+                    "i18n ready dir=[%s] by_id=%d by_text=%d srt_movies=%d fmv=%d Repair=[%s] Sell=[%s]\n",
                     dir.c_str(),
                     static_cast<int>(g_by_id[0].size() + g_by_id[1].size()),
                     static_cast<int>(g_by_text.size()),
+                    static_cast<int>(srt_movies),
+                    static_cast<int>(g_fmvTable.size()),
                     TranslateNs(NS_NONE, -1, "Repair"),
                     TranslateNs(NS_NONE, -1, "Sell"));
             fclose(fp);
@@ -720,6 +816,67 @@ int Draw(Surface& surface, const char* utf8, int x, int y)
     }
     const uint8_t index = static_cast<uint8_t>(color);
 
+    // Score-screen labels: reproduce the Latin SCOREFNT top-to-bottom gradient.
+    // Parsing the game's OWN SCOREFNT (extracted from REDALERT.MIX -> scores.mix,
+    // hash 0x4627E005) shows its 4-bit intensities are {0,2,4,6,8,14} only.
+    // A stem runs 8 at the top, then 6, 4, 2 down the middle, and 14 at the
+    // bottom: DARK at the top, BRIGHT at the bottom. font.cpp writes
+    // ColorXlat[0][intensity] to the surface and Set_Font_Palette(_greenpal)
+    // makes that _greenpal[intensity], so the real English text reads the HIGH
+    // ramp slots 8/6/4/2/14 -- never 1/2/3.
+    // Chinese CKF glyphs are 1-bit (no per-pixel intensity). We reproduce the
+    // same gradient by mapping each lit pixel's ROW INSIDE ITS GLYPH to one of
+    // those five slots. Only 8/6/4/2/14 are emitted; these are pure faction
+    // hues, so no label can pick up the orange/brown run in slots 9..13 that
+    // caused every earlier "half blue / half orange" artefact.
+    const uint8_t* ramp = surface.gradientRamp ? surface.gradientRamp : surface.palette;
+    const bool gradient = surface.gradient && ramp != 0;
+    // Map a glyph-local row to the SCOREFNT intensity slots, top -> bottom:
+    // 8 (dark) -> 6 -> 4 -> 2 -> 14 (bright). Every Latin glyph in the game's
+    // own SCOREFNT is EXACTLY 10 rows with intensity 8,8,6,6,4,4,2,2,14,14:
+    // five EQUAL bands of 2 rows each (20% of the glyph apiece). Scale that
+    // same 5-band split onto any glyph height. The earlier 0.05/0.25/0.45/0.65
+    // boundaries were wrong -- they squeezed slot8 into a single row, making
+    // the dark top visibly too short on the green labels.
+    auto gradientIndex = [&](int gy, int gh) -> uint8_t {
+        if (!gradient) return index;
+        const float frac = static_cast<float>(gy) /
+                           static_cast<float>(std::max(1, gh - 1));
+        if (frac < 0.20f) return ramp[8];
+        if (frac < 0.40f) return ramp[6];
+        if (frac < 0.60f) return ramp[4];
+        if (frac < 0.80f) return ramp[2];
+        return ramp[14];
+    };
+
+    // Mission-end banner: reproduce the Latin VCR font's 4-bit look from a
+    // 1-bit CKF glyph. Parsing the game's own VCR.FNT (from REDALERT.MIX,
+    // hash 0x5CF8D4F2) shows each stem is a SOLID 3-4px beam: intensity 2 on
+    // the outside edge (which dialog.cpp remaps to BLACK via TPF_DROPSHADOW)
+    // and intensities 15,15,14,13,12,11,11,11,11,11,12,13,14,15,15 inside.
+    // Reading the real banner off the render buffer confirms the ramp is a
+    // SYMMETRIC top/bottom-dark, middle-bright red (RGB 168 -> 216 -> 168),
+    // the reverse of the score screen. The 16 rows map onto slots 11..15 of
+    // the live ColorXlat ramp (font.cpp Set_Font_Palette installs
+    // ColorRemaps[PCOLOR_RED].FontRemap, so those are the faction reds).
+    //  - vcrBody[row] = ramp[11..15] is applied to the ORIGINAL 1-bit CKF
+    //    strokes only. An earlier revision dilated the stem and drew a black
+    //    intensity-2 ring, but at 16px the 1-2px Song strokes merged into an
+    //    unreadable red lump; the user chose the crisp plain-stroke look.
+    // Column of a VCR stem, top->bottom, is intensity
+    //   2,15,15,14,13,12,11,11,11,11,11,12,13,14,15,2.
+    // ColorRemaps[PCOLOR_RED].FontRemap maps 15->darkest(RGB168) and
+    // 11->brightest(RGB216), so the on-screen ramp reads dark at both ends,
+    // bright in the middle. Rows 0/15 use the darkest body slot (15).
+    static const uint8_t kVcrRowSlot[16] = {
+        15, 15, 14, 13, 12, 11, 11, 11, 11, 11, 12, 13, 14, 15, 15, 15
+    };
+    auto vcrBodyColor = [&](int gy, int gh) -> uint8_t {
+        if (!ramp) return index;
+        const int row = (gh <= 1) ? 0 : (gy * 15) / (gh - 1);
+        return ramp[kVcrRowSlot[row & 15]];
+    };
+
     for (size_t i = 0; i < u.size(); ++i) {
         const uint32_t cp = static_cast<uint32_t>(u[i]);
         if (cp == '\n' || cp == '\r') {
@@ -738,6 +895,10 @@ int Draw(Surface& surface, const char* utf8, int x, int y)
         }
 
         const int advance = CurFont().Advance(cp);
+        // Banner strokes are drawn at their natural width (no dilation), so
+        // the advance is the same as any other text. Hooked_StringWidth uses
+        // the identical measurement, keeping TPF_CENTER centring correct.
+        const int step = advance;
         const Glyph* g = CurFont().Find(cp);
 
         if (!g) {
@@ -767,7 +928,39 @@ int Draw(Surface& surface, const char* utf8, int x, int y)
                     }
                 }
             }
-            cx += advance;
+            cx += step;
+            right = std::max(right, cx);
+            continue;
+        }
+
+        if (surface.banner) {
+            // Mission banner final look (user-chosen option 3): keep the plain
+            // 1-bit Song glyph strokes -- NO dilation, NO outline. Dilating
+            // once made the 1-2px CKF stems blob together ("任务完成" turned
+            // into a red lump at 16px). Only the row-wise symmetric VCR red
+            // gradient is applied to the original strokes, so the text stays
+            // crisp while still carrying the English banner's colour feel.
+            for (int gy = 0; gy < g->height; ++gy) {
+                const int py = cy + g->yoffset + gy;
+                if (py < 0 || py >= surface.height) {
+                    continue;
+                }
+                uint8_t* row = surface.pixels + py * surface.pitch;
+                const int rowslot = std::max(0, std::min(g->height - 1, gy));
+                const uint8_t colour = vcrBodyColor(rowslot, g->height);
+                for (int gx = 0; gx < g->width; ++gx) {
+                    uint8_t intensity = 0;
+                    if (!CurFont().Sample(*g, gx, gy, intensity) || intensity < 96) {
+                        continue;
+                    }
+                    const int dx = cx + g->xoffset + gx;
+                    if (dx < 0 || dx >= surface.width) {
+                        continue;
+                    }
+                    row[dx] = colour;
+                }
+            }
+            cx += step;
             right = std::max(right, cx);
             continue;
         }
@@ -787,10 +980,14 @@ int Draw(Surface& surface, const char* utf8, int x, int y)
                 if (dx < 0 || dx >= surface.width) {
                     continue;
                 }
-                row[dx] = index;
+                // Each lit glyph pixel takes the slot for its own row, giving
+                // the same dark-top / bright-bottom faction gradient as the
+                // Latin SCOREFNT label it replaces.
+                const uint8_t colour = gradientIndex(gy, g->height);
+                row[dx] = colour;
             }
         }
-        cx += advance;
+        cx += step;
         right = std::max(right, cx);
     }
     return right - start_x;

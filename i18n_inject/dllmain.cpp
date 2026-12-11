@@ -84,6 +84,206 @@ static size_t      g_briefWidthNeed = 0;
 static bool g_capture = false;
 static std::unordered_set<std::string> g_captured;
 
+// ---- score-screen typewriter probe (VC_I18N_SCORE=1) -------------------
+// The end-of-mission score screen prints labels one BYTE at a time through
+// Buffer_Print (ScorePrintClass::Update), so the whole-string lookup used by
+// every other screen never sees "LEADERSHIP:" as a unit. This probe records
+// the raw per-character calls (surface / x / y / char / palette) so the exact
+// reassembly rule can be derived offline. Diagnostic only: when the env var
+// is absent nothing is written and behaviour is byte-for-byte unchanged.
+static bool g_scoreProbe = false;
+
+// ---- score-screen DIAGNOSTIC (marker file vc_score_diag.on) -------------
+// Read-only runtime probe to settle how the vanilla English score glyphs get
+// their vertical gradient. When enabled, score-screen ASCII glyphs bypass all
+// translation / label replacement and are painted by the ORIGINAL blitter,
+// while we snapshot (a) ColorXlat[0][0..15] and (b) the actual palette-index
+// bytes the blitter writes into the surface. That is the missing runtime
+// evidence: which ramp slots the English font consults and what lands on the
+// surface. Enabling changes rendering ONLY on the score screen, and ONLY while
+// the marker file exists; with the marker absent this code is completely dead.
+static bool   g_scoreDiag = false;
+static bool   g_scoreDiagActive = false;   // arms at the fixed "TIME:" label
+static int    g_scoreDiagCount = 0;
+static wchar_t g_scoreDiagPath[MAX_PATH] = L"vc_score_diag.txt";
+
+// ---- score-screen label replacement ------------------------------------
+// The vanilla score screen prints each label ONE BYTE at a time through
+// Buffer_Print (ScorePrintClass::Update), so the whole-string lookup used by
+// every other UI surface can never see "LEADERSHIP:" as a unit. The probe
+// confirmed every label has a fixed baseline Y and a fixed first-glyph X,
+// advances 12px per glyph, and is redrawn on every surface the game touches
+// (highlight + body + outline). Labels and coordinates are invariant, so we
+// match them directly and paint the translated label on the current surface,
+// swallowing the original English strokes.
+// Upstream redalert/score.cpp builds every score label with one of four
+// hard-coded 16-byte font ramps and paints it with Set_Font_Palette(ramp) +
+// Print().  font.cpp:610 writes ColorXlat[0][glyph_intensity] into the surface;
+// the dark slots are the anti-aliased edges and the top slot (index 15) is the
+// solid body colour.  The probe confirmed the runtime ramps byte-for-byte:
+//   green = [70,71,7C,73,7D,75,7E,77,7F,79,7A,7B,7C,7D,7C,7F] -> top 0x7F
+//   red   = [D0,D1,D7,D3,D9,D5,DA,D7,DB,D9,DA,DB,DC,DD,D6,DF] -> top 0xDF
+//   blue  = [C0,C1,C1,C3,C2,C5,C3,C7,C4,C9,CA,CB,CC,CD,C0,CF] -> top 0xCF
+// A CJK glyph is single-colour, so it must use that top slot to match the
+// solid stroke of the Latin label it replaces.  No runtime pixel sampling is
+// involved -- the values come straight from the upstream palette tables.
+// Fixed 16-slot font ramps, byte-for-byte from upstream score.cpp:391-396.
+// These are SAME-HUE dark->bright index sequences: Westwood picked the 16
+// palette indices so reading them in order yields a smooth, pure faction
+// gradient (the Latin SCOREFNT glyph stores a 4-bit intensity per pixel and
+// font.cpp:610 writes ColorXlat[0][intensity] to the surface). Hard-coding them
+// avoids the two failure modes of reading the live ColorXlat: the "just typed"
+// pass installs an all-white ramp (0x0F x16) -> white text, and several passes
+// install a variant with slots 0/1 zeroed -> hue splicing. We draw ONLY on the
+// faction-colour pass (xlat[15] == ink) using this fixed ramp, so each glyph is
+// painted once in one clean gradient with no pass mixing.
+static const unsigned char kScoreGreenPal[16] =
+    {0x70,0x71,0x7C,0x73,0x7D,0x75,0x7E,0x77,0x7F,0x79,0x7A,0x7B,0x7C,0x7D,0x7C,0x7F};
+static const unsigned char kScoreRedPal[16] =
+    {0xD0,0xD1,0xD7,0xD3,0xD9,0xD5,0xDA,0xD7,0xDB,0xD9,0xDA,0xDB,0xDC,0xDD,0xD6,0xDF};
+static const unsigned char kScoreBluePal[16] =
+    {0xC0,0xC1,0xC1,0xC3,0xC2,0xC5,0xC3,0xC7,0xC4,0xC9,0xCA,0xCB,0xCC,0xCD,0xC0,0xCF};
+
+struct ScoreLabel {
+    int  y;              // typewriter baseline Y (probe: centre row)
+    int  x;              // first glyph X (probe: centre row)
+    const char* en;      // English label, for range + character validation
+    const char* key;     // [STRINGS] lookup key
+    uint8_t ink;         // live ColorXlat[0][15] identifying the faction pass
+    const unsigned char* ramp; // fixed same-hue 16-slot ramp for this faction
+};
+static const ScoreLabel kScoreLabels[] = {
+    { 18, 408, "TIME:",           "Time:",          0x7F, kScoreGreenPal },
+    { 52, 328, "LEADERSHIP:",     "LEADERSHIP:",    0x7F, kScoreGreenPal },
+    { 76, 328, "ECONOMY:",        "ECONOMY:",       0x7F, kScoreGreenPal },
+    {100, 328, "TOTAL SCORE:",    "TOTAL SCORE:",   0x7F, kScoreGreenPal },
+    {124, 364, "ENDING CREDITS:", "ENDING CREDITS:",0x7F, kScoreGreenPal },
+    {156, 288, "CASUALTIES:",     "CASUALTIES:",    0x7F, kScoreGreenPal },
+    {180, 270, "Soviet",          "Soviet",         0xDF, kScoreRedPal   },
+    {204, 270, "Allies",          "Allies",         0xCF, kScoreBluePal  },
+    {220,  56, "TOP SCORES",      "TOP SCORES",     0x7F, kScoreGreenPal },
+    {252, 288, "BUILDINGS LOST",  "BUILDINGS LOST", 0x7F, kScoreGreenPal },
+    {276, 270, "Soviet",          "Soviet",         0xDF, kScoreRedPal   },
+    {300, 270, "Allies",          "Allies",         0xCF, kScoreBluePal  },
+};
+
+// Reflection of GraphicViewPortClass (x64, common/graphicsviewport.h):
+//   +0 intptr_t Offset; +8 Width; +12 Height; +16 XAdd; +20 XPos; +24 YPos; +28 Pitch
+struct VPView {
+    intptr_t Offset;
+    int Width, Height, XAdd, XPos, YPos, Pitch;
+};
+
+static void ScoreProbe(void* thisptr, const char* s, int x, int y, int fg, int bg, uint64_t callerRVA)
+{
+    if (!g_scoreProbe || !s || !*s || s[1] != '\0') return;
+    static int count = 0;
+    if (count++ > 6000) return;
+    const unsigned char c = static_cast<unsigned char>(s[0]);
+    // Only ASCII graphics; UTF-8 multi-byte glyphs are handled elsewhere.
+    if (c < 0x20 || c > 0x7e) return;
+    const char* surf = "?";
+    if (g_sym.VisiblePage && reinterpret_cast<uint64_t>(thisptr) == g_sym.VisiblePage) surf = "SEEN";
+    else if (g_sym.HiddenPage && reinterpret_cast<uint64_t>(thisptr) == g_sym.HiddenPage) surf = "HID";
+    const unsigned char* xlat = reinterpret_cast<const unsigned char*>(g_sym.ColorXlat);
+    FILE* f = fopen("vc_score_probe.txt", "a");
+    if (!f) return;
+    fprintf(f, "%s x=%d y=%d fg=%d bg=%d ch=0x%02x(%c) pal=[%d,%d,%d,%d] call=0x%llx",
+            surf, x, y, fg, bg, c, (c >= 0x20 && c <= 0x7e) ? (char)c : '?',
+            xlat ? xlat[0] : -1, xlat ? xlat[1] : -1,
+            xlat ? xlat[4] : -1, xlat ? xlat[15] : -1,
+            (unsigned long long)callerRVA);
+    fputc('\n', f);
+    fclose(f);
+}
+
+// Capture one raw-English score glyph: snapshot the live ramp, let the
+// original blitter paint it, then read back the palette-index bytes actually
+// written to the surface. Returns true when it CONSUMED the glyph (caller must
+// return immediately and must NOT run the Chinese replacement).
+static bool ScoreDiagGlyph(void* thisptr, const char* s, int x, int y,
+                           int fg, int bg, uint64_t callerRVA)
+{
+    if (!g_scoreDiag || !s || s[0] == '\0' || s[1] != '\0') return false;
+    const unsigned char c = static_cast<unsigned char>(s[0]);
+    if (c < 0x20 || c > 0x7e) return false;
+
+    // Arm only when the score screen actually starts: the "TIME:" label is
+    // the first fixed label, drawn at x=408 y=18 with three outline rows.
+    if (!g_scoreDiagActive) {
+        if (c == 'T' && x >= 406 && x <= 410 && y >= 17 && y <= 19)
+            g_scoreDiagActive = true;
+        else
+            return false;
+    }
+    if (g_scoreDiagCount++ > 12000) return false;
+
+    const VPView* vp = static_cast<const VPView*>(thisptr);
+    const int pitch = vp->XAdd + vp->Width + vp->Pitch;
+    const bool canRead = vp && pitch > 0 && vp->Width > x && vp->Height > y + 9;
+    unsigned char* surf = canRead
+        ? reinterpret_cast<unsigned char*>(vp->Offset) + y * pitch + x
+        : nullptr;
+
+    const unsigned char* xlat = reinterpret_cast<const unsigned char*>(g_sym.ColorXlat);
+    unsigned char xlatBefore[16] = { 0 }, xlatAfter[16] = { 0 };
+    if (xlat) {
+        for (int i = 0; i < 16; ++i) xlatBefore[i] = xlat[i];
+    }
+
+    // 12 rows starting one above the baseline; 12 columns of glyph advance.
+    const int ROWS = 12, COLS = 12;
+    unsigned char before[ROWS * COLS], after[ROWS * COLS];
+    if (surf) memcpy(before, surf, sizeof(before));
+    else       memset(before, 0xEE, sizeof(before));
+
+    // *** Let the ORIGINAL Westwood blitter draw the raw English glyph ***
+    int rc = hook::CallOriginal(g_hookBufferPrint, g_origBufferPrint,
+                                thisptr, s, x, y, fg, bg);
+
+    if (surf) memcpy(after, surf, sizeof(after));
+    else      memcpy(after, before, sizeof(after));
+    if (xlat) {
+        for (int i = 0; i < 16; ++i) xlatAfter[i] = xlat[i];
+    }
+
+    const char* surfName = "?";
+    uint64_t self = reinterpret_cast<uint64_t>(thisptr);
+    if (g_sym.VisiblePage && self == g_sym.VisiblePage) surfName = "SEEN";
+    else if (g_sym.HiddenPage && self == g_sym.HiddenPage) surfName = "HID";
+
+    FILE* f = _wfopen(g_scoreDiagPath, L"a");
+    if (f) {
+        fprintf(f, "n=%d surf=%s call=0x%llx x=%d y=%d ch=0x%02x(%c) fg=%d bg=%d rc=%d\n",
+                g_scoreDiagCount, surfName, (unsigned long long)callerRVA,
+                x, y, c, static_cast<char>(c), fg, bg, rc);
+        fprintf(f, "  xlatB=[");
+        for (int i = 0; i < 16; ++i) fprintf(f, "%s%02x", i ? "," : "", xlatBefore[i]);
+        fprintf(f, "] xlatA=[");
+        for (int i = 0; i < 16; ++i) fprintf(f, "%s%02x", i ? "," : "", xlatAfter[i]);
+        fprintf(f, "]\n");
+        // Only emit rows whose bytes changed, with column index, so the exact
+        // palette indices the English glyph paints are unambiguous.
+        fprintf(f, "  written:");
+        bool any = false;
+        for (int r = 0; r < ROWS; ++r) {
+            bool rowShown = false;
+            for (int cc = 0; cc < COLS; ++cc) {
+                int o = r * COLS + cc;
+                if (after[o] != before[o]) {
+                    if (!rowShown) { fprintf(f, " y%+d{", r - 1); rowShown = true; any = true; }
+                    fprintf(f, "%s%d=%02x", cc ? "," : "", cc, after[o]);
+                }
+            }
+            if (rowShown) fprintf(f, "}");
+        }
+        if (!any) fprintf(f, " (none)");
+        fprintf(f, "\n");
+        fclose(f);
+    }
+    return true;   // consumed: the raw glyph was drawn + logged
+}
+
 static void CaptureString(const char* s)
 {
     if (!g_capture || !s || !*s) return;
@@ -103,13 +303,6 @@ static void CaptureString(const char* s)
     fclose(f);
 }
 
-// Reflection of GraphicViewPortClass (x64, common/graphicsviewport.h):
-//   +0 intptr_t Offset; +8 Width; +12 Height; +16 XAdd; +20 XPos; +24 YPos; +28 Pitch
-struct VPView {
-    intptr_t Offset;
-    int Width, Height, XAdd, XPos, YPos, Pitch;
-};
-
 static void Log(const char* fmt, ...)
 {
     if (!getenv("VC_I18N_PROBE")) return;   // silent unless diagnostics requested
@@ -120,6 +313,75 @@ static void Log(const char* fmt, ...)
     va_end(ap);
     FILE* f = fopen("vc_inject.log", "a");
     if (f) { fprintf(f, "%s\n", buf); fclose(f); }
+}
+
+// ---- crash stack dump ---------------------------------------------------
+// On an access violation, unwind the stack and record each frame as a game
+// RVA plus a raw stack scan. Written independently of VC_I18N_PROBE so a
+// single crash reproduction gives the full call chain.
+static PVOID g_crashVeh = nullptr;
+static volatile LONG g_crashOnce = 0;
+
+typedef PRUNTIME_FUNCTION (NTAPI *LookupFn)(ULONG64, PULONG64, PVOID*);
+typedef PVOID (NTAPI *UnwindFn)(ULONG, ULONG64, ULONG64, PRUNTIME_FUNCTION,
+                                PCONTEXT, PVOID*, PULONG64, PKNONVOLATILE_CONTEXT_POINTERS);
+
+static wchar_t g_crashLogPath[MAX_PATH] = L"vc_crash.log";
+
+static LONG CALLBACK CrashVeh(PEXCEPTION_POINTERS ep)
+{
+    // Only a genuine access violation may consume the one-shot guard. The
+    // game constantly raises non-fatal exceptions (OutputDebugString
+    // 0x4001000a/0x40010006); consuming the guard on those silently starved
+    // the real crash of its dump -- the reason no vc_crash.log ever appeared.
+    if (ep->ExceptionRecord->ExceptionCode != STATUS_ACCESS_VIOLATION)
+        return EXCEPTION_CONTINUE_SEARCH;
+    if (_InterlockedCompareExchange(&g_crashOnce, 1, 0) != 0)
+        return EXCEPTION_CONTINUE_SEARCH;
+    __try {
+        {
+            FILE* f = _wfopen(g_crashLogPath, L"a");
+            if (f) {
+                CONTEXT* c = ep->ContextRecord;
+                const uint64_t base = g_moduleBase;
+                const uint64_t rip = (uint64_t)c->Rip;
+                fprintf(f, "=== AV rip=0x%llx gameRVA=0x%llx fault=0x%llx ===\n",
+                        (unsigned long long)rip, (unsigned long long)(rip - base),
+                        (unsigned long long)ep->ExceptionRecord->ExceptionInformation[1]);
+                HMODULE nt = GetModuleHandleW(L"ntdll.dll");
+                LookupFn lookup = nt ? (LookupFn)GetProcAddress(nt, "RtlLookupFunctionEntry") : nullptr;
+                UnwindFn unwind = nt ? (UnwindFn)GetProcAddress(nt, "RtlVirtualUnwind") : nullptr;
+                if (lookup && unwind) {
+                    CONTEXT ctx = *c;
+                    for (int i = 0; i < 40; ++i) {
+                        const uint64_t pc = (uint64_t)ctx.Rip;
+                        if (pc >= base && pc < base + 0x400000)
+                            fprintf(f, "  #%02d gameRVA=0x%llx\n", i,
+                                    (unsigned long long)(pc - base));
+                        else
+                            fprintf(f, "  #%02d VA=0x%llx\n", i, (unsigned long long)pc);
+                        ULONG64 imgBase = 0; PVOID extra = nullptr;
+                        PRUNTIME_FUNCTION fe = lookup(pc, &imgBase, &extra);
+                        if (!fe) break;
+                        PVOID handlerData = nullptr; ULONG64 estFrame = 0;
+                        KNONVOLATILE_CONTEXT_POINTERS cp = {};
+                        unwind(0, imgBase, pc, fe, &ctx, &handlerData, &estFrame, &cp);
+                        if (!ctx.Rip) break;
+                    }
+                }
+                uint64_t* sp = (uint64_t*)(uint64_t)c->Rsp;
+                fprintf(f, "--- raw stack (game RVAs) ---\n");
+                for (int i = 0; i < 160; ++i) {
+                    uint64_t v = sp[i];
+                    if (v >= base && v < base + 0x400000)
+                        fprintf(f, "  sp+%03d gameRVA=0x%llx\n", i * 8,
+                                (unsigned long long)(v - base));
+                }
+                fclose(f);
+            }
+        }
+    } __except (EXCEPTION_EXECUTE_HANDLER) {}
+    return EXCEPTION_CONTINUE_SEARCH;
 }
 
 // Pick the single ink index used for a flat CJK glyph from the caller's
@@ -198,6 +460,22 @@ static bool IsTopTabLabel(const char* text)
     return std::strcmp(text, kOptions) == 0 || std::strcmp(text, kSidebar) == 0;
 }
 
+// Mission-end banner ("Mission Accomplished" / "Mission Failed") is printed
+// with TPF_VCR: the genuine Latin text is the 16-pixel VCR gradient font.
+// The generic SelectFont() shrinks any legacy height >= 15 by 3 (a rule meant
+// for hires menu fonts with real ascender/descender space), so a VCR banner
+// got drawn with the 12-pixel CJK face and looked far smaller than the English
+// original. Detect the two translated banner strings and draw them at the true
+// 16-pixel face instead. Kept byte-exact like IsTopTabLabel so no other UI text
+// can accidentally match.
+static bool IsMissionBanner(const char* text)
+{
+    static const char kAccomplished[] = "\xe4\xbb\xbb\xe5\x8a\xa1\xe5\xae\x8c\xe6\x88\x90";
+    static const char kFailed[]       = "\xe4\xbb\xbb\xe5\x8a\xa1\xe5\xa4\xb1\xe8\xb4\xa5";
+    if (!text) return false;
+    return std::strcmp(text, kAccomplished) == 0 || std::strcmp(text, kFailed) == 0;
+}
+
 // The Latin Metal12 glyph paints its strokes through ColorXlat[0][1], and
 // Buffer_Print sets that slot to the caller's foreground colour every frame.
 // TabClass::Hilite_Tab() changes MetalScheme.Color from 128 to 134 on click,
@@ -217,7 +495,14 @@ static size_t Utf8LeadLength(unsigned char lead)
 }
 
 // Paint a whole UTF-8 string into the game surface using the CJK engine.
-static int DrawCjkString(void* thisptr, const char* text, int x, int y, int fg, int bg)
+// forceInk >= 0 overrides colour selection with one flat palette index.
+// gradient = true instead reproduces the score screen's Latin gradient font:
+// the engine maps each stroke pixel's row to the installed ColorXlat ramp, so
+// the Chinese label gets the same dark-to-bright, faction-coloured gradient
+// as the English text it replaces (green/red/blue per _greenpal/_redpal/_bluepal).
+static int DrawCjkString(void* thisptr, const char* text, int x, int y, int fg, int bg,
+                         int forceInk = -1, bool gradient = false,
+                         const unsigned char* gradientRamp = 0)
 {
     if (!text || !*text || !g_origBufferPrint) return 0;
     const VPView* vp = static_cast<const VPView*>(thisptr);
@@ -237,6 +522,8 @@ static int DrawCjkString(void* thisptr, const char* text, int x, int y, int fg, 
     // Get_Font_Palette_Ptr() in the game source just returns ColorXlat.
     // Using the address directly removes a dependency on another symbol.
     surface.palette = reinterpret_cast<const unsigned char*>(g_sym.ColorXlat);
+    surface.gradient = gradient;
+    surface.gradientRamp = gradientRamp;
 
     // A CJK glyph is 1-bit, so it can only be inked with ONE palette index.
     // The Latin blitter paints each glyph through the ColorXlat ramp. Slots
@@ -245,23 +532,32 @@ static int DrawCjkString(void* thisptr, const char* text, int x, int y, int fg, 
     // selects the body colour from that range. Only the briefing typewriter
     // (TBLACK/TBLACK) keeps the explicit WHITE override.
     int ink = vc_i18n::Ink();
-    if (ink >= 0)
+    if (forceInk >= 0)
+        surface.color = forceInk;
+    else if (ink >= 0)
         surface.color = ink;
     else
         surface.color = PickInk(fg, bg, g_sym.ColorXlat);
-    if (g_briefActive && text[0] && std::strlen(text) <= 4)
-        surface.color = 15;
+    // A caller-supplied ink (score-screen label) is authoritative: none of
+    // the scene-specific overrides below may second-guess the ramp top slot
+    // taken from upstream score.cpp.
+    if (forceInk >= 0) {
+        surface.color = forceInk;
+    } else {
+        if (g_briefActive && text[0] && std::strlen(text) <= 4)
+            surface.color = 15;
 
-    // Mission objective ticker: use exactly the gradient slot the original
-    // Latin glyph would use for this line, so the Chinese text matches the
-    // unmodified game's colour in every scenario palette.
-    if (!g_briefActive && x == 0 && y == 16)
-        surface.color = ObjectiveInk(fg);
+        // Mission objective ticker: use exactly the gradient slot the original
+        // Latin glyph would use for this line, so the Chinese text matches the
+        // unmodified game's colour in every scenario palette.
+        if (!g_briefActive && x == 0 && y == 16)
+            surface.color = ObjectiveInk(fg);
 
-    // Metal tab captions: the Latin Metal12 strokes use the bright end of
-    // the ramp, not the grey body PickInk() finds in that font's remap.
-    if (top_tab)
-        surface.color = TopTabInk(fg);
+        // Metal tab captions: the Latin Metal12 strokes use the bright end of
+        // the ramp, not the grey body PickInk() finds in that font's remap.
+        if (top_tab)
+            surface.color = TopTabInk(fg);
+    }
 
     {
         static int cjkLogCount = 0;
@@ -293,17 +589,90 @@ static int DrawCjkString(void* thisptr, const char* text, int x, int y, int fg, 
 
     int legacy_height = g_sym.FontHeight
         ? (int)*reinterpret_cast<const int8_t*>(g_sym.FontHeight) : 12;
+    // TPF_VCR mission banners use the 16-pixel VCR gradient font in the
+    // original. SelectFont(16) would apply the hires "-3" rule and pick the
+    // 12-pixel face, making the Chinese banner far smaller than the English.
+    // The user wants the banner roughly DOUBLE the original size, so pin the
+    // 32-pixel CJK face (fnt32.ckf) instead; restore it after drawing.
+    const bool banner = IsMissionBanner(text);
+    const int savedFace = vc_i18n::FacePx();
+    if (banner) vc_i18n::SetFacePx(32);
     if (vc_i18n::FacePx() > 0) vc_i18n::SelectFace(vc_i18n::FacePx());
     else vc_i18n::SelectFont(legacy_height);
+    // Mission banners get the VCR-style solid beam + black outline + symmetric
+    // red gradient (vc_i18n.cpp). No other text path sets this flag.
+    surface.banner = banner;
     vc_i18n::Draw(surface, text, 0, 0);
-    if (top_tab) vc_i18n::SetFacePx(0);
+    if (banner) vc_i18n::SetFacePx(savedFace);
+    else if (top_tab) vc_i18n::SetFacePx(0);
     return 0;
+}
+
+// Replace one byte belonging to a fixed score-screen label with the whole
+// translated line, and return true when the call was consumed.
+//
+// Colour comes from the LIVE ColorXlat ramp on the faction-colour pass only.
+// font.cpp:610 writes ColorXlat[0][glyph_intensity], so each Latin stroke is a
+// dark-to-bright vertical gradient in the faction colour. The CJK engine maps
+// every stroke pixel's row onto the FIXED 16-slot ramp declared above (a copy
+// of the upstream table), so the hue is identical to the English digits but is
+// immune to the other passes. ScorePrintClass::Update prints each glyph through
+// several ColorXlat states: white highlight, shadow, faction, faction-variant.
+// We repaint the SAME fixed-ramp CJK line on every one of those passes, which
+// keeps the label visible and gives one clean gradient instead of a per-pass
+// colour splice.
+static bool TryScoreLabel(void* thisptr, const char* string, int x, int y, int fg, int bg)
+{
+    if (!vc_i18n::Active() || !string || string[0] == '\0' || string[1] != '\0')
+        return false;
+    const unsigned char c = static_cast<unsigned char>(string[0]);
+    if (c < 0x20 || c > 0x7e) return false;
+
+    for (const ScoreLabel& L : kScoreLabels) {
+        // Three rows per glyph (y-1 outline, y body, y+1 outline) plus an
+        // occasional x+1 shadow pass (probe).
+        if (y < L.y - 1 || y > L.y + 1) continue;
+        const int rel = x - L.x;
+        if (rel < 0 || rel > 240) continue;
+        const int idx = rel / 12;      // 12-pixel glyph advance (probe)
+        const int rem = rel % 12;
+        if (rem > 1) continue;         // only the body column or its +1 shadow
+        const size_t len = std::strlen(L.en);
+        if (idx < 0 || static_cast<size_t>(idx) >= len) continue;
+        const char expected = L.en[idx];
+        if ((c | 0x20) != (static_cast<unsigned char>(expected) | 0x20)) continue;
+
+        const char* zh = vc_i18n::TranslateNs(vc_i18n::NS_NONE, -1, L.key);
+        if (!zh || !*zh) return false; // no translation: let the byte through
+
+        // Paint the CJK line on EVERY pass with the SAME fixed faction ramp.
+        // The typewriter prints each glyph 6 times with different ColorXlat
+        // rows (white highlight, shadow, faction, faction-variant). If the CJK
+        // text followed the live ColorXlat, those passes would splice white /
+        // black / blue / red strokes into one glyph (the "half blue, half
+        // orange" artefact). Drawing the identical fixed gradient on every
+        // pass makes the result independent of which pass is active, so the
+        // label is stable, never flashes white, and matches the English hue.
+        DrawCjkString(thisptr, zh, L.x, L.y, fg, bg, -1, true, L.ramp);
+        return true;                   // swallow the original English stroke
+    }
+    return false;
 }
 
 // ---- hooked Buffer_Print ------------------------------------------------
 static int Hooked_BufferPrint(void* thisptr, const char* string, int x, int y, int fg, int bg)
 {
     if (!string || !g_origBufferPrint) return 0;
+
+    // Diagnostic mode: draw the raw English glyph with the untouched blitter
+    // and log the live ramp + the palette indices it writes to the surface.
+    // This runs first so no translation / replacement can contaminate the data.
+    if (g_scoreDiag) {
+        uint64_t dr = reinterpret_cast<uint64_t>(_ReturnAddress());
+        if (ScoreDiagGlyph(thisptr, string, x, y, fg, bg,
+                           g_moduleBase ? dr - g_moduleBase : 0))
+            return 0;
+    }
 
     // The vanilla briefing typewriter calls Print() once per byte. Rebuild a
     // UTF-8 codepoint from those calls and paint it as one CJK glyph.
@@ -351,6 +720,16 @@ static int Hooked_BufferPrint(void* thisptr, const char* string, int x, int y, i
     }
 
     CaptureString(string);
+    if (g_scoreProbe) {
+        uint64_t ret = reinterpret_cast<uint64_t>(_ReturnAddress());
+        ScoreProbe(thisptr, string, x, y, fg, bg,
+                   g_moduleBase ? ret - g_moduleBase : 0);
+    }
+    // Score-screen labels are printed one ASCII byte at a time; the normal
+    // whole-string lookup below cannot translate them. Reassemble against the
+    // fixed coordinate table and paint the translated line instead.
+    if (TryScoreLabel(thisptr, string, x, y, fg, bg))
+        return 0;
     if (!vc_i18n::Active())
         return hook::CallOriginal(g_hookBufferPrint, g_origBufferPrint,
                                   thisptr, string, x, y, fg, bg);
@@ -386,10 +765,21 @@ static unsigned Hooked_StringWidth(const char* str)
     const bool top_tab = IsTopTabLabel(translated);
     int legacy_height = g_sym.FontHeight
         ? (int)*reinterpret_cast<const int8_t*>(g_sym.FontHeight) : 12;
+    // Keep banner width measurement on the same 32px face used for drawing,
+    // otherwise String_Pixel_Width() centres a small box under 32px glyphs.
+    const bool banner = IsMissionBanner(translated);
+    const int savedFace = vc_i18n::FacePx();
+    if (banner) vc_i18n::SetFacePx(32);
     if (vc_i18n::FacePx() > 0) vc_i18n::SelectFace(vc_i18n::FacePx());
     else vc_i18n::SelectFont(legacy_height);
     unsigned width = vc_i18n::Measure(translated);
-    if (top_tab) vc_i18n::SetFacePx(0);
+    if (banner) {
+        // Banner strokes now use the natural glyph advance (no dilation
+        // padding), so Measure() already matches what Draw() paints.
+        vc_i18n::SetFacePx(savedFace);
+    } else if (top_tab) {
+        vc_i18n::SetFacePx(0);
+    }
     return width;
 }
 
@@ -531,6 +921,12 @@ static int  g_fmvOutline = -1;
 static int  g_fmvInkLocked = -1;
 static int  g_fmvOutlineLocked = -1;
 static std::string g_fmvInkMovie;
+// Content-based palette search can lock onto a different 768-byte candidate
+// from frame to frame as the decoder reuses its buffer. Cache the pointer for
+// the whole movie so every frame rewrites the SAME live palette the hardware
+// actually consumes. Reset on movie open.
+static unsigned char* g_fmvPalCached = nullptr;
+static void*          g_fmvPalCachedHandle = nullptr;
 
 static bool FmvOutlineEnabled()
 {
@@ -618,11 +1014,29 @@ static bool FmvReadPalette(unsigned char* pal)
 // movie's own palette changes.
 static unsigned char* FmvPaletteSource()
 {
-    return const_cast<unsigned char*>(FindPaletteFromHandle());
+    void* h = g_fmvHandle;
+    if (g_fmvPalCached && g_fmvPalCachedHandle == h) {
+        // Keep the cached pointer as long as its page is still committed.
+        MEMORY_BASIC_INFORMATION mbi;
+        if (VirtualQuery(g_fmvPalCached, &mbi, sizeof(mbi)) == sizeof(mbi) &&
+            mbi.State == MEM_COMMIT) {
+            return g_fmvPalCached;
+        }
+    }
+    unsigned char* found = const_cast<unsigned char*>(FindPaletteFromHandle());
+    g_fmvPalCached = found;
+    g_fmvPalCachedHandle = h;
+    return found;
 }
 
-// Pick a bright warm caption index and the darkest index for the outline from
-// the movie's current palette. Cached per palette snapshot.
+// Pick a bright warm caption index and a dark index for the outline from the
+// movie's current palette.
+//
+// The VQA palette drifts slightly from frame to frame. Re-picking the darkest
+// entry every frame made the outline alternate between neighbouring dark
+// indexes, which reads as the whole caption flickering. The outline index is
+// now LOCKED per movie: keep it while it is still clearly dark, and only
+// re-pick once it has brightened well above the current darkest entry.
 static void FmvPickInk(unsigned char* pal, int& ink, int& outline, int forcedInk)
 {
     int darkIdx = 0, darkLum = 0x7fffffff;
@@ -630,7 +1044,13 @@ static void FmvPickInk(unsigned char* pal, int& ink, int& outline, int forcedInk
         const int lum = (pal[i*3] & 0x3f) + (pal[i*3+1] & 0x3f) + (pal[i*3+2] & 0x3f);
         if (lum < darkLum) { darkLum = lum; darkIdx = i; }
     }
-    g_fmvOutline = outline = darkIdx;
+    // Locked once at the first frame of a movie and never re-picked. The old
+    // "re-pick when clearly brighter" rule still jumped between two dark
+    // indexes of different hue whenever the palette drifted past the margin.
+    if (g_fmvOutlineLocked >= 0 && g_fmvOutlineLocked < 256) {
+        darkIdx = g_fmvOutlineLocked;
+    }
+    g_fmvOutline = outline = g_fmvOutlineLocked = darkIdx;
 
     // A dedicated slot whose palette entry we rewrite every frame always wins.
     // This makes the caption colour independent of whatever the movie does.
@@ -658,25 +1078,47 @@ static void FmvPickInk(unsigned char* pal, int& ink, int& outline, int forcedInk
 }
 
 // Reserve a palette slot not used by the current frame and paint it a constant
-// bright warm yellow. 255 is tried first (VQA normally leaves it unused); if
-// the frame really uses it, scan for another free slot.
+// bright warm yellow. The slot is LOCKED for the whole movie: re-scanning every
+// frame made the ink index jump between 255/254/... as the picture changed.
+// We keep the locked slot as long as the picture leaves it free, and only move
+// when the frame genuinely starts using it.
 static int FmvReserveCaptionSlot(unsigned char* pal, const unsigned char* frame)
 {
+    // Once chosen, the slot is kept for the ENTIRE movie. The previous rule
+    // re-scanned the picture every frame and moved to another slot whenever
+    // even one pixel happened to use the locked one; that index jump is itself
+    // a visible flicker. Repainting the same slot bright yellow every frame is
+    // enough to keep the caption independent of the movie's palette drift.
+    if (g_fmvInkLocked >= 1 && g_fmvInkLocked <= 255) {
+        const int s = g_fmvInkLocked;
+        __try {
+            pal[s*3+0] = 0x3f;
+            pal[s*3+1] = 0x3f;
+            pal[s*3+2] = 0x00;
+        }
+        __except (EXCEPTION_EXECUTE_HANDLER) { return -1; }
+        return s;
+    }
+    // First frame of this movie: take the highest slot the picture does not
+    // use at all. If every slot is occupied, still fix on 255 instead of
+    // drifting between indexes from frame to frame.
+    int chosen = -1;
     for (int i = 255; i >= 1; --i) {
         bool used = false;
         for (int p = 0; p < 320 * 200; ++p) {
             if (frame[p] == (unsigned char)i) { used = true; break; }
         }
-        if (used) continue;
-        __try {
-            pal[i*3+0] = 0x3f;
-            pal[i*3+1] = 0x3f;
-            pal[i*3+2] = 0x00;
-        }
-        __except (EXCEPTION_EXECUTE_HANDLER) { return -1; }
-        return i;
+        if (!used) { chosen = i; break; }
     }
-    return -1;
+    if (chosen < 0) chosen = 255;
+    __try {
+        pal[chosen*3+0] = 0x3f;
+        pal[chosen*3+1] = 0x3f;
+        pal[chosen*3+2] = 0x00;
+    }
+    __except (EXCEPTION_EXECUTE_HANDLER) { return -1; }
+    g_fmvInkLocked = chosen;
+    return chosen;
 }
 
 static void FmvDrawSubtitle(unsigned char* buffer, const char* text)
@@ -773,6 +1215,8 @@ static int Hooked_VQAOpen(void* handle, const char* name, void* config)
             g_fmvInkMovie = name;
             g_fmvInkLocked = -1;
             g_fmvOutlineLocked = -1;
+            g_fmvPalCached = nullptr;
+            g_fmvPalCachedHandle = nullptr;
         }
         if (vc_i18n::Active()) {
             bool ok = vc_i18n::LoadFmvMovie(name);
@@ -795,6 +1239,8 @@ static int Hooked_VQAPlay(void* handle, int mode)
                 g_fmvInkMovie = it->second;
                 g_fmvInkLocked = -1;
                 g_fmvOutlineLocked = -1;
+                g_fmvPalCached = nullptr;
+                g_fmvPalCachedHandle = nullptr;
             }
             vc_i18n::LoadFmvMovie(it->second.c_str());
         }
@@ -876,6 +1322,14 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
     if (g_installed) return 0;
     g_installed = true;
     g_capture = getenv("VC_I18N_CAPTURE") != nullptr;
+    // Optional score-screen probe: only writes when explicitly requested via
+    // VC_I18N_SCORE, never changes rendering, self-limits to 6000 lines.
+    g_scoreProbe = getenv("VC_I18N_SCORE") != nullptr;
+    if (g_scoreProbe) {
+        FILE* f = fopen("vc_score_probe.txt", "wb"); // truncate stale probe
+        if (f) fclose(f);
+        Log("score probe mode ON");
+    }
     if (g_capture) {
         FILE* f = fopen("vc_capture.txt", "wb"); // truncate stale capture
         if (f) fclose(f);
@@ -885,6 +1339,30 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
     HMODULE hExe = GetModuleHandleW(nullptr);
     uint64_t base = reinterpret_cast<uint64_t>(hExe);
     g_moduleBase = base;
+    // Resolve an absolute log path next to the game exe BEFORE any hook can
+    // fault; a relative fopen would land in whatever CWD the process has.
+    {
+        wchar_t exePath[MAX_PATH] = { 0 };
+        GetModuleFileNameW(hExe, exePath, MAX_PATH);
+        wchar_t* slash = wcsrchr(exePath, L'\\');
+        if (slash) {
+            *slash = 0;
+            swprintf_s(g_crashLogPath, MAX_PATH, L"%s\\vc_crash.log", exePath);
+            // Score-gradient diagnostic: enabled by a marker file next to the
+            // exe. Presence-only, so the user just drops/removes the file.
+            wchar_t marker[MAX_PATH], diagLog[MAX_PATH];
+            swprintf_s(marker, MAX_PATH, L"%s\\vc_score_diag.on", exePath);
+            swprintf_s(diagLog, MAX_PATH, L"%s\\vc_score_diag.txt", exePath);
+            if (GetFileAttributesW(marker) != INVALID_FILE_ATTRIBUTES) {
+                g_scoreDiag = true;
+                wcscpy_s(g_scoreDiagPath, MAX_PATH, diagLog);
+                FILE* f = _wfopen(g_scoreDiagPath, L"wb"); // truncate stale log
+                if (f) fclose(f);
+            }
+        }
+    }
+    // Always dump a crash stack (independent of VC_I18N_PROBE).
+    g_crashVeh = AddVectoredExceptionHandler(1, CrashVeh);
     if (!ResolveSymbols(base, g_sym)) {
         // Unknown exe layout: do NOT patch anything. The game keeps running
         // as plain English instead of crashing on a bogus hook address.
@@ -897,6 +1375,7 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
         (unsigned long long)g_sym.StringPixelWidth, g_sym.swPatchSize,
         (unsigned long long)g_sym.ColorXlat,
         (unsigned long long)g_sym.FontHeight);
+    Log("score diag %s (marker vc_score_diag.on)", g_scoreDiag ? "ON" : "OFF");
 
     // Initialise the CJK engine BEFORE hooks can fire.
     SetI18nDir();
@@ -950,8 +1429,23 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
     }
 
     // Optional third hook: swallow the game's deliberate fatal-error crash.
+    // Safety check: a mis-scanned ProgEnd once pointed at
+    // BuildingTypeClass::Occupy_List (both contain `sub rsp,0x28` +
+    // `test dl,dl`), and patching it crashed every scenario load. Require the
+    // real Prog_End entry `sub rsp,0x28; test dl,dl; je` before patching.
     if (g_sym.ProgEnd) {
-        if (hook::Install(g_hookProgEnd, reinterpret_cast<void*>(g_sym.ProgEnd),
+        static const unsigned char kProgEndSig[] = {
+            0x48, 0x83, 0xec, 0x28, 0x84, 0xd2, 0x74
+        };
+        const unsigned char* pe = reinterpret_cast<const unsigned char*>(g_sym.ProgEnd);
+        bool sigOk = false;
+        for (int off = 0; off <= 6; ++off) {
+            if (!memcmp(pe + off, kProgEndSig, sizeof(kProgEndSig))) { sigOk = true; break; }
+        }
+        if (!sigOk) {
+            Log("ProgEnd signature MISMATCH at %llx - hook skipped",
+                (unsigned long long)g_sym.ProgEnd);
+        } else if (hook::Install(g_hookProgEnd, reinterpret_cast<void*>(g_sym.ProgEnd),
                           reinterpret_cast<void*>(Hooked_ProgEnd), 14)) {
             g_origProgEnd = reinterpret_cast<ProgEndFn>(g_sym.ProgEnd);
             Log("ProgEnd hook installed at %llx", (unsigned long long)g_sym.ProgEnd);
@@ -972,6 +1466,20 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
         }
     } else {
         Log("ForceCD symbol unavailable for this build");
+    }
+
+    // Cutscene subtitle on/off switch. The launcher passes VC_I18N_NOVQA=1 via
+    // the child process environment (sourced from its ini). "1" disables both
+    // VQA hooks; unset/"0" keeps them enabled. Equivalent to the old
+    // vc_novqa.off marker but with a single config source and no stray files.
+    {
+        char novqa[8] = { 0 };
+        GetEnvironmentVariableA("VC_I18N_NOVQA", novqa, sizeof(novqa));
+        if (novqa[0] == '1') {
+            Log("VC_I18N_NOVQA=1 - VQA hooks DISABLED");
+            g_sym.VQAOpen = 0;
+            g_sym.VQAPlay = 0;
+        }
     }
 
     // Cutscene subtitles (optional). VQA_Open is the essential hook: it swaps
@@ -1011,6 +1519,7 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
 
 extern "C" __declspec(dllexport) int VC_Inject_Shutdown()
 {
+    if (g_crashVeh) { RemoveVectoredExceptionHandler(g_crashVeh); g_crashVeh = nullptr; }
     hook::Remove(g_hookVQAPlay);
     hook::Remove(g_hookVQAOpen);
     hook::Remove(g_hookForceCD);

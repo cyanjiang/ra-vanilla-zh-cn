@@ -12,11 +12,11 @@
 // off, or when no i18n assets are found, the game behaves exactly as before.
 //
 // Translation assets (i18n/<lang>/):
-//   strings.tsv  the single unified translation table, three sections:
-//                [STRINGS] English-literal lookup (expanded, final form)
-//                [IDS]     Red Alert TXT_ numeric ids
-//                [FMV]     frame-accurate cutscene subtitles
-//   *.ckf        multi-size Chinese bitmap fonts
+//   strings.tsv   the unified UI table, two sections:
+//                 [STRINGS] English-literal lookup (expanded, final form)
+//                 [IDS]     Red Alert TXT_ numeric ids
+//   subtitles.srt all cutscene captions in one file, split by "# movie:" headers
+//   *.ckf         multi-size Chinese bitmap fonts
 // No TD/TS assets: this build is Red Alert only.
 
 #ifndef VC_I18N_H
@@ -62,9 +62,34 @@ struct Surface
     int pitch;
     const uint8_t* palette;
     int color;
+    // Score-screen typewriter labels are drawn with the Latin gradient font:
+    // each glyph pixel's 4-bit intensity indexes ColorXlat[0][0..15], giving a
+    // dark-at-top / bright-at-bottom ramp (see score.cpp _greenpal/_redpal/
+    // _bluepal and font.cpp:610). CJK bitmaps are 1-bit, so when gradient is
+    // true Draw() synthesises that intensity from the pixel's vertical position
+    // and looks the colour up in the same 16-slot ramp. Slots 0/1 are skipped
+    // because font.cpp overwrites them with bg/fg (transparent) before blitting.
+    bool gradient;
+    // Optional fixed 16-slot ramp for gradient text. When set, Draw() reads
+    // the vertical gradient from THIS ramp instead of the live ColorXlat row.
+    // The score screen's typewriter installs an all-white ramp while a glyph
+    // is being typed, so reading the live row repaints the whole CJK label
+    // white. A fixed ramp (copied from upstream score.cpp) keeps every pass
+    // identical. NULL means use the live palette row.
+    const uint8_t* gradientRamp;
+    // Mission-end banner ("Mission Accomplished"/"Mission Failed"). The Latin
+    // text uses the 4-bit VCR font whose strokes are a thick solid block with
+    // a black outline (intensity 2 -> BLACK) and a SYMMETRIC red gradient
+    // (intensities 15..11..15, reversed from the score screen). CKF glyphs are
+    // 1-bit, so Draw() synthesises that look: dilate the stroke once so it
+    // reads as a solid beam, paint a 1px black outline, then fill the beam
+    // with the vertical VCR ramp. Only set for the two banner strings so no
+    // other text path is affected.
+    bool banner;
 
     Surface()
-        : pixels(0), width(0), height(0), pitch(0), palette(0), color(-1)
+        : pixels(0), width(0), height(0), pitch(0), palette(0), color(-1),
+          gradient(false), gradientRamp(0), banner(false)
     {
     }
 };
@@ -141,9 +166,9 @@ std::u32string TruncateU32(const std::u32string& text, int max_width);
 // string. Used by edit controls for Backspace on multi-byte text.
 size_t PrevCodepoint(const char* utf8, size_t byte_pos);
 
-// Frame-accurate cutscene subtitles, loaded from the [FMV] section of
-// strings.tsv. Columns: movie, start_frame, end_frame, speaker, english,
-// chinese. An absent table simply disables FMV captions.
+// Frame-accurate cutscene subtitles, loaded from one combined file at
+// <i18n dir>/subtitles.srt ("# movie: <vqa name>" sections with SRT cues).
+// Timecodes are converted to VQA frames. A missing file disables captions.
 bool LoadFmvMovie(const char* vqa_filename);
 const char* FmvSubtitleAt(int frame);
 const char* FmvCurrentMovie();

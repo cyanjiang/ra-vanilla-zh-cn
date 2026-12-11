@@ -4,7 +4,9 @@
 Sections:
     [STRINGS]   <english>\t<chinese>     case-folded, de-duplicated text lookup
     [IDS]       <numeric id>\t<chinese>  RA TXT_ string ids
-    [FMV]       movie\tstart\tend\tspeaker\tenglish\tchinese
+
+Cutscene subtitles are NO LONGER part of this table. They ship as independent
+SRT files under assets/zh-cn/subtitles/ (built by tools/build_srt.py).
 
 The generator reads the archived legacy tables, reproduces the old runtime
 lookup map, compacts it by case-folding (keeping distinct translations as
@@ -206,21 +208,6 @@ def load_json_old(path, by_text):
     walk(obj)
 
 
-def load_fmv(path):
-    rows = []
-    for line in read_lines(path):
-        if line.endswith("\r"):
-            line = line[:-1]
-        if not line or line.startswith("#"):
-            continue
-        fields = line.split("\t")
-        fields += [""] * (6 - len(fields))
-        if fields[0] == "movie" or not fields[0] or not fields[5]:
-            continue
-        rows.append(fields[:6])
-    return rows
-
-
 def build_old():
     by_text = {}
     by_id = {}
@@ -228,8 +215,7 @@ def build_old():
     load_tsv_old(os.path.join(SRC, "ui.tsv"), by_text)
     load_tsv_old(os.path.join(SRC, "ra.tsv"), by_text, by_id, 1)
     load_tsv_old(os.path.join(SRC, "vc.tsv"), by_text)
-    fmv = load_fmv(os.path.join(SRC, "fmv_zh-cn.tsv"))
-    return by_text, by_id, fmv
+    return by_text, by_id
 
 
 # --- compaction ------------------------------------------------------------
@@ -301,13 +287,13 @@ def simulate_runtime(stored):
 
 
 # --- output ----------------------------------------------------------------
-def write_unified(path, by_text, by_id, fmv):
+def write_unified(path, by_text, by_id):
     lines = [
         "# RA Simplified Chinese unified translation table.",
-        "# Single source for UI strings, string-table ids and cutscene subtitles.",
+        "# Single source for UI strings and string-table ids.",
         "# [STRINGS] keys are case-folded on lookup: one row replaces all case variants.",
-        "# Sections: [STRINGS] <english>\\t<chinese>; [IDS] <id>\\t<chinese>;",
-        "#           [FMV] movie\\tstart\\tend\\tspeaker\\tenglish\\tchinese",
+        "# Sections: [STRINGS] <english>\\t<chinese>; [IDS] <id>\\t<chinese>.",
+        "# Cutscene subtitles live in separate SRT files under subtitles/.",
         "# Literal \\r, \\n, \\t and \\\\ are decoded on load. Lines starting with # are comments.",
         "[STRINGS]",
     ]
@@ -318,16 +304,12 @@ def write_unified(path, by_text, by_id, fmv):
     lines.append("[IDS]")
     for i in sorted(by_id):
         lines.append(str(i) + "\t" + escape_tsv(by_id[i]))
-    lines.append("[FMV]")
-    lines.append("movie\tstart_frame\tend_frame\tspeaker\tenglish\tchinese")
-    for f in fmv:
-        lines.append("\t".join(escape_tsv(x) for x in f))
     with io.open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
 
 
 def read_unified(path):
-    by_text, by_id, fmv = {}, {}, []
+    by_text, by_id = {}, {}
     section = ""
     for line in read_lines(path):
         if line.endswith("\r"):
@@ -347,17 +329,11 @@ def read_unified(path):
                 by_text[k] = v
             elif k.isdigit():
                 by_id[int(k)] = v
-        elif section == "FMV":
-            fields = line.split("\t")
-            fields += [""] * (6 - len(fields))
-            if fields[0] == "movie" or not fields[0] or not fields[5]:
-                continue
-            fmv.append([unescape_tsv(x) for x in fields[:6]])
-    return by_text, by_id, fmv
+    return by_text, by_id
 
 
 def main():
-    old_text, by_id, fmv = build_old()
+    old_text, by_id = build_old()
     mix_keys = load_whitelist()
     if mix_keys is None:
         print("WARNING: MIX whitelist not found; building without MIX filter")
@@ -423,9 +399,9 @@ def main():
             sys.exit(1)
 
     out = os.path.join(OUT_DIR, "strings.tsv")
-    write_unified(out, stored, by_id, fmv)
-    t2, i2, f2 = read_unified(out)
-    ok = (t2 == stored and i2 == by_id and f2 == fmv)
+    write_unified(out, stored, by_id)
+    t2, i2 = read_unified(out)
+    ok = (t2 == stored and i2 == by_id)
     print("roundtrip identical:", ok)
     if not ok:
         sys.exit(1)

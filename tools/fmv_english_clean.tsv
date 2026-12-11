@@ -1,0 +1,502 @@
+id	movie	start_frame	end_frame	speaker	english
+clean-0001	ally1.vqa	176	197	0	Commander's.
+clean-0002	ally1.vqa	197	217	1	the last transmission oh.
+clean-0003	ally1.vqa	217	262	0	900 hours since then nothing perhaps.
+clean-0004	ally1.vqa	262	294	1	爱因斯坦 escaped too much to hope for general.
+clean-0005	ally1.vqa	294	361	0	he would have contacted us by now this is classified, I know.
+clean-0006	ally1.vqa	361	374	1	I sent for her.
+clean-0007	ally1.vqa	374	405	0	general von essling she is a civilian.
+clean-0008	ally1.vqa	405	427	2	that's why I don't get killed.
+clean-0009	ally1.vqa	428	470	1	commander, this is 塔妮娅 Adams,
+clean-0010	ally1.vqa	470	642	1	a professional volunteer she will work with you on this mission somewhere inside this research center the Soviets told A
+clean-0011	ally1.vqa	642	700	1	lbert 爱因斯坦 we need him back immediately,
+clean-0012	ally1.vqa	700	756	1	get 塔妮娅 inside so she can get 爱因斯坦 out.
+clean-0013	ally1.vqa	768	863	1	Once you have located him, bring him back to your drop off point for immediate evacuation.
+clean-0014	ally1.vqa	863	927	1	Be careful, the base is heavily fortified but not invincible.
+clean-0015	ally1.vqa	927	949	0	Their weakness is power.
+clean-0016	ally1.vqa	950	993	0	Black out the base and nothing will stop you.
+clean-0017	ally1.vqa	1020	1030	0	Good luck.
+clean-0018	ally10.vqa	40	118	1	How many atomic bombs does 斯大林 possess?
+clean-0019	ally10.vqa	119	217	3	At least four two kilo ton warheads are in production.
+clean-0020	ally10.vqa	241	300	3	But there is much, even I do not know much, we are not told.
+clean-0021	ally10.vqa	300	327	0	斯大林 speech is coming on.
+clean-0022	ally10.vqa	447	457	1	All right.
+clean-0023	ally10.vqa	477	552	1	That woman 斯大林 parh correct?
+clean-0024	ally10.vqa	554	613	3	I can think of better word to describe her.
+clean-0025	ally10.vqa	678	684	1	yet.
+clean-0026	ally10.vqa	730	802	3	on mar he is mad how can he do this? Explain.
+clean-0027	ally10.vqa	802	820	1	tos what are you talking about?
+clean-0028	ally10.vqa	820	911	3	斯大林 he announced to he is telling everyone he's threatening to destroy the world his missiles are ready he's preparing t
+clean-0029	ally10.vqa	911	918	3	o launch.
+clean-0030	ally10.vqa	918	931	1	is this possible?
+clean-0031	ally10.vqa	931	981	3	But we could go no, but now who knows?
+clean-0032	ally10.vqa	981	1140	3	This does not sound like a cos cause I don bluff even now a great purge tears through the Kremlin, your allied force bec
+clean-0033	ally10.vqa	1140	1247	3	omes too powerful in his fury 斯大林 kills his own people more death, more dishonor.
+clean-0034	ally10.vqa	1247	1307	1	The Russians are manufacturing missiles at this site.
+clean-0035	ally10.vqa	1308	1377	3	this factory's main site, we call it.
+clean-0036	ally10.vqa	1382	1560	3	Mnivas SOD Nikki the dark horseman commander you must destroy it everything, scorched earth.
+clean-0037	ally10.vqa	1561	1719	1	establish a base first, then move in on the command center, get a spy inside and neutralize launch capabilities.
+clean-0038	ally10.vqa	1720	1813	1	Once the missiles are neutralized, destroy the facility everything.
+clean-0039	ally10.vqa	1837	1854	1	Scorched earth.
+clean-0040	ally10b.vqa	0	71	1	Commander, as you are well aware, 斯大林 has launched four atomic missiles.
+clean-0041	ally10b.vqa	71	182	1	The only way to stop them now is to get into the command center. Each missile is controlled by a launch terminal.
+clean-0042	ally10b.vqa	182	241	1	Deactivate all the launch terminals and stop those missiles.
+clean-0043	ally11.vqa	118	153	1	That was too close.
+clean-0044	ally11.vqa	155	231	1	However, I'd prefer close to the alternative.
+clean-0045	ally11.vqa	235	405	1	If that bomb had gone off, well, let us just say those of us left would all be learning how to speak Russian about now.
+clean-0046	ally11.vqa	405	446	1	Luckily that is not the case.
+clean-0047	ally11.vqa	448	568	1	You and your team have foiled 斯大林 at every turn, and this was the coup de Grace.
+clean-0048	ally11.vqa	568	732	1	The information obtained by your soldiers indicates those missiles was the only ones 斯大林 had ready to launch.
+clean-0049	ally11.vqa	735	870	1	Was the atomic set lifted? The time is right to launch our strike on the 苏联.
+clean-0050	ally11.vqa	906	1074	1	Your job is to clear the 圣彼得堡 area so that our ships can offer naval support to ground forces moving towards Moscow.
+clean-0051	ally11.vqa	1074	1148	1	Start by destroying the Soviet command center here.
+clean-0052	ally11.vqa	1148	1311	1	Once they are cut off from communications with Moscow, clears a naval passage so our ships can move up the river.
+clean-0053	ally12.vqa	105	111	1	No.
+clean-0054	ally12.vqa	129	145	1	A cursed visa.
+clean-0055	ally12.vqa	193	199	1	Welcome.
+clean-0056	ally12.vqa	215	240	1	To the 苏联 commander.
+clean-0057	ally12.vqa	261	390	1	All allied divisions are at soared for our final push on Moscow, but we have received some bad news the Soviets.
+clean-0058	ally12.vqa	403	476	1	Of the 铁幕 back online and planned to use it to foil our assault.
+clean-0059	ally12.vqa	519	537	1	If that was not enough.
+clean-0060	ally12.vqa	549	601	1	Our spies hints that the more powerful version of this weapon is in the works.
+clean-0061	ally12.vqa	633	648	1	I need you.
+clean-0062	ally12.vqa	660	693	1	To infiltrate the red Tech centers.
+clean-0063	ally12.vqa	706	740	1	So we can gather information on this new weapon.
+clean-0064	ally12.vqa	784	795	1	Dismissed.
+clean-0065	ally14.vqa	12	78	1	I assume everyone can handle the orders they have been given.
+clean-0066	ally14.vqa	95	109	1	Any questions?
+clean-0067	ally14.vqa	149	155	1	Good.
+clean-0068	ally14.vqa	161	214	1	Give him hell boys dismissed.
+clean-0069	ally14.vqa	268	354	1	Commander, your efforts in this war have earned you a great honor you.
+clean-0070	ally14.vqa	367	484	1	斯塔弗罗斯 and myself will personally lead the direct assault on Moscow with all the other fronts covered.
+clean-0071	ally14.vqa	484	578	1	It is up to us to destroy 斯大林 fortifications and remove the Soviet seat of power.
+clean-0072	ally14.vqa	581	680	1	You have also earned the right to be the first to test the newest addition to our Arsenal.
+clean-0073	ally14.vqa	697	715	1	' a 时空转移器.
+clean-0074	ally14.vqa	752	841	1	Business this to help you? Even 斯大林 new 铁幕 will not be able to stop us.
+clean-0075	ally14.vqa	841	963	0	爱因斯坦 wanted me to warn you that the 时空转移器 could produce unknown side effects be careful when using it,
+clean-0076	ally14.vqa	963	1018	0	even we do not understand its full power, yes.
+clean-0077	ally14.vqa	1019	1143	1	use it cautiously, get going and give 斯大林 hell, we will see you in Moscow.
+clean-0078	ally2.vqa	8	106	0	Soviet aggression has increased tenfold already we don't have the manpower to fight 斯大林 armies on every front.
+clean-0079	ally2.vqa	107	259	1	commander you did a fine job rescuing 爱因斯坦 for us, now we are counting on you again one of the passes we use for a suppl
+clean-0080	ally2.vqa	259	305	1	y route has been blocked by the reds.
+clean-0081	ally2.vqa	305	457	1	A convoy from the four thirty fourth is due through in a matter of hours the supplies they carry are critical to our war
+clean-0082	ally2.vqa	457	609	1	efforts nik, because what we have in that area to work with not much, and time is against us you will have to make do cl
+clean-0083	ally2.vqa	609	705	1	ear the pass so the convoy can get to safety their lives rest in your hands.
+clean-0084	ally2.vqa	707	722	1	Go.
+clean-0085	ally4.vqa	72	201	1	Commander, I wish I could say I had good news, but not all of our battles fared as well as yours.
+clean-0086	ally4.vqa	201	280	1	SOA, Greek front is collapsing and Germany is all but taken.
+clean-0087	ally4.vqa	281	344	1	However, not all is lost.
+clean-0088	ally4.vqa	345	403	1	Your efforts have hampered Soviet progress in this area.
+clean-0089	ally4.vqa	405	527	1	The bridges you destroyed have caused the Soviets to redirect their forces through a certain mountain pass that I believ
+clean-0090	ally4.vqa	527	552	1	e you are familiar with.
+clean-0091	ally4.vqa	552	624	1	They are gambling that you will not be able to stop them a second time.
+clean-0092	ally4.vqa	625	690	1	Prove them wrong, 斯塔弗罗斯.
+clean-0093	ally4.vqa	690	778	0	Expect a heavy concentration of Soviet armor. The base you established is still standing.
+clean-0094	ally4.vqa	778	819	0	Get it up to speed as quickly as possible.
+clean-0095	ally4.vqa	828	869	0	We're counting on you to keep the reds from breaking through.
+clean-0096	ally5.vqa	6	75	4	Government leaders have abandoned the capital and are now hiding in exile.
+clean-0097	ally5.vqa	75	187	4	Information out of occupied Athens has been sporadic but Soviet forces are indeed in control of the capital as well as m
+clean-0098	ally5.vqa	187	222	4	uch of the outlying territories in 希腊.
+clean-0099	ally5.vqa	222	334	4	In the city fighting among allied and Soviet troops continues, but the allied death toll is rising rapidly now it remain
+clean-0100	ally5.vqa	334	404	4	s to be seen if allied forces will be able to weather this onslaught intact.
+clean-0101	ally5.vqa	404	516	4	Reacting to this latest assault, allied diplomats led the United Nations in a 281 to seven vote that in approving a uniq
+clean-0102	ally5.vqa	516	584	4	ue military funding initiative aimed at increasing global allied support.
+clean-0103	ally5.vqa	584	696	4	This proposal calls for the formation of a global defense agency to be temporarily established in an as yet unnamed Euro
+clean-0104	ally5.vqa	696	708	4	pean capital.
+clean-0105	ally5.vqa	732	773	5	In control of the capital as well as much of the outlaw.
+clean-0106	ally5.vqa	798	842	1	Sounds bad, does it not? Well, it is.
+clean-0107	ally5.vqa	855	886	1	But 斯大林 has just written his obituary.
+clean-0108	ally5.vqa	898	958	1	At last, this will help us galvanize the arrestor, the world against him.
+clean-0109	ally5.vqa	970	996	1	Yes, we have lost 希腊.
+clean-0110	ally5.vqa	1017	1067	1	But we are not out just yet. 斯大林 may think so.
+clean-0111	ally5.vqa	1080	1134	1	But if we can continue to count as the talents of commanders like yourself.
+clean-0112	ally5.vqa	1149	1190	1	He will come through this wall on top, my old friend.
+clean-0113	ally5.vqa	1289	1304	1	One of 塔妮娅's men.
+clean-0114	ally5.vqa	1319	1332	1	She found something.
+clean-0115	ally5.vqa	1346	1378	1	But Russian security agents have captured her.
+clean-0116	ally5.vqa	1392	1426	1	They' will almost certainly take her back to Moscow.
+clean-0117	ally5.vqa	1469	1489	1	We must get her back.
+clean-0118	ally5.vqa	1490	1537	1	She has vital information on the 铁幕 project.
+clean-0119	ally5.vqa	1554	1593	1	That information could help tip the scales in our favor.
+clean-0120	ally5.vqa	1669	1730	1	Let him clear his head in this state he is of no use to us.
+clean-0121	ally5.vqa	1784	1827	1	The Soviets currently hold 塔妮娅 neg grodno.
+clean-0122	ally5.vqa	1840	1953	1	The prison is well guarded, but a supply truck from a nearby Soviet base runs to the facility several times a day.
+clean-0123	ally5.vqa	1969	2009	1	If your spies can infiltrate the war factory.
+clean-0124	ally5.vqa	2020	2061	1	They may be able to hitch a ride into the prison compound.
+clean-0125	ally5.vqa	2080	2101	1	Once you have found 塔妮娅.
+clean-0126	ally5.vqa	2118	2153	1	Get her out of there any way you can.
+clean-0127	ally6.vqa	24	44	0	Excellent work, commander.
+clean-0128	ally6.vqa	44	120	1	The information 塔妮娅 recovered has proved invaluable.
+clean-0129	ally6.vqa	120	163	2	Would you not agree, 斯塔弗罗斯?
+clean-0130	ally6.vqa	186	385	1	Yes, our analysis is almost no, no, no, sit, sit, I'm late, I apologize, my watch is not working.
+clean-0131	ally6.vqa	388	467	2	professor 爱因斯坦, this is an honor.
+clean-0132	ally6.vqa	468	487	1	general.
+clean-0133	ally6.vqa	487	502	2	nikcos 斯塔弗罗斯.
+clean-0134	ally6.vqa	502	507	1	yes.
+clean-0135	ally6.vqa	510	634	2	professor, let me introduce the commander who rescued you commander, this is professor Albert 爱因斯坦.
+clean-0136	ally6.vqa	634	679	1	yes, yes, very exciting.
+clean-0137	ally6.vqa	781	910	2	These are reconnaissance photos taken near the Aegean Sea. Professor, perhaps you can help us identify the specifics.
+clean-0138	ally6.vqa	933	1027	1	From what I've had a chance to read, this is 斯大林 main research laboratory.
+clean-0139	ally6.vqa	1027	1091	1	They are working on a new kind of defensive system.
+clean-0140	ally6.vqa	1173	1322	1	Oh yeah, this is it. The 铁幕 is based on the theory of resonating molecules as certain well, yes, professor.
+clean-0141	ally6.vqa	1322	1392	2	but what does the 铁幕 do do?
+clean-0142	ally6.vqa	1400	1482	1	Well, by the theorem, it appears to make things invulnerable.
+clean-0143	ally6.vqa	1520	1620	1	Any vehicle or structure covered with this effect by theory will be impervious to harm.
+clean-0144	ally6.vqa	1621	1646	1	Is' it credible?
+clean-0145	ally6.vqa	1683	1744	1	I know Tesla was experimenting with this kind of professor.
+clean-0146	ally6.vqa	1768	1866	2	That is all we need to know. Soviet research on this device cannot be allowed to continue.
+clean-0147	ally6.vqa	1866	1928	2	What else do we know about this research facility? 斯塔弗罗斯.
+clean-0148	ally6.vqa	1963	2024	2	Nichols put your personal losses aside for a moment. Vio yes.
+clean-0149	ally6.vqa	2024	2035	0	of course.
+clean-0150	ally6.vqa	2035	2172	0	Besides r and d functions, this base also serves as a waypoint for Soviet submarine actions, so it is heavily populated.
+clean-0151	ally6.vqa	2172	2262	0	As far as we can tell, the only prototype they have of this 铁幕 is located here.
+clean-0152	ally6.vqa	2263	2310	0	We do not know if it is operational yet.
+clean-0153	ally6.vqa	2310	2356	2	Commander, your task is simple.
+clean-0154	ally6.vqa	2358	2519	2	Get into that base, infiltrate their laboratories, and destroy all information and prototypes of this 铁幕.
+clean-0155	ally8.vqa	511	517	2	Incredible.
+clean-0156	ally8.vqa	520	629	1	we made it disappear and reappear, but with very little control.
+clean-0157	ally8.vqa	630	661	1	We lost some men.
+clean-0158	ally8.vqa	661	710	2	but do you have the control? Problem solved.
+clean-0159	ally8.vqa	710	749	1	That is the heart of the 时空转移器 project.
+clean-0160	ally8.vqa	785	809	2	This is where you come in.
+clean-0161	ally8.vqa	823	887	2	I wanted you to see this so you understand the importance of your next mission.
+clean-0162	ally8.vqa	961	1036	2	The 时空转移器 is being tested here at a research center outside leich.
+clean-0163	ally8.vqa	1048	1174	2	The Soviets recently learned of its location and have begun bombing it regularly. You must protect this research site.
+clean-0164	ally8.vqa	1192	1235	1	And the scientists working inside.
+clean-0165	ally8.vqa	1242	1370	2	get to the base immediately and fortify it. We would evacuate the base, but months of preparation would be wasted.
+clean-0166	ally8.vqa	1370	1471	2	The buildings and their contents must remain operational until the experiment is complete.
+clean-0167	ally9.vqa	56	152	2	Commander, I believe we may well be at the turning point of this war.
+clean-0168	ally9.vqa	152	271	2	With 斯大林 铁幕 offline and the success of the 时空转移器, victory is finally within our grasp.
+clean-0169	ally9.vqa	289	294	2	However.
+clean-0170	ally9.vqa	333	421	2	There is still much to be done. One of our spies has confirmed our worst fears.
+clean-0171	ally9.vqa	421	522	2	The Russians have developed a weapon greater than anything previously known an atomic bomb.
+clean-0172	ally9.vqa	522	602	2	斯大林 plans to unleash these bombs on several European cities.
+clean-0173	ally9.vqa	603	693	2	If he succeeds, all they have worked for as a race as allies will be for naught.
+clean-0174	ally9.vqa	720	796	2	This is major 弗拉基米尔 科西金, one of 斯大林 key atomic strategists.
+clean-0175	ally9.vqa	796	906	2	Intelligence indicates that he has vital information on 斯大林 plans for this new weapon.
+clean-0176	ally9.vqa	922	990	2	科西金 is appalled by stanlin's methods and is ready to defect.
+clean-0177	ally9.vqa	1004	1131	2	Apparently 斯大林 plans to use his own troops as sacrificial lambs to draw our forces into a trap.
+clean-0178	ally9.vqa	1131	1183	2	Once v takes the bait, he drops a bomb.
+clean-0179	ally9.vqa	1219	1351	2	You will find 科西金 here in the rihah compound. Direct the spy past that compound's defenses and to the command center.
+clean-0180	ally9.vqa	1371	1442	2	Once you reach 科西金, get your APCS in and 科西金 out.
+clean-0181	allyend.vqa	257	390	3	Over here I found someone, jeez Louise, it's stalllin.
+clean-0182	allyend.vqa	415	440	4	Figures that bastard would survive.
+clean-0183	allyend.vqa	494	594	3	Well, orders are orders, come on, help me get him out of here.
+clean-0184	allyend.vqa	673	712	3	Private.
+clean-0185	allyend.vqa	715	757	0	what do you think you're doing?
+clean-0186	allyend.vqa	775	840	3	Sir, it's 斯大林. He's still alive.
+clean-0187	allyend.vqa	864	893	0	Private I don't see anyone there.
+clean-0188	allyend.vqa	919	930	3	Right here, sir.
+clean-0189	allyend.vqa	952	1031	0	I don't believe you heard me private, I don't see anyone here.
+clean-0190	allyend.vqa	1085	1094	0	Do you?
+clean-0191	allyend.vqa	1207	1216	3	No, sir.
+clean-0192	allyend.vqa	1266	1279	3	I don't see anyone.
+clean-0193	allyend.vqa	1359	1377	3	Must have been the wind I heard.
+clean-0194	allyend.vqa	1401	1416	0	That's what I thought.
+clean-0195	allyend.vqa	1419	1442	0	Now move out.
+clean-0196	averted.vqa	166	269	5	Control rod withdrawn. Meltdown averted. Have a nice day.
+clean-0197	countdwn.vqa	163	289	5	Warning warning, core temperature rising. Meltdown imminent. Time until meltdown 30 minutes.
+clean-0198	execute.vqa	42	57	0	What fires me out?
+clean-0199	overrun.vqa	88	100	2	Get out of here.
+clean-0200	prolog.vqa	65	248	3	You stop playing with that thing, I've just got to adjust this. Give me the sequence calculations now.
+clean-0201	prolog.vqa	249	643	3	They're already done. I wonder if it will be raining.
+clean-0202	prolog.vqa	644	699	3	Stand by.
+clean-0203	prolog.vqa	1018	1032	0	Herr Hitler?
+clean-0204	prolog.vqa	1032	1067	4	Yeah, that's his loss.
+clean-0205	prolog.vqa	1081	1110	4	You have a kind of t here? Yeah.
+clean-0206	prolog.vqa	1133	1150	0	I for stay.
+clean-0207	prolog.vqa	1359	1473	0	Did you find him? Hitler is out of the way.
+clean-0208	prolog.vqa	1473	1566	5	congratulations professor, with Hitler removed.
+clean-0209	prolog.vqa	1566	1644	0	time will tell.
+clean-0210	prolog.vqa	1648	1766	0	Sooner or later, time will tell.
+clean-0211	shipyard.vqa	0	12	6	Ants.
+clean-0212	shipyard.vqa	25	132	6	Is this some kind of a joke? You got ants in your pants? Call an exterminator, I'm on vacation, what?
+clean-0213	shipyard.vqa	132	219	6	How big casualties? What do you mean the southern perimeter has been compromised?
+clean-0214	shipyard.vqa	219	346	6	Listen up, soldier, if we lose 英格兰, it's not going to be to a bunch of pinko ants, I don't care how big, but I don't car
+clean-0215	shipyard.vqa	346	474	6	e how you do it, son, I'd piss on a Spark plug if I thought it'd do any good, you just tell your men to get out there an
+clean-0216	shipyard.vqa	474	495	6	d kick some mad ass.
+clean-0217	shipyard.vqa	554	565	0	Ant.
+clean-0218	sovfinal.vqa	295	441	0	Amazing these English, how quickly they adapt, they must truly have been crying out for our victory, they have abandoned
+clean-0219	sovfinal.vqa	441	587	0	their old rulers faster than rats leading a sinking ship, we have done what no one else has dared, the Soviet Union stre
+clean-0220	sovfinal.vqa	587	629	0	tches across the entire continent.
+clean-0221	sovfinal.vqa	629	669	0	We have liberated Europe at last.
+clean-0222	sovfinal.vqa	673	792	1	it's time to celebrate the day.
+clean-0223	sovfinal.vqa	883	949	0	But why not when in Rome.
+clean-0224	sovfinal.vqa	1021	1034	0	Excellent.
+clean-0225	sovfinal.vqa	1062	1068	0	General.
+clean-0226	sovfinal.vqa	1093	1132	0	You have covered yourself in great honor.
+clean-0227	sovfinal.vqa	1149	1305	0	I will see to it personally that you are very well taken care of 娜迪亚. This tea is truly excellent.
+clean-0228	sovfinal.vqa	1309	1351	2	Thank you. I prepared it myself.
+clean-0229	sovfinal.vqa	1644	1656	1	Poison.
+clean-0230	sovfinal.vqa	1684	1708	1	You bitch.
+clean-0231	sovfinal.vqa	1847	1936	2	You bastard pig, you will never touch me with your filthy hands again.
+clean-0232	sovfinal.vqa	2103	2113	2	Well, in general.
+clean-0233	sovfinal.vqa	2156	2181	2	This temporary chaos In Europe.
+clean-0234	sovfinal.vqa	2198	2231	2	Will only help to fuel the 兄弟会's cause.
+clean-0235	sovfinal.vqa	2255	2325	2	For centuries we have waited to emerge from the shadows and now we will make ourselves known.
+clean-0236	sovfinal.vqa	2391	2429	2	And Cain went out from the presence of the lord.
+clean-0237	sovfinal.vqa	2453	2515	2	And took up residence in the land of nod.
+clean-0238	sovfinal.vqa	2564	2634	2	You have done well to serve us and for that you should be rewarded.
+clean-0239	sovfinal.vqa	2650	2677	2	We estimate that the 兄弟会 will.
+clean-0240	sovfinal.vqa	2693	2754	2	Tire of the osr in the early 19 nineties.
+clean-0241	sovfinal.vqa	2789	2798	2	Until then.
+clean-0242	sovfinal.vqa	2812	2828	2	You will keep the peace.
+clean-0243	sovfinal.vqa	2845	2869	2	Fight our battles where you must.
+clean-0244	sovfinal.vqa	2885	2923	2	And you' will remain our loyal and obedient servant.
+clean-0245	sovfinal.vqa	2957	2981	2	For the foreseeable future.
+clean-0246	sovfinal.vqa	3092	3113	3	The foreseeable future.
+clean-0247	sovfinal.vqa	3144	3185	3	Comrade chairman, I am the future.
+clean-0248	soviet1.vqa	115	167	0	Branko how long did it take the guests to work?
+clean-0249	soviet1.vqa	208	225	4	Is it safe to speak?
+clean-0250	soviet1.vqa	242	250	0	Of course.
+clean-0251	soviet1.vqa	270	277	0	Go on.
+clean-0252	soviet1.vqa	277	333	4	The kill time depends upon the weight of the subject.
+clean-0253	soviet1.vqa	333	442	4	Uh, the children were terminated in less than 15 seconds and the adults took longer, 18 to 42 seconds.
+clean-0254	soviet1.vqa	442	469	0	No survivors, non.
+clean-0255	soviet1.vqa	469	482	4	comrade 斯大林.
+clean-0256	soviet1.vqa	482	508	2	The total dead.
+clean-0257	soviet1.vqa	575	589	4	Approximately.
+clean-0258	soviet1.vqa	637	691	2	My intelligence said there were 877 people in the village.
+clean-0259	soviet1.vqa	707	732	2	How do you account for this discrepancy?
+clean-0260	soviet1.vqa	732	755	4	Inaccurate intelligence?
+clean-0261	soviet1.vqa	759	772	0	Enough.
+clean-0262	soviet1.vqa	807	838	0	Begin full production of the gas.
+clean-0263	soviet1.vqa	838	887	4	already underway, comrade 斯大林.
+clean-0264	soviet1.vqa	1072	1090	0	Meet our newest officer.
+clean-0265	soviet1.vqa	1112	1150	0	According to this profile you should prove useful.
+clean-0266	soviet1.vqa	1150	1177	4	I would like to see that profile.
+clean-0267	soviet1.vqa	1177	1220	0	give the lieutenant something important to do.
+clean-0268	soviet1.vqa	1277	1304	0	That is all grading income.
+clean-0269	soviet1.vqa	1334	1375	4	Forgive me, comrade 斯大林, but there is something else.
+clean-0270	soviet1.vqa	1421	1457	4	Outside toron, we have met with guerrilla resistance.
+clean-0271	soviet1.vqa	1498	1536	4	They have blocked these roads into town here and here.
+clean-0272	soviet1.vqa	1550	1651	0	They are enemies of the people, destroy the town and kill everyone in it, come my dear,
+clean-0273	soviet1.vqa	1651	1716	0	I have an assignment which requires your special skills.
+clean-0274	soviet1.vqa	1887	1908	4	Let's see how you handle these.
+clean-0275	soviet1.vqa	1928	2026	4	Go at once to tron, destroy everything and everyone, no prisoners, no survivors.
+clean-0276	soviet1.vqa	2127	2140	4	That is all.
+clean-0277	soviet10.vqa	91	193	5	Advancement in the Soviet army can be rapid, continue to accumulate victories and the future is yours.
+clean-0278	soviet10.vqa	218	318	5	One of our convoys is moving through enemy territory. You have been assigned to defend the convoy.
+clean-0279	soviet10.vqa	318	399	5	As they move through the area, be sure that they reach their destination intact.
+clean-0280	soviet10.vqa	414	503	5	As a reward for your esteemed service, you have been given a great honor.
+clean-0281	soviet10.vqa	523	618	5	Our latest advancement in air warfare, the 米格 attack aircraft is at your disposal.
+clean-0282	soviet10.vqa	618	706	5	Essentially a bomber use it to destroy heavy concentrations of allied armor.
+clean-0283	soviet10.vqa	717	835	5	With this and your standard complement of yak aircraft, you should have no problem in keeping the convoy safe.
+clean-0284	soviet11.vqa	74	97	4	General cook office late.
+clean-0285	soviet11.vqa	153	187	2	We have matters to discuss before he arrives.
+clean-0286	soviet11.vqa	355	395	4	娜迪亚, this tea is excellent.
+clean-0287	soviet11.vqa	397	441	2	thank you. I prepared it myself.
+clean-0288	soviet11.vqa	506	768	2	Incompetence will not be tolerated. We cannot allow you to endanger the 铁幕 project any longer. I'm glad you agree.
+clean-0289	soviet11.vqa	839	873	5	Dealing with traitors is my responsibility.
+clean-0290	soviet11.vqa	901	907	2	Yes.
+clean-0291	soviet11.vqa	927	940	2	And my pleasure.
+clean-0292	soviet11.vqa	979	1062	2	My spies report that the allies are planning a major naval attack against us.
+clean-0293	soviet11.vqa	1077	1109	2	You can cut them off at the refueling station.
+clean-0294	soviet11.vqa	1131	1198	2	Land your m CV on a suitable island and destroy the allies base and refueling station.
+clean-0295	soviet11.vqa	1200	1266	2	We must keep the area clear for our submarine operations. Go.
+clean-0296	soviet11.vqa	1306	1324	2	Now, general kuov.
+clean-0297	soviet11.vqa	1336	1375	2	Tell me about this allied secret weapon that you found.
+clean-0298	soviet11.vqa	1390	1403	2	The 时空转移器.
+clean-0299	soviet12.vqa	7	19	2	Play it again.
+clean-0300	soviet12.vqa	19	46	0	I want it.
+clean-0301	soviet12.vqa	74	173	5	The allies are calling it 时空转移器 technology. My sources tell me it is done with extremely high energy signals.
+clean-0302	soviet12.vqa	173	192	0	I want it.
+clean-0303	soviet12.vqa	194	217	5	comrade. How?
+clean-0304	soviet12.vqa	232	320	0	I am surrounded by idiots, do whatever it takes, steal it, take it from them, 娜迪亚, tell your spies,
+clean-0305	soviet12.vqa	320	340	0	I want detailed plans.
+clean-0306	soviet12.vqa	353	420	0	If 格拉登科 had not allowed 爱因斯坦 to slip through our fingers, that weapon would be ours now.
+clean-0307	soviet12.vqa	601	628	5	Comrade, we do have a lead.
+clean-0308	soviet12.vqa	629	752	5	An allied base outside SETI is sending out very strong energy signals. I believe this is where the 时空转移器 hides.
+clean-0309	soviet12.vqa	763	809	5	There are three separate control centers we've identified there.
+clean-0310	soviet12.vqa	809	844	0	take control of all three.
+clean-0311	soviet12.vqa	861	914	0	Do not allow them to destroy that which is rightfully ours.
+clean-0312	soviet12.vqa	940	946	0	General.
+clean-0313	soviet13.vqa	52	123	5	I cannot believe they would risk keeping 爱因斯坦 in such a poorly defended area.
+clean-0314	soviet13.vqa	125	155	2	Believe it or not, they did.
+clean-0315	soviet13.vqa	167	181	2	And now we have him.
+clean-0316	soviet13.vqa	216	271	2	The transmitter is undetectable and has a range of 500 miles.
+clean-0317	soviet13.vqa	271	319	0	What makes you think the allies will try to rescue him?
+clean-0318	soviet13.vqa	338	381	0	Certainly they think he died in the attack on the base.
+clean-0319	soviet13.vqa	381	476	2	That would have been true had I not leaked information about 爱因斯坦's capture and scheduled execution.
+clean-0320	soviet13.vqa	490	515	2	The allies will come for their prize.
+clean-0321	soviet13.vqa	530	563	0	And we will be able to track him through his watch?
+clean-0322	soviet13.vqa	564	572	0	Yes.
+clean-0323	soviet13.vqa	572	627	5	comrade, and he will lead us right to the 时空转移器.
+clean-0324	soviet13.vqa	810	826	2	爱因斯坦 is gone.
+clean-0325	soviet13.vqa	897	920	5	Allied coordinates coming in now.
+clean-0326	soviet13.vqa	935	1035	0	With the 时空转移器 and the iron cupta, and soon we will stand invincible, prepare a strike, team.
+clean-0327	soviet13.vqa	1035	1149	5	be careful, the allied radar automatically sends a destruct code to the 时空转移器 if an intruder is detected,
+clean-0328	soviet13.vqa	1149	1230	5	if you are detected before the radar is captured, we could lose the 时空转移器.
+clean-0329	soviet13.vqa	1230	1294	0	losing the 时空转移器 is not an option.
+clean-0330	soviet14.vqa	11	147	0	This was not to happen, the 时空转移器 was to be ours, now all we have is a pile of debris, you, general, are to blame.
+clean-0331	soviet14.vqa	147	217	5	he failed to deactivate the radar centers, I believe he is aware of the punishment.
+clean-0332	soviet14.vqa	217	262	0	take him out and shoot him, get him out of my sight.
+clean-0333	soviet14.vqa	262	326	2	comrades, sta, the general is not responsible for the destruction of the 时空转移器.
+clean-0334	soviet14.vqa	340	365	2	I personally monitor his actions.
+clean-0335	soviet14.vqa	386	457	5	And who then would be to blame? Clearly the general is at fault, yet.
+clean-0336	soviet14.vqa	457	496	2	comrade, it was you who failed in your actions,
+clean-0337	soviet14.vqa	496	562	2	you did not inform the general of the other allied transmitter that was nearby.
+clean-0338	soviet14.vqa	592	625	0	Is this true COO?
+clean-0339	soviet14.vqa	656	689	0	Was there a fourth transmitter?
+clean-0340	soviet14.vqa	716	764	5	We did not notice it on the first pass, but yes.
+clean-0341	soviet14.vqa	859	942	1	You disappoint me cook off.
+clean-0342	soviet14.vqa	1294	1424	0	If the 时空转移器 not to be ours, then let it be buried with the remains of the allied dogs where are they?
+clean-0343	soviet14.vqa	1424	1478	0	IA where's the base of operations located?
+clean-0344	soviet14.vqa	1484	1581	2	We have traced 爱因斯坦's signal. He has moved to the coast of 英格兰. It must be the center of the command.
+clean-0345	soviet14.vqa	1604	1661	0	General, consider this your redemption.
+clean-0346	soviet14.vqa	1662	1734	0	You are to lead the attack on the allied headquarters. Level it.
+clean-0347	soviet14.vqa	1756	1809	0	Destroy forever, all traces of the alliance.
+clean-0348	soviet14.vqa	1811	1837	2	comrade commander, continue.
+clean-0349	soviet14.vqa	1859	1874	0	Comrades.
+clean-0350	soviet14.vqa	1893	1948	0	And you will find yourself on the floor with cuckoo.
+clean-0351	soviet14.vqa	1977	2071	0	Assemble a strike team, a continental Soviet Union is our destiny.
+clean-0352	soviet2.vqa	80	124	0	Congratulations on earning this assignment, commander.
+clean-0353	soviet2.vqa	137	215	0	I am captain Georgy 库科夫, chief of field operations for this region.
+clean-0354	soviet2.vqa	234	266	0	Beyond this river lies Germany.
+clean-0355	soviet2.vqa	286	312	0	Tomorrow our attack begins.
+clean-0356	soviet2.vqa	328	340	0	For today.
+clean-0357	soviet2.vqa	354	369	0	You have guard duty.
+clean-0358	soviet2.vqa	431	487	0	See to it that nothing happens to the base or to the command center.
+clean-0359	soviet2.vqa	576	621	0	The allies have been moving closer and closer to our position.
+clean-0360	soviet2.vqa	633	657	0	Watch out for sneak attacks.
+clean-0361	soviet2.vqa	670	730	0	If conflict erupts, you have permission to take the fight to them.
+clean-0362	soviet2.vqa	782	796	0	See you in 柏林.
+clean-0363	soviet3.vqa	0	59	1	The imperialists are at our mercy. We have 14 tank divisions on this border.
+clean-0364	soviet3.vqa	59	105	2	and the allies with only three divisions hold you off.
+clean-0365	soviet3.vqa	105	200	1	At the rate of our noble comrades advance, we will occupy all of Europe within 60 days, perhaps.
+clean-0366	soviet3.vqa	202	231	2	but 11 months over schedule.
+clean-0367	soviet3.vqa	246	310	2	It is vital to our propaganda efforts that we take 柏林 before comrade 斯大林 birthday.
+clean-0368	soviet3.vqa	464	480	3	Comradenko.
+clean-0369	soviet3.vqa	502	537	3	Did you not report all our nerve gas sites secure?
+clean-0370	soviet3.vqa	537	568	1	I inspected them myself.
+clean-0371	soviet3.vqa	569	623	3	And how did the allied dogs eliminate our sovereign's facility?
+clean-0372	soviet3.vqa	623	666	1	Impossible. My security was inefficient.
+clean-0373	soviet3.vqa	666	768	2	as we feared that plant was our primary site. Will there be enough nerve gas left to proceed with our plan?
+clean-0374	soviet3.vqa	768	783	2	What about 爱因斯坦?
+clean-0375	soviet3.vqa	799	838	2	Is his propulsion system research still on schedule?
+clean-0376	soviet3.vqa	853	859	3	Well.
+clean-0377	soviet3.vqa	886	942	1	I I must report a few hours ago.
+clean-0378	soviet3.vqa	955	972	1	爱因斯坦 was kidnapped.
+clean-0379	soviet3.vqa	984	991	3	I know.
+clean-0380	soviet3.vqa	993	1041	1	we are recovering him as we speak good.
+clean-0381	soviet3.vqa	1079	1085	3	Good.
+clean-0382	soviet3.vqa	1113	1180	3	I do not wish to kill so committed an officer as you gra ino.
+clean-0383	soviet3.vqa	1249	1282	2	I don't know where 爱因斯坦 is yet.
+clean-0384	soviet3.vqa	1299	1321	2	But I do know who betrayed our cause.
+clean-0385	soviet3.vqa	1322	1393	2	We have tracked him down in land where he undoubtedly waits to rendezvous with resistance forces.
+clean-0386	soviet3.vqa	1411	1441	2	He must die a traitor' s death.
+clean-0387	soviet3.vqa	1455	1520	2	Get to kree again and use your dogs to sniff out the coward before he can take refuge in a safe house.
+clean-0388	soviet4.vqa	22	48	2	Good work dealing with that spy.
+clean-0389	soviet4.vqa	61	78	2	You please 斯大林.
+clean-0390	soviet4.vqa	93	118	2	Make sure you' never disappoint him.
+clean-0391	soviet4.vqa	135	173	2	Now I have a special task for you.
+clean-0392	soviet4.vqa	198	235	2	We are amassing for our attack on 柏林.
+clean-0393	soviet4.vqa	235	320	2	The allies are aware of this, so we are going to, how do they say, throw them a bomb.
+clean-0394	soviet4.vqa	345	438	2	I want you to create a diversion occupy their troops until we can drop soldiers behind their lines.
+clean-0395	soviet4.vqa	451	513	2	Once the troops are in, use the soldiers to cut off allied communications.
+clean-0396	soviet4.vqa	527	545	2	With no early warning.
+clean-0397	soviet4.vqa	565	592	2	We can take 柏林 by surprise.
+clean-0398	soviet5.vqa	7	23	3	When you kill one.
+clean-0399	soviet5.vqa	53	74	3	It is a tragedy.
+clean-0400	soviet5.vqa	127	146	3	When you kill 10 million.
+clean-0401	soviet5.vqa	167	190	3	It is a statistic.
+clean-0402	soviet5.vqa	228	246	3	They call me killer.
+clean-0403	soviet5.vqa	268	355	3	But I live only to serve the people, and the people's history will judge me.
+clean-0404	soviet5.vqa	374	410	3	Where The Romans failed, I will succeed.
+clean-0405	soviet5.vqa	436	528	3	Russia's borders were stretched from coast to coast, for a united Russia is our destiny.
+clean-0406	soviet5.vqa	544	620	3	Those lands were taken away by corrupt czarist diplomats and criminal military officers.
+clean-0407	soviet5.vqa	620	651	3	They were the enemies of the people.
+clean-0408	soviet5.vqa	714	732	3	But enough of this.
+clean-0409	soviet5.vqa	767	788	3	You have served me well.
+clean-0410	soviet5.vqa	821	838	3	Continue to do so.
+clean-0411	soviet5.vqa	856	922	3	And your future is as bright as the star of the Soviet Union.
+clean-0412	soviet5.vqa	1010	1044	3	As a reward for your service to the people.
+clean-0413	soviet5.vqa	1065	1088	3	I wish to promote you.
+clean-0414	soviet5.vqa	1259	1285	3	Your first order as field captain.
+clean-0415	soviet5.vqa	1303	1338	3	Is to proceed to colchis island.
+clean-0416	soviet5.vqa	1354	1394	3	We need the order for a special projects.
+clean-0417	soviet5.vqa	1419	1528	3	In addition, we need to capture the allied communications center. We must know what those allied dogs are up to.
+clean-0418	soviet5.vqa	1574	1585	3	Godspeed.
+clean-0419	soviet5.vqa	1612	1653	3	Do what you must for the people.
+clean-0420	soviet6.vqa	23	97	3	You said this would not happen no matter how many we kill, they keep coming.
+clean-0421	soviet6.vqa	101	143	2	The United Nations begins to back their cause.
+clean-0422	soviet6.vqa	144	225	3	God damn them to hell. Incinerate them before they grow stronger. You.
+clean-0423	soviet6.vqa	244	271	3	You are failing me.
+clean-0424	soviet6.vqa	271	363	2	the bombs are almost ready, comrade 斯大林, the final elements are being transported from gorzov air bases.
+clean-0425	soviet6.vqa	374	379	3	How?
+clean-0426	soviet6.vqa	388	417	2	By truck convoy here.
+clean-0427	soviet6.vqa	437	458	3	Guard them with your life.
+clean-0428	soviet6.vqa	480	508	3	They must get through to gos off.
+clean-0429	soviet6.vqa	524	534	3	If you fail.
+clean-0430	soviet6.vqa	556	572	3	Do not return.
+clean-0431	soviet7.vqa	94	117	2	Is the core safe?
+clean-0432	soviet7.vqa	157	259	2	You must stand your ground, stop them, the allies attacked the commenced nuclear reactor.
+clean-0433	soviet7.vqa	259	274	0	I'm on my way, no.
+clean-0434	soviet7.vqa	274	291	2	it's too important.
+clean-0435	soviet7.vqa	315	324	2	You go.
+clean-0436	soviet7.vqa	341	391	2	They shut off the coolant systems, the core will soon go critical.
+clean-0437	soviet7.vqa	406	477	2	You must get inside the reactor and get the coolant towers back on online.
+clean-0438	soviet8.vqa	311	359	4	I promised you 柏林 Joseph, did you doubt me?
+clean-0439	soviet8.vqa	373	402	3	If I did, I would kill you.
+clean-0440	soviet8.vqa	402	466	4	how better to show you my love than to give you a city for your birthday.
+clean-0441	soviet8.vqa	510	558	3	I could think of a few possibilities I.
+clean-0442	soviet8.vqa	813	819	0	What?
+clean-0443	soviet8.vqa	1064	1095	0	Some things you are not cleared to see.
+clean-0444	soviet8.vqa	1123	1155	0	Come, we are late for the briefing.
+clean-0445	soviet8.vqa	1206	1270	3	What is so important you interrupt a private briefing? Grado.
+clean-0446	soviet8.vqa	1397	1434	3	You waste our time with magic shows.
+clean-0447	soviet8.vqa	1434	1503	1	this is Elba island reconnaissance detected an allied transport landing.
+clean-0448	soviet8.vqa	1503	1561	1	Our agents went there, saw this, shot the videotape and then.
+clean-0449	soviet8.vqa	1573	1577	1	Nothing.
+clean-0450	soviet8.vqa	1611	1643	1	It hadn't moved, we would have caught them.
+clean-0451	soviet8.vqa	1652	1675	1	It simply disappeared.
+clean-0452	soviet8.vqa	1729	1904	3	Show me again, it's impossible, whole units.
+clean-0453	soviet8.vqa	1928	2001	3	I must know what can do this 娜迪亚, if it is a weapon, I must have it.
+clean-0454	soviet8.vqa	2015	2065	2	It could prove a formidable companion to our 铁幕 project.
+clean-0455	soviet8.vqa	2067	2086	0	铁幕.
+clean-0456	soviet8.vqa	2105	2135	2	You don't need to know about this, comrade kuov.
+clean-0457	soviet8.vqa	2149	2172	2	Do we control Elba island?
+clean-0458	soviet8.vqa	2172	2234	1	The area's resistance continues to offer the ally support, but we have been dealing with these.
+clean-0459	soviet8.vqa	2234	2264	3	your excuses, comrades.
+clean-0460	soviet8.vqa	2290	2315	3	We need that island.
+clean-0461	soviet8.vqa	2375	2387	3	No go.
+clean-0462	soviet8.vqa	2403	2414	3	You stay.
+clean-0463	soviet8.vqa	2467	2501	3	Send the captain to handle this.
+clean-0464	soviet8.vqa	2529	2613	2	Use our subs to keep more allied units from landing and eliminate our enemies from the island.
+clean-0465	soviet9.vqa	302	329	3	No one must hear of this M.
+clean-0466	soviet9.vqa	500	529	3	Do you recognize these names?
+clean-0467	soviet9.vqa	584	605	1	They are your generals.
+clean-0468	soviet9.vqa	629	647	1	But I don't see my name.
+clean-0469	soviet9.vqa	660	681	3	be thankful.
+clean-0470	soviet9.vqa	716	748	3	I named these many traitors.
+clean-0471	soviet9.vqa	767	793	3	They' are plotting to kill me.
+clean-0472	soviet9.vqa	899	935	3	They think I will destroy mother Russia.
+clean-0473	soviet9.vqa	1080	1112	3	You have always stood by me.
+clean-0474	soviet9.vqa	1139	1218	3	When I regained the lands stolen by the Europeans and The Chinese, you were there.
+clean-0475	soviet9.vqa	1242	1296	3	You fought nobly to make my dream come true.
+clean-0476	soviet9.vqa	1360	1369	3	So now.
+clean-0477	soviet9.vqa	1411	1444	3	I'm going to give this honor.
+clean-0478	soviet9.vqa	1464	1473	3	To you.
+clean-0479	soviet9.vqa	1760	1774	1	Death warrants.
+clean-0480	soviet9.vqa	1809	1821	3	Sign them.
+clean-0481	soviet9.vqa	1904	1936	3	Reaffirm your loyalty to me.
+clean-0482	soviet9.vqa	1954	2000	3	By ridding Russia of her enemies.
+clean-0483	soviet9.vqa	2284	2294	0	Curious.
+clean-0484	soviet9.vqa	2311	2362	0	斯大林 said nothing about the truck 格拉登科 abandoned.
+clean-0485	soviet9.vqa	2362	2407	2	containing elements of 铁幕. Yes.
+clean-0486	soviet9.vqa	2422	2436	0	We must get it back.
+clean-0487	soviet9.vqa	2450	2512	0	I'm sure you'll find a suitable way to handle comrade 格拉登科.
+clean-0488	soviet9.vqa	2554	2600	2	The truck and its contents were abandoned somewhere in this region.
+clean-0489	soviet9.vqa	2600	2645	2	The allies captured the truck and brought it to this waste station.
+clean-0490	soviet9.vqa	2659	2709	2	They intend to move it to safe territory and study its contents carefully.
+clean-0491	soviet9.vqa	2709	2735	0	This cannot be allowed to happen.
+clean-0492	soviet9.vqa	2747	2792	0	We cannot risk recapturing the truck. It is now a liability.
+clean-0493	soviet9.vqa	2793	2856	0	Do not allow the truck or any allied unit to leave the area.
+clean-0494	tanya1.vqa	177	191	0	Such a pretty face.
+clean-0495	tanya1.vqa	235	246	1	Where is?
+clean-0496	tanya1.vqa	263	281	1	Professor 爱因斯坦.
+clean-0497	tanya1.vqa	312	328	0	I was hoping you' d say that.
+clean-0498	tanya1.vqa	816	865	0	I'm afraid the effects are quite.
+clean-0499	tanya1.vqa	905	911	0	Permanent.
+clean-0500	tanya2.vqa	100	118	2	So very pretty.
+clean-0501	tanya2.vqa	168	199	2	But oh, so stubborn.

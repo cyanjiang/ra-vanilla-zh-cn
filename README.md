@@ -4,17 +4,18 @@
 **不修改游戏源码，不修改游戏原始 exe/MIX**，而是在运行时由图形启动器把汉化 DLL 注入游戏进程，
 挂钩文本绘制与字体函数，把英文原文实时译为中文并用自带 CKF 点阵字体绘制到游戏原有的 8 位表面。
 
-当前版本：**v4.9.1**（2026-12-10）。仅支持 RA，已移除 TD/C&C 相关代码与资源。
+当前版本：**v5.0.4**（2026-12-11）。仅支持 RA，已移除 TD/C&C 相关代码与资源。
 
 ## 主要特性
 
 - **单文件启动器**：内嵌注入器与汉化 DLL，译文/字库独立放在 `i18n/<语言>/`，不打包游戏本体。
 - **图形化目录选择**：手动选择 `vanillara.exe` 所在目录，支持 `vanillara.exe` / `.msvc` / `.gcc` 构建。
-- **单一译文表**：所有译文合并为 `i18n/<语言>/strings.tsv` 一个文件，内含
-  `[STRINGS]`（英文原文→中文，含归一化变体）、`[IDS]`（RA 字符串表数字 id）、
-  `[FMV]`（过场字幕）三个分区；不再有多表叠加与优先级覆盖。
-- **过场动画字幕**：hook `VQA_Open` / `VQA_Play`，在 320×200 解码帧缓冲内绘制中文；
-  字幕位于 `strings.tsv` 的 `[FMV]` 段，共 520 条、覆盖 30 部影片，按帧号查表。
+- **单一译文表**：UI 译文合并为 `i18n/<语言>/strings.tsv` 一个文件，内含
+  `[STRINGS]`（英文原文→中文，含归一化变体）、`[IDS]`（RA 字符串表数字 id）
+  两个分区；不再有多表叠加与优先级覆盖。
+- **过场动画字幕（单一 SRT 文件）**：hook `VQA_Open` / `VQA_Play`，在 320×200 解码帧缓冲内绘制中文；
+  全部字幕集中在 `i18n/<语言>/subtitles.srt` 一个文件，以 `# movie: <影片>.vqa` 分段
+  （36 部、533 条），时段用标准 SRT 时码，锚定到音轨真实语音帧；改时间只改对应时码即可。
 - **动态符号定位**：启动器运行时解析 PE/.pdata 枚举函数边界，按 RIP 引用与指令语义定位
   `BufferPrint` / `StringPixelWidth` / `ProgEnd` / `ForceCD` / `VQA_Open` / `VQA_Play`，
   生成 `vc_hooks_<ts>_<img>.txt`；内置 profile 仅作兜底。
@@ -22,7 +23,7 @@
 
 ## 快速开始（二进制包）
 
-1. 从 [Releases](../../releases) 下载 `ra-vanilla-zh-cn-v4.9.1-bin.zip` 并解压。
+1. 从 [Releases](../../releases) 下载 `ra-vanilla-zh-cn-v5.0.4-bin.zip` 并解压。
 2. 把 `红色警戒中文启动器.exe` 放到 `vanillara.exe` 所在目录
    （例如 `D:\Games\RTS\WestWood\Red Alert\`）。
 3. 把压缩包里的 `i18n` 目录**整个**复制到同一目录，得到 `<游戏目录>\i18n\zh-cn\`。

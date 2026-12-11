@@ -638,6 +638,7 @@ Objective 3 Complete
 Objective Failed.  Stavros has escaped.
 Objective Failed. Stavros has escaped.
 Obsolete saved game.
+OK
 Oil Pump
 Oil Tanker
 On Your Marks (Medium 4 players)

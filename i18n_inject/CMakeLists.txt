@@ -39,3 +39,10 @@ if(NOT EXISTS "${UNIFIED_TABLE}")
     message(FATAL_ERROR "Missing unified translation table: ${UNIFIED_TABLE}")
 endif()
 configure_file("${UNIFIED_TABLE}" "${OUT_DIR}/i18n/zh-cn/strings.tsv" COPYONLY)
+
+# All cutscene subtitles live in one file: subtitles.srt.
+set(SUBTITLE_FILE "${CMAKE_CURRENT_SOURCE_DIR}/../assets/zh-cn/subtitles.srt")
+if(NOT EXISTS "${SUBTITLE_FILE}")
+    message(FATAL_ERROR "Missing combined subtitle file: ${SUBTITLE_FILE}")
+endif()
+configure_file("${SUBTITLE_FILE}" "${OUT_DIR}/i18n/zh-cn/subtitles.srt" COPYONLY)
