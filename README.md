@@ -30,8 +30,37 @@
 
 ## 汉化效果预览
 
-> 效果截图整理中，将随后补充到 `docs/screenshots/`。
-> 截图取自真实游戏画面；底层游戏美术归其权利人所有，这里只展示汉化层。
+以下截图均取自真实游戏画面（Vanilla-Conquer `vanillara.exe`），展示注入汉化后的实际效果；
+底层游戏美术归其权利人所有，这里只展示汉化层。
+
+### 主菜单与设置
+
+| 主菜单 | 战役难度设置 |
+| --- | --- |
+| <img src="docs/screenshots/01-main-menu.png" width="440" alt="主菜单汉化"><br><sub>主菜单：反戈一击 / 余波任务 / 开始新游戏 / 加载任务 / 多人游戏</sub> | <img src="docs/screenshots/02-difficulty.png" width="440" alt="难度设置对话框"><br><sub>难度对话框：简单 / 正常 / 困难 / 确定</sub> |
+
+### 任务选择
+
+| 反戈一击任务列表 | 余波任务列表 |
+| --- | --- |
+| <img src="docs/screenshots/03-counterstrike-missions.png" width="440" alt="反戈一击任务列表"><br><sub>阵营前缀「盟军 / 苏联」随任务名一并汉化</sub> | <img src="docs/screenshots/04-aftershock-missions.png" width="440" alt="余波任务列表"><br><sub>任务标题按条目逐项翻译</sub> |
+
+<div align="center">
+<img src="docs/screenshots/05-briefing-map.png" width="560" alt="任务简报地图"><br>
+<sub>任务简报：目标文字与顶部「选项 / 动听栏」一体汉化</sub>
+</div>
+
+### 过场动画字幕
+
+| 苏军过场 | 盟军过场 |
+| --- | --- |
+| <img src="docs/screenshots/06-subtitle-soviet.png" width="440" alt="苏军过场字幕"><br><sub>字幕在 VQA 解码帧缓冲内绘制，随影片调色板稳定取色</sub> | <img src="docs/screenshots/07-subtitle-allies.png" width="440" alt="盟军过场字幕"><br><sub>按真实语音帧对齐，长片不逐渐错位</sub> |
+
+### 结算与任务横幅
+
+| 战役结算画面 | 任务完成横幅 |
+| --- | --- |
+| <img src="docs/screenshots/08-score-screen.png" width="440" alt="战役结算画面"><br><sub>时间 / 指挥 / 经济 / 总得分 / 伤亡 / 建筑损失 / 阵营，按上游 ramp 取色与纵向渐变</sub> | <img src="docs/screenshots/09-mission-complete.png" width="440" alt="任务完成横幅"><br><sub>「任务完成 / 任务失败」使用专用 32px 点阵字，对称红渐变</sub> |
 
 ---
 

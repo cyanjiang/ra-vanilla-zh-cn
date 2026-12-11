@@ -15,6 +15,8 @@ build_inject/
 *.jpg
 *.bmp
 *.gif
+# 说明文档中的汉化效果截图（需随仓库分发）
+!docs/screenshots/*.png
 
 # 游戏原始文件与大体积参考资料（不属于本项目）
 *.mix
