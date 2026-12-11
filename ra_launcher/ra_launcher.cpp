@@ -14,8 +14,8 @@
 #pragma comment(lib, "user32.lib")
 #pragma comment(lib, "ole32.lib")
 
-static const int WIN_W = 540;
-static const int WIN_H = 470;
+static const int WIN_W = 560;
+static const int WIN_H = 560;
 
 static const int ID_TITLE  = 1001;
 static const int ID_SUB    = 1002;
@@ -29,6 +29,9 @@ static const int ID_LABEL_LANG = 1009;
 static const int ID_COMBO_LANG = 1010;
 static const int ID_LABEL_GAME = 1011;
 static const int ID_COMBO_GAME = 1012;
+static const int ID_CHK_SUB   = 1013;   // 过场中文字幕复选框
+static const int ID_RULE1     = 1014;   // 分区横线（自绘）
+static const int ID_RULE2     = 1015;
 static const int ID_BIG    = 2001;
 static const int ID_EN     = 2002;
 static const int ID_HELP   = 2003;
@@ -41,7 +44,11 @@ static HFONT g_fontBody  = nullptr;
 static HFONT g_fontBtn   = nullptr;
 static HFONT g_fontSmall = nullptr;
 static HBRUSH g_redBrush = nullptr;
+static HBRUSH g_badgeBrush = nullptr;   // 浅绿底：就绪
+static HBRUSH g_badgeErrBrush = nullptr;// 浅红底：未就绪
+static HPEN   g_rulePen = nullptr;      // 分区线
 static bool g_ready = false;
+static bool g_subtitles = true;         // 过场中文字幕开关（写入 VC_I18N_NOVQA）
 
 // 配置：游戏目录 + 界面语言，保存在启动器同目录的 ra_launcher.ini
 static wchar_t g_gameDir[MAX_PATH] = { 0 };
@@ -66,6 +73,7 @@ struct UiText {
     const wchar_t* infoAdapt;
     const wchar_t* labelLang;
     const wchar_t* labelGameLang;
+    const wchar_t* chkSubtitles;
     const wchar_t* noLangPack;
     const wchar_t* langZh;
     const wchar_t* langEn;
@@ -101,10 +109,11 @@ static const UiText kZh = {
     L"通用适配：任意编译器/版本主程序自动识别",
     L"界面语言：",
     L"游戏语言：",
+    L"播放过场时显示中文字幕",
     L"（未找到语言包）",
     L"简体中文",
     L"English",
-    L"开始游戏  ·  简体中文",
+    L"开始游戏",
     L"英文原版",
     L"使用说明",
     L"打开目录",
@@ -136,10 +145,11 @@ static const UiText kEn = {
     L"Auto-adapt: detects any compiler / build",
     L"UI language:",
     L"Game language:",
+    L"Show Chinese subtitles during cutscenes",
     L"(no language pack found)",
     L"\x7b80\x4f53\x4e2d\x6587",   // 简体中文
     L"English",
-    L"Start Game  ·  Chinese",
+    L"Start Game",
     L"English Original",
     L"Read Me",
     L"Open Folder",
@@ -206,6 +216,8 @@ static void LoadConfig() {
 
     GetPrivateProfileStringW(L"Launcher", L"GameLang", L"zh-cn",
                              g_gameLang, 64, g_iniPath);
+    // NoVqa=1 关闭过场字幕;缺省 0 表示开启。内部用 g_subtitles 表示"开启"。
+    g_subtitles = GetPrivateProfileIntW(L"Launcher", L"NoVqa", 0, g_iniPath) == 0;
 }
 
 static void SaveConfig() {
@@ -213,6 +225,8 @@ static void SaveConfig() {
     WritePrivateProfileStringW(L"Launcher", L"Language",
                                g_lang ? L"1" : L"0", g_iniPath);
     WritePrivateProfileStringW(L"Launcher", L"GameLang", g_gameLang, g_iniPath);
+    WritePrivateProfileStringW(L"Launcher", L"NoVqa",
+                               g_subtitles ? L"0" : L"1", g_iniPath);
 }
 
 // 扫描 <gameDir>\i18n\* 下含 fnt*.ckf 的子目录，作为可选的游戏语言包。
@@ -409,6 +423,9 @@ static InjectResult LaunchInjected(HWND hwnd) {
     WideCharToMultiByte(CP_ACP, 0, langDirW, -1, langDirA, sizeof(langDirA), nullptr, nullptr);
     SetEnvironmentVariableA("VC_I18N_DIR", langDirA);
 
+    // 过场中文字幕开关:关闭时 DLL 会跳过两个 VQA 钩子。
+    SetEnvironmentVariableA("VC_I18N_NOVQA", g_subtitles ? "0" : "1");
+
     STARTUPINFOW si = {}; si.cb = sizeof(si);
     PROCESS_INFORMATION pi = {};
     if (!CreateProcessW(nullptr, gameExe, nullptr, nullptr, FALSE,
@@ -498,6 +515,8 @@ static void RefreshUI(HWND hwnd) {
     SetWindowTextW(Child(hwnd, ID_INFO2), t.infoAdapt);
     SetWindowTextW(Child(hwnd, ID_LABEL_LANG), t.labelLang);
     SetWindowTextW(Child(hwnd, ID_LABEL_GAME), t.labelGameLang);
+    SetWindowTextW(Child(hwnd, ID_CHK_SUB), t.chkSubtitles);
+    SendMessageW(Child(hwnd, ID_CHK_SUB), BM_SETCHECK, g_subtitles ? BST_CHECKED : BST_UNCHECKED, 0);
     SetWindowTextW(Child(hwnd, ID_BIG), t.big);
     SetWindowTextW(Child(hwnd, ID_EN), t.en);
     SetWindowTextW(Child(hwnd, ID_HELP), t.help);
@@ -604,13 +623,25 @@ static void DoAction(HWND hwnd, int id) {
         DoBrowse(hwnd);
         break;
     case ID_HELP: {
+        // The bundled guide is named 使用说明.txt; an older build looked for
+        // VC汉化说明.txt and silently failed. Prefer the game folder, then the
+        // launcher folder, and fall back to the original ReadMe if neither has it.
         wchar_t path[MAX_PATH];
-        swprintf_s(path, MAX_PATH, L"%s\\VC汉化说明.txt", g_gameDir);
-        if (GetFileAttributesW(path) == INVALID_FILE_ATTRIBUTES) {
-            LauncherDir(path);
-            wcscat_s(path, MAX_PATH, L"VC汉化说明.txt");
+        const wchar_t* names[] = { L"使用说明.txt", L"ReadMe.TXT" };
+        bool found = false;
+        for (const wchar_t* name : names) {
+            swprintf_s(path, MAX_PATH, L"%s\\%s", g_gameDir, name);
+            if (GetFileAttributesW(path) != INVALID_FILE_ATTRIBUTES) { found = true; break; }
+            LauncherDir(path);   // ends with a trailing backslash
+            wcscat_s(path, MAX_PATH, name);
+            if (GetFileAttributesW(path) != INVALID_FILE_ATTRIBUTES) { found = true; break; }
         }
-        ShellExecuteW(nullptr, L"open", path, nullptr, nullptr, SW_SHOWNORMAL);
+        if (found) {
+            ShellExecuteW(nullptr, L"open", path, nullptr, nullptr, SW_SHOWNORMAL);
+        } else {
+            MessageBoxW(nullptr, L"找不到使用说明文件（使用说明.txt）。",
+                        T().errTitle, MB_OK | MB_ICONINFORMATION);
+        }
         break;
     }
     case ID_OPEN:
@@ -636,50 +667,87 @@ static HWND AddButton(HWND parent, int id, const wchar_t* text, int x, int y, in
 static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     switch (msg) {
     case WM_CREATE: {
-        g_fontTitle = MakeFont(22, FW_BOLD, L"Microsoft YaHei UI");
+        g_fontTitle = MakeFont(24, FW_BOLD, L"Microsoft YaHei UI");
         g_fontSub   = MakeFont(11, FW_NORMAL, L"Microsoft YaHei UI");
-        g_fontBody  = MakeFont(11, FW_NORMAL, L"Microsoft YaHei UI");
+        g_fontBody  = MakeFont(12, FW_NORMAL, L"Microsoft YaHei UI");
         g_fontBtn   = MakeFont(13, FW_BOLD, L"Microsoft YaHei UI");
-        g_fontSmall = MakeFont(10, FW_NORMAL, L"Microsoft YaHei UI");
+        g_fontSmall = MakeFont(11, FW_NORMAL, L"Microsoft YaHei UI");
         g_redBrush  = CreateSolidBrush(RGB(150, 28, 28));
+        g_badgeBrush = CreateSolidBrush(RGB(232, 246, 236));
+        g_badgeErrBrush = CreateSolidBrush(RGB(252, 232, 232));
+        g_rulePen    = CreatePen(PS_SOLID, 1, RGB(224, 224, 224));
         CheckReady();
 
-        AddStatic(hwnd, ID_TITLE, L"", 0, 0, WIN_W - 16, 58, g_fontTitle, SS_CENTERIMAGE);
-        AddStatic(hwnd, ID_SUB, L"", 0, 58, WIN_W - 16, 26, g_fontSub, SS_CENTERIMAGE);
+        // Header (white text drawn on the red band painted in WM_PAINT).
+        AddStatic(hwnd, ID_TITLE, L"", 0, 0, WIN_W - 16, 60, g_fontTitle, SS_CENTERIMAGE);
+        AddStatic(hwnd, ID_SUB, L"", 0, 60, WIN_W - 16, 24, g_fontSub, SS_CENTERIMAGE);
 
-        AddStatic(hwnd, ID_STATUS, L"", 24, 100, 480, 24, g_fontBody);
-        AddStatic(hwnd, ID_LABEL_DIR, L"", 24, 136, 76, 22, g_fontBody, SS_CENTERIMAGE);
+        // Status badge (background painted in WM_CTLCOLORSTATIC via ID_STATUS).
+        AddStatic(hwnd, ID_STATUS, L"", 24, 104, WIN_W - 48, 30, g_fontBody, SS_CENTERIMAGE);
+
+        AddStatic(hwnd, ID_LABEL_DIR, L"", 24, 152, 76, 26, g_fontBody, SS_CENTERIMAGE);
         CreateWindowExW(WS_EX_CLIENTEDGE, L"EDIT", L"",
             WS_CHILD | WS_VISIBLE | ES_AUTOHSCROLL,
-            104, 135, 320, 24, hwnd, (HMENU)(INT_PTR)ID_EDIT_DIR, nullptr, nullptr);
+            104, 151, 340, 26, hwnd, (HMENU)(INT_PTR)ID_EDIT_DIR, nullptr, nullptr);
         SendMessageW(Child(hwnd, ID_EDIT_DIR), WM_SETFONT, (WPARAM)g_fontSmall, TRUE);
-        AddButton(hwnd, ID_BROWSE, L"", 432, 134, 84, 26, g_fontSmall);
+        AddButton(hwnd, ID_BROWSE, L"", 452, 150, 84, 28, g_fontSmall);
 
-        AddStatic(hwnd, ID_INFO1, L"", 24, 170, 480, 20, g_fontSmall);
-        AddStatic(hwnd, ID_INFO2, L"", 24, 192, 480, 20, g_fontSmall);
+        AddStatic(hwnd, ID_INFO1, L"", 24, 188, WIN_W - 48, 20, g_fontSmall);
+        AddStatic(hwnd, ID_INFO2, L"", 24, 210, WIN_W - 48, 20, g_fontSmall);
 
-        AddStatic(hwnd, ID_LABEL_LANG, L"", 24, 222, 76, 22, g_fontBody, SS_CENTERIMAGE);
+        // Rule 1 (painted in WM_PAINT).
+        AddStatic(hwnd, ID_RULE1, L"", 24, 238, WIN_W - 48, 2, g_fontSmall);
+
+        AddStatic(hwnd, ID_LABEL_LANG, L"", 24, 256, 76, 26, g_fontBody, SS_CENTERIMAGE);
         HWND combo = CreateWindowExW(0, L"COMBOBOX", L"",
             WS_CHILD | WS_VISIBLE | CBS_DROPDOWNLIST | WS_VSCROLL,
-            104, 221, 160, 120, hwnd, (HMENU)(INT_PTR)ID_COMBO_LANG, nullptr, nullptr);
+            104, 255, 200, 120, hwnd, (HMENU)(INT_PTR)ID_COMBO_LANG, nullptr, nullptr);
         SendMessageW(combo, WM_SETFONT, (WPARAM)g_fontBody, TRUE);
 
-        AddStatic(hwnd, ID_LABEL_GAME, L"", 24, 254, 76, 22, g_fontBody, SS_CENTERIMAGE);
+        AddStatic(hwnd, ID_LABEL_GAME, L"", 24, 294, 76, 26, g_fontBody, SS_CENTERIMAGE);
         HWND gcombo = CreateWindowExW(0, L"COMBOBOX", L"",
             WS_CHILD | WS_VISIBLE | CBS_DROPDOWNLIST | WS_VSCROLL,
-            104, 253, 240, 120, hwnd, (HMENU)(INT_PTR)ID_COMBO_GAME, nullptr, nullptr);
+            104, 293, 280, 120, hwnd, (HMENU)(INT_PTR)ID_COMBO_GAME, nullptr, nullptr);
         SendMessageW(gcombo, WM_SETFONT, (WPARAM)g_fontBody, TRUE);
 
-        AddButton(hwnd, ID_BIG, L"", 24, 294, WIN_W - 48, 54, g_fontBtn);
-        int third = (WIN_W - 48 - 16) / 3;
-        AddButton(hwnd, ID_EN,   L"", 24, 360, third, 40, g_fontBody);
-        AddButton(hwnd, ID_HELP, L"", 24 + third + 8, 360, third, 40, g_fontBody);
-        AddButton(hwnd, ID_OPEN, L"", 24 + third * 2 + 16, 360, third, 40, g_fontBody);
+        HWND chk = CreateWindowExW(0, L"BUTTON", L"",
+            WS_CHILD | WS_VISIBLE | BS_AUTOCHECKBOX | BS_LEFT | BS_VCENTER,
+            104, 331, 340, 26, hwnd, (HMENU)(INT_PTR)ID_CHK_SUB, nullptr, nullptr);
+        SendMessageW(chk, WM_SETFONT, (WPARAM)g_fontBody, TRUE);
+        SendMessageW(chk, BM_SETCHECK, g_subtitles ? BST_CHECKED : BST_UNCHECKED, 0);
 
-        AddStatic(hwnd, ID_FOOT, L"", 0, 414, WIN_W - 16, 20, g_fontSmall, SS_CENTERIMAGE);
+        // Rule 2.
+        AddStatic(hwnd, ID_RULE2, L"", 24, 368, WIN_W - 48, 2, g_fontSmall);
+
+        AddButton(hwnd, ID_BIG, L"", 24, 384, WIN_W - 48, 58, g_fontBtn);
+        int third = (WIN_W - 48 - 16) / 3;
+        AddButton(hwnd, ID_EN,   L"", 24, 454, third, 42, g_fontBody);
+        AddButton(hwnd, ID_HELP, L"", 24 + third + 8, 454, third, 42, g_fontBody);
+        AddButton(hwnd, ID_OPEN, L"", 24 + third * 2 + 16, 454, third, 42, g_fontBody);
+
+        AddStatic(hwnd, ID_FOOT, L"", 0, 508, WIN_W - 16, 26, g_fontSmall, SS_CENTERIMAGE);
         ScanLangPacks();
         CheckReady();
         RefreshUI(hwnd);
+        return 0;
+    }
+    case WM_PAINT: {
+        PAINTSTRUCT ps;
+        HDC hdc = BeginPaint(hwnd, &ps);
+        RECT rc;
+        GetClientRect(hwnd, &rc);
+        // Red header band.
+        HBRUSH old = (HBRUSH)SelectObject(hdc, g_redBrush);
+        Rectangle(hdc, 0, 0, rc.right, 84);
+        SelectObject(hdc, old);
+        // Divider rules.
+        HPEN oldPen = (HPEN)SelectObject(hdc, g_rulePen);
+        for (int y : {239, 369}) {
+            MoveToEx(hdc, 24, y, nullptr);
+            LineTo(hdc, rc.right - 24, y);
+        }
+        SelectObject(hdc, oldPen);
+        EndPaint(hwnd, &ps);
         return 0;
     }
     case WM_CTLCOLORSTATIC: {
@@ -691,10 +759,16 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             SetTextColor(hdc, id == ID_TITLE ? RGB(255, 255, 255) : RGB(255, 224, 168));
             return (LRESULT)g_redBrush;
         }
+        if (id == ID_STATUS) {
+            SetBkMode(hdc, OPAQUE);
+            SetBkColor(hdc, g_ready ? RGB(232, 246, 236) : RGB(252, 232, 232));
+            SetTextColor(hdc, g_ready ? RGB(24, 120, 52) : RGB(178, 36, 36));
+            return (LRESULT)(g_ready ? g_badgeBrush : g_badgeErrBrush);
+        }
         SetBkMode(hdc, TRANSPARENT);
-        if (id == ID_STATUS) SetTextColor(hdc, g_ready ? RGB(30, 140, 60) : RGB(190, 40, 40));
-        else if (id == ID_FOOT) SetTextColor(hdc, RGB(130, 130, 130));
-        else SetTextColor(hdc, RGB(70, 70, 70));
+        if (id == ID_FOOT) SetTextColor(hdc, RGB(140, 140, 140));
+        else if (id == ID_INFO1 || id == ID_INFO2) SetTextColor(hdc, RGB(110, 110, 110));
+        else SetTextColor(hdc, RGB(50, 50, 50));
         return (LRESULT)GetStockObject(WHITE_BRUSH);
     }
     case WM_COMMAND: {
@@ -722,12 +796,18 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             }
             return 0;
         }
+        if (id == ID_CHK_SUB && code == BN_CLICKED) {
+            g_subtitles = SendMessageW((HWND)lp, BM_GETCHECK, 0, 0) == BST_CHECKED;
+            SaveConfig();
+            return 0;
+        }
         DoAction(hwnd, id);
         return 0;
     }
     case WM_DESTROY:
         DeleteObject(g_fontTitle); DeleteObject(g_fontSub); DeleteObject(g_fontBody);
         DeleteObject(g_fontBtn); DeleteObject(g_fontSmall); DeleteObject(g_redBrush);
+        DeleteObject(g_badgeBrush); DeleteObject(g_badgeErrBrush); DeleteObject(g_rulePen);
         PostQuitMessage(0);
         return 0;
     }
