@@ -7,6 +7,8 @@ build_inject/
 *.map
 *.exe
 *.dll
+# 启动器图标由 ra_launcher/make_icon.py 生成
+*.ico
 
 # 调试截图与临时图片
 *.png

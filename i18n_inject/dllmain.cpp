@@ -37,6 +37,10 @@ typedef bool (*ForceCDFn)(int cd);
 typedef int  (*VQAOpenFn)(void* handle, const char* name, void* config);
 typedef int  (*VQAPlayFn)(void* handle, int mode);
 typedef int  (*VQCallBackFn)(unsigned char* framebuffer, int frame);
+typedef void (*ScorePrintCtorFn)(void* self, int textId, int x, int y,
+                                 const void* palette, int bg);
+typedef void (*ScorePrintUpdateFn)(void* self);
+typedef const char* (*ExtractStringFn)(void* table, int index);
 
 static GameSymbols g_sym;
 static uint64_t    g_moduleBase = 0;
@@ -48,6 +52,9 @@ static hook::Hook  g_hookProgEnd;
 static hook::Hook  g_hookForceCD;
 static hook::Hook  g_hookVQAOpen;
 static hook::Hook  g_hookVQAPlay;
+static hook::Hook  g_hookScorePrintCtor;
+static hook::Hook  g_hookScorePrintUpdate;
+static hook::Hook  g_hookExtractString;
 static BufferPrintFn g_origBufferPrint = nullptr;
 static StringPixelWidthFn g_origStringWidth = nullptr;
 static CharPixelWidthFn g_origCharWidth = nullptr;
@@ -56,6 +63,9 @@ static ProgEndFn g_origProgEnd = nullptr;
 static ForceCDFn g_origForceCD = nullptr;
 static VQAOpenFn g_origVQAOpen = nullptr;
 static VQAPlayFn g_origVQAPlay = nullptr;
+static ScorePrintCtorFn g_origScorePrintCtor = nullptr;
+static ScorePrintUpdateFn g_origScorePrintUpdate = nullptr;
+static ExtractStringFn g_origExtractString = nullptr;
 // Runtime-discovered DrawerCallback from VQAConfig field 0 (compiler-agnostic).
 static VQCallBackFn g_origVQCallBackFromConfig = nullptr;
 // Maps VQAHandle* -> the VQA name it was opened with (choose-side intro plays
@@ -144,28 +154,57 @@ static const unsigned char kScoreRedPal[16] =
 static const unsigned char kScoreBluePal[16] =
     {0xC0,0xC1,0xC1,0xC3,0xC2,0xC5,0xC3,0xC7,0xC4,0xC9,0xCA,0xCB,0xCC,0xCD,0xC0,0xCF};
 
-struct ScoreLabel {
-    int  y;              // typewriter baseline Y (probe: centre row)
-    int  x;              // first glyph X (probe: centre row)
-    const char* en;      // English label, for range + character validation
-    const char* key;     // [STRINGS] lookup key
-    uint8_t ink;         // live ColorXlat[0][15] identifying the faction pass
-    const unsigned char* ramp; // fixed same-hue 16-slot ramp for this faction
+// Score labels are resolved by their UPSTREAM TEXT ID, not by row, first
+// letter or colour. score.cpp builds every label with
+//   new ScorePrintClass(TXT_XXX, x, y, palette)
+// where TXT_XXX is a compile-time constant (conquer.h):
+//   TXT_SOVIET=474, TXT_ALLIES=473, TXT_SCORE_ENDCRED=281, ...
+// The player's house only swaps WHICH (id,x,y) triple is printed at a given
+// row, so the text ID is the single stable semantic anchor. We hook the
+// ScorePrintClass(int,...) constructor to capture (object -> text ID) and its
+// Update() to know which object is currently printing. Coordinates come from
+// the live object fields (already scaled by RESFACTOR), so screen resolution
+// and build layout cannot invalidate them.
+struct ScoreTextIdInfo {
+    int  id;
+    const char* key;
+    const unsigned char* ramp;
 };
-static const ScoreLabel kScoreLabels[] = {
-    { 18, 408, "TIME:",           "Time:",          0x7F, kScoreGreenPal },
-    { 52, 328, "LEADERSHIP:",     "LEADERSHIP:",    0x7F, kScoreGreenPal },
-    { 76, 328, "ECONOMY:",        "ECONOMY:",       0x7F, kScoreGreenPal },
-    {100, 328, "TOTAL SCORE:",    "TOTAL SCORE:",   0x7F, kScoreGreenPal },
-    {124, 364, "ENDING CREDITS:", "ENDING CREDITS:",0x7F, kScoreGreenPal },
-    {156, 288, "CASUALTIES:",     "CASUALTIES:",    0x7F, kScoreGreenPal },
-    {180, 270, "Soviet",          "Soviet",         0xDF, kScoreRedPal   },
-    {204, 270, "Allies",          "Allies",         0xCF, kScoreBluePal  },
-    {220,  56, "TOP SCORES",      "TOP SCORES",     0x7F, kScoreGreenPal },
-    {252, 288, "BUILDINGS LOST",  "BUILDINGS LOST", 0x7F, kScoreGreenPal },
-    {276, 270, "Soviet",          "Soviet",         0xDF, kScoreRedPal   },
-    {300, 270, "Allies",          "Allies",         0xCF, kScoreBluePal  },
+static const ScoreTextIdInfo kScoreTextIds[] = {
+    {271, "Time:",           kScoreGreenPal }, // TXT_SCORE_TIME
+    {272, "LEADERSHIP:",     kScoreGreenPal }, // TXT_SCORE_LEAD
+    {273, "ECONOMY:",        kScoreGreenPal }, // TXT_SCORE_EFFI
+    {274, "TOTAL SCORE:",    kScoreGreenPal }, // TXT_SCORE_TOTA
+    {275, "CASUALTIES:",     kScoreGreenPal }, // TXT_SCORE_CASU
+    {277, "BUILDINGS LOST",  kScoreGreenPal }, // TXT_SCORE_BUIL
+    {280, "TOP SCORES",      kScoreGreenPal }, // TXT_SCORE_TOP
+    {281, "ENDING CREDITS:", kScoreGreenPal }, // TXT_SCORE_ENDCRED
+    {473, "Allies",          kScoreBluePal  }, // TXT_ALLIES
+    {474, "Soviet",          kScoreRedPal   }, // TXT_SOVIET
 };
+// text ID captured at construction, keyed by the ScorePrintClass object.
+// This only fires for the rare non-inlined constructor; see g_stringPtrTextId.
+static std::unordered_map<void*, int> g_scoreObjTextId;
+// The int-ID constructor is INLINED in this build, so the reliable anchor is
+// upstream Text_String(id) -> Extract_String(SystemStrings, id). We record the
+// returned string pointer -> upstream ID and look it up via the object's own
+// DataPtr (+0x20). No character/colour/coordinate guessing is involved.
+static std::unordered_map<const char*, int> g_stringPtrTextId;
+// Set by the Update() hook for the duration of one Update call: the object
+// whose bytes are currently reaching Buffer_Print.
+static void* g_currentScoreObj = nullptr;
+
+// Save/load list rows are built at runtime by loaddlg.cpp::Fill_List:
+//   sprintf(fdata->Descr, "(%s) ", Text_String(TXT_SOVIET=474 / TXT_ALLIES=473));
+//   strcpy(fdata->Descr, Text_String(TXT_OLD_GAME=342))   // "(old)"
+// then the saved scenario description is strncat()'d. The bracketed prefix is
+// assembled from upstream text IDs, so it is never a whole-string table key.
+// We capture the exact bytes Extract_String returns for those three IDs and
+// translate only the leading prefix; the trailing description is left intact.
+// No letter, colour, coordinate or screen-layout guessing is involved.
+static std::string g_upTokenAllies;   // Text_String(TXT_ALLIES)  = "Allies"
+static std::string g_upTokenSoviet;   // Text_String(TXT_SOVIET)  = "Soviet"
+static std::string g_upTokenOld;      // Text_String(TXT_OLD_GAME)= "(old)"
 
 // Reflection of GraphicViewPortClass (x64, common/graphicsviewport.h):
 //   +0 intptr_t Offset; +8 Width; +12 Height; +16 XAdd; +20 XPos; +24 YPos; +28 Pitch
@@ -608,10 +647,66 @@ static int DrawCjkString(void* thisptr, const char* text, int x, int y, int fg, 
     return 0;
 }
 
+// ---- ScorePrintClass semantic hooks ------------------------------------
+// score.cpp builds each score label with
+//   new ScorePrintClass(TXT_ID, x, y, palette[, bg])
+// Capturing TXT_ID at construction gives a stable semantic identity that
+// survives house swaps (which change the row/faction, not the ID). Update()
+// sets the "current object" so Buffer_Print strokes can be attributed to it.
+static void Hooked_ScorePrintCtor(void* self, int textId, int x, int y,
+                                  const void* palette, int bg)
+{
+    // The int-ID overload is the only one we track. DataPtr (obj+0x20) holds
+    // Text_String(textId); recording the ID here is the authoritative signal.
+    g_scoreObjTextId[self] = textId;
+    if (g_origScorePrintCtor)
+        hook::CallOriginal(g_hookScorePrintCtor, g_origScorePrintCtor,
+                           self, textId, x, y, palette, bg);
+}
+
+static void Hooked_ScorePrintUpdate(void* self)
+{
+    void* prev = g_currentScoreObj;
+    g_currentScoreObj = self;
+    if (g_origScorePrintUpdate)
+        hook::CallOriginal(g_hookScorePrintUpdate, g_origScorePrintUpdate, self);
+    g_currentScoreObj = prev;
+}
+
+static bool IsTrackedScoreTextId(int id)
+{
+    for (const ScoreTextIdInfo& s : kScoreTextIds)
+        if (s.id == id) return true;
+    return false;
+}
+
+// inline.h::Text_String(id) calls Extract_String(SystemStrings, id). The int-ID
+// ScorePrintClass constructor is inlined at every call site in this build, so
+// this hook is where the upstream text ID is actually observable. Recording the
+// returned pointer (not the string bytes) keeps the later lookup purely
+// semantic: DataPtr in the live object is the exact pointer returned here.
+static const char* Hooked_ExtractString(void* table, int index)
+{
+    const char* result = hook::CallOriginal(g_hookExtractString, g_origExtractString,
+                                            table, index);
+    if (result && IsTrackedScoreTextId(index))
+        g_stringPtrTextId[result] = index;
+    // Capture the upstream (possibly dipthong-compressed) bytes for the
+    // save/load row prefixes keyed by their text IDs. loaddlg.cpp::Fill_List
+    // sprintf()s these exact bytes into the row, so a byte-prefix match in
+    // Buffer_Print is exact and never a guess from letters or colours.
+    if (result) {
+        if (index == 473)      g_upTokenAllies = result;
+        else if (index == 474) g_upTokenSoviet = result;
+        else if (index == 342) g_upTokenOld = result;
+    }
+    return result;
+}
+
 // Replace one byte belonging to a fixed score-screen label with the whole
 // translated line, and return true when the call was consumed.
 //
-// Colour comes from the LIVE ColorXlat ramp on the faction-colour pass only.
+// Colour comes from a FIXED 16-slot ramp selected by the upstream text ID.
 // font.cpp:610 writes ColorXlat[0][glyph_intensity], so each Latin stroke is a
 // dark-to-bright vertical gradient in the faction colour. The CJK engine maps
 // every stroke pixel's row onto the FIXED 16-slot ramp declared above (a copy
@@ -628,33 +723,110 @@ static bool TryScoreLabel(void* thisptr, const char* string, int x, int y, int f
     const unsigned char c = static_cast<unsigned char>(string[0]);
     if (c < 0x20 || c > 0x7e) return false;
 
-    for (const ScoreLabel& L : kScoreLabels) {
-        // Three rows per glyph (y-1 outline, y body, y+1 outline) plus an
-        // occasional x+1 shadow pass (probe).
-        if (y < L.y - 1 || y > L.y + 1) continue;
-        const int rel = x - L.x;
-        if (rel < 0 || rel > 240) continue;
-        const int idx = rel / 12;      // 12-pixel glyph advance (probe)
-        const int rem = rel % 12;
-        if (rem > 1) continue;         // only the body column or its +1 shadow
-        const size_t len = std::strlen(L.en);
-        if (idx < 0 || static_cast<size_t>(idx) >= len) continue;
-        const char expected = L.en[idx];
-        if ((c | 0x20) != (static_cast<unsigned char>(expected) | 0x20)) continue;
+    // Only a ScorePrintClass mid-Update prints score labels. Every other
+    // Buffer_Print (briefing, UI, etc.) has no current object and passes through.
+    void* obj = g_currentScoreObj;
+    if (!obj) return false;
 
-        const char* zh = vc_i18n::TranslateNs(vc_i18n::NS_NONE, -1, L.key);
-        if (!zh || !*zh) return false; // no translation: let the byte through
+    // Live object fields (score.h + verified ctor/update disassembly):
+    //   +0x08 XPos (already * RESFACTOR), +0x0c YPos,
+    //   +0x20 DataPtr -> Text_String(textId) (the full English label).
+    const char* objBytes = static_cast<const char*>(obj);
+    const int baseX = *reinterpret_cast<const int*>(objBytes + 0x08);
+    const int baseY = *reinterpret_cast<const int*>(objBytes + 0x0c);
+    const char* const* dataPtr = reinterpret_cast<const char* const*>(objBytes + 0x20);
+    const char* full = *dataPtr;
+    if (!full) return false;
 
-        // Paint the CJK line on EVERY pass with the SAME fixed faction ramp.
-        // The typewriter prints each glyph 6 times with different ColorXlat
-        // rows (white highlight, shadow, faction, faction-variant). If the CJK
-        // text followed the live ColorXlat, those passes would splice white /
-        // black / blue / red strokes into one glyph (the "half blue, half
-        // orange" artefact). Drawing the identical fixed gradient on every
-        // pass makes the result independent of which pass is active, so the
-        // label is stable, never flashes white, and matches the English hue.
-        DrawCjkString(thisptr, zh, L.x, L.y, fg, bg, -1, true, L.ramp);
-        return true;                   // swallow the original English stroke
+    // Primary anchor: the pointer returned by upstream Extract_String(id).
+    // The out-of-line constructor hook is kept only as a harmless secondary
+    // path; in this build the constructor is inlined and never calls it.
+    int textId = -1;
+    auto ctorIt = g_scoreObjTextId.find(obj);
+    if (ctorIt != g_scoreObjTextId.end()) {
+        textId = ctorIt->second;
+    } else {
+        auto ptrIt = g_stringPtrTextId.find(full);
+        if (ptrIt == g_stringPtrTextId.end()) return false;
+        textId = ptrIt->second;
+    }
+
+    const ScoreTextIdInfo* info = nullptr;
+    for (const ScoreTextIdInfo& s : kScoreTextIds) {
+        if (s.id == textId) { info = &s; break; }
+    }
+    if (!info) return false;           // text ID we intentionally do not touch
+
+    // Upstream score.cpp::Update() issues every Print() for THIS object while
+    // g_currentScoreObj is set: the previous glyph DataPtr[Stage-1] and the
+    // current glyph DataPtr[Stage], at pos = XPos + Stage*(6*RESFACTOR).
+    // Those are the only Buffer_Print calls in the window, so the object
+    // pointer alone is an exact semantic anchor. No letter, colour, glyph
+    // advance (12 px = 6*RESFACTOR) or fixed coordinate is consulted, hence
+    // the match is independent of resolution and of which faction owns the row.
+    // The whole line is repainted at the object's live origin on every stroke
+    // pass and each original English byte is swallowed.
+    (void)y; (void)x;
+
+    const char* zh = vc_i18n::TranslateNs(vc_i18n::NS_NONE, -1, info->key);
+    if (!zh || !*zh) return false;     // no translation: let the byte through
+
+    // Fixed same-hue ramp on every pass keeps the glyph independent of the
+    // transient ColorXlat (white highlight / shadow / variant). The ramp is
+    // chosen by the TEXT ID (faction), never by the rendered colour.
+    DrawCjkString(thisptr, zh, baseX, baseY, fg, bg, -1, true, info->ramp);
+    return true;                       // swallow the original English stroke
+}
+
+// Translate one save/load list row built at runtime by loaddlg.cpp::Fill_List:
+//   "(Allies) " + description / "(Soviet) " + description / "(old)" + description
+// The bracketed token is sprintf()'d from Text_String(TXT_ALLIES/SOVIET/OLD_GAME),
+// captured verbatim (dipthong bytes intact) by Hooked_ExtractString, so the
+// prefix match is byte-exact against what the game itself assembled -- no
+// letter, colour, coordinate or screen-layout guessing. The trailing saved
+// description is kept; only the upstream-ID token is replaced by its table
+// translation. Returns true when the row was consumed.
+static bool TrySaveEntry(void* thisptr, const char* string, int x, int y, int fg, int bg)
+{
+    if (!vc_i18n::Active() || !string || !*string || string[0] != '(') return false;
+
+    struct RowPrefix { const std::string* up; int id; bool parens; };
+    static const RowPrefix rows[] = {
+        { &g_upTokenAllies, 473, true  },  // "(" + "Allies" + ") "
+        { &g_upTokenSoviet, 474, true  },  // "(" + "Soviet" + ") "
+        { &g_upTokenOld,    342, false },  // TXT_OLD_GAME already == "(old)"
+    };
+    for (const RowPrefix& r : rows) {
+        if (r.up->empty()) continue;
+        std::string prefix;
+        if (r.parens) { prefix = "("; prefix += *r.up; prefix += ") "; }
+        else          { prefix = *r.up; }
+        if (strncmp(string, prefix.c_str(), prefix.size()) != 0) continue;
+
+        // Translate strictly by upstream text ID (NS_RA), never by the letters
+        // on screen. The ID→译文 rows exist in strings.tsv for all three.
+        const char* zh = vc_i18n::Translate(r.id, nullptr);
+        if (!zh || !*zh) return false;     // no translation: pass original through
+
+        // Upstream loaddlg builds the row as "(" + Text_String(id) + ") " +
+        // descr, i.e. the parentheses come from the C format string, NOT from
+        // Text_String. Translate(473/474) is "盟军"/"苏联" without brackets
+        // (the score screen needs the bare label), so restore the bracket pair
+        // here. Translate(342) is "（旧）" which already carries its own.
+        std::string line;
+        if (r.parens) {
+            line = "("; line += zh; line += ") ";
+        } else {
+            line = zh;
+        }
+        // The remaining saved description is a raw game string that may carry
+        // dipthong bytes (>=0x80). Expand it before concatenating so the line
+        // handed to the CJK blitter is valid UTF-8.
+        const char* rest = string + prefix.size();
+        if (*rest) line += vc_i18n::ExpandDipthong(rest);
+
+        DrawCjkString(thisptr, line.c_str(), x, y, fg, bg);
+        return true;
     }
     return false;
 }
@@ -733,6 +905,11 @@ static int Hooked_BufferPrint(void* thisptr, const char* string, int x, int y, i
     if (!vc_i18n::Active())
         return hook::CallOriginal(g_hookBufferPrint, g_origBufferPrint,
                                   thisptr, string, x, y, fg, bg);
+
+    // Save/load rows are runtime sprintf concatenations; the plain whole-string
+    // lookup below cannot match them. Handle the known upstream-ID prefixes first.
+    if (TrySaveEntry(thisptr, string, x, y, fg, bg))
+        return 0;
 
     const char* translated = vc_i18n::TranslateNs(vc_i18n::NS_NONE, -1, string);
 
@@ -1401,6 +1578,68 @@ extern "C" __declspec(dllexport) int VC_Inject_Init()
     }
     g_origBufferPrint = reinterpret_cast<BufferPrintFn>(g_sym.BufferPrint);
     g_origStringWidth = reinterpret_cast<StringPixelWidthFn>(g_sym.StringPixelWidth);
+
+    // Score-screen labels by upstream text ID. The int-ID constructor is
+    // inlined, so Extract_String is the primary ID anchor and Update() is what
+    // marks the current ScorePrintClass object. Without either one the score
+    // screen stays English rather than guessing from letters/colours/coords.
+    bool extractOk = false;
+    {
+        // Extract_String prolog: test rcx,rcx; je; test edx,edx; js;
+        // cmp edx,0x11d6. First boundary after the 14-byte jump is 15 bytes.
+        static const unsigned char kExtractSig[] = {
+            0x48, 0x85, 0xc9, 0x74, 0x2b, 0x85, 0xd2, 0x78
+        };
+        if (g_sym.ExtractString
+            && !memcmp(reinterpret_cast<const void*>(g_sym.ExtractString),
+                       kExtractSig, sizeof(kExtractSig))
+            && hook::Install(g_hookExtractString,
+                             reinterpret_cast<void*>(g_sym.ExtractString),
+                             reinterpret_cast<void*>(Hooked_ExtractString), 15)) {
+            g_origExtractString = reinterpret_cast<ExtractStringFn>(g_sym.ExtractString);
+            extractOk = true;
+            Log("ExtractString hook installed at %llx",
+                (unsigned long long)g_sym.ExtractString);
+        } else {
+            Log("ExtractString hook unavailable/signature mismatch - score labels stay English");
+        }
+    }
+
+    bool updateOk = false;
+    static const unsigned char kUpdSig[] = {
+        0x41, 0x54, 0x56, 0x53, 0x48, 0x83, 0xec, 0x60
+    };
+    if (g_sym.ScorePrintUpdate
+        && !memcmp(reinterpret_cast<const void*>(g_sym.ScorePrintUpdate),
+                   kUpdSig, sizeof(kUpdSig))
+        && hook::Install(g_hookScorePrintUpdate,
+                         reinterpret_cast<void*>(g_sym.ScorePrintUpdate),
+                         reinterpret_cast<void*>(Hooked_ScorePrintUpdate), 14)) {
+        g_origScorePrintUpdate = reinterpret_cast<ScorePrintUpdateFn>(g_sym.ScorePrintUpdate);
+        updateOk = true;
+        Log("ScorePrint Update hook installed at %llx",
+            (unsigned long long)g_sym.ScorePrintUpdate);
+    } else {
+        Log("ScorePrint Update hook unavailable/signature mismatch - score labels stay English");
+    }
+
+    // Secondary only: this out-of-line constructor has no call sites in the
+    // shipped build, but keeping the hook is harmless for other builds.
+    static const unsigned char kCtorSig[] = {
+        0x55, 0x57, 0x56, 0x53, 0x48, 0x83, 0xec, 0x38
+    };
+    if (g_sym.ScorePrintCtor
+        && !memcmp(reinterpret_cast<const void*>(g_sym.ScorePrintCtor),
+                   kCtorSig, sizeof(kCtorSig))
+        && hook::Install(g_hookScorePrintCtor,
+                         reinterpret_cast<void*>(g_sym.ScorePrintCtor),
+                         reinterpret_cast<void*>(Hooked_ScorePrintCtor), 14)) {
+        g_origScorePrintCtor = reinterpret_cast<ScorePrintCtorFn>(g_sym.ScorePrintCtor);
+        Log("ScorePrint ctor hook installed at %llx (secondary)",
+            (unsigned long long)g_sym.ScorePrintCtor);
+    }
+    if (!extractOk || !updateOk)
+        Log("Score label semantic path disabled - score labels stay English");
 
     // Briefing support: translate the whole message before the byte-wise
     // typewriter, and advance one CJK glyph per completed UTF-8 sequence.

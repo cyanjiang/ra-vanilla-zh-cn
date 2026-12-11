@@ -19,6 +19,15 @@ struct GameSymbols {
     uint64_t VisiblePage;       // GraphicViewPortClass global, 0 if unknown
     uint64_t HiddenPage;        // GraphicViewPortClass global, 0 if unknown
     uint64_t GamePalette;       // PaletteClass (256 RGBClass entries), 0 if unknown
+    // redalert/score.cpp::ScorePrintClass. When present, the DLL hooks the
+    // int-text-ID constructor and Update() to translate score labels by their
+    // upstream text ID (no coordinate/character guessing). 0 when unknown.
+    uint64_t ScorePrintCtor;    // ScorePrintClass(int string,int x,int y,const void* pal,int bg)
+    uint64_t ScorePrintUpdate;  // ScorePrintClass::Update()
+    // redalert/inline.h::Text_String -> Extract_String(SystemStrings, id).
+    // Hooked because the int-ID ScorePrintClass constructor is inlined at its
+    // call sites; this is where the upstream text ID is still observable.
+    uint64_t ExtractString;     // Extract_String(void* table,int id) -> const char*
     // Optional FMV subtitle hooks (cutscene captions). All are 0 when a build
     // does not expose them; the subtitle feature then stays disabled.
     uint64_t VQAOpen;           // common/vqatask.cpp::VQA_Open(handle, name, config), 0 if unknown

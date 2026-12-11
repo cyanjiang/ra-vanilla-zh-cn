@@ -597,6 +597,11 @@ bool TryInitFrom(const std::string& dir, std::string& used_dir)
 
 } // namespace
 
+std::string ExpandDipthong(const char* s)
+{
+    return Undipthong(s);
+}
+
 bool Init(const std::string& font_path, const std::string& /*json_path*/, const std::string& table_path)
 {
     g_active = false;

@@ -107,6 +107,11 @@ void Shutdown();
 
 std::u32string ToU32(const char* utf8);
 std::string ToU8(const std::u32string& u32);
+// Expand Westwood's 8-bit dipthong compression to plain ASCII. Callers that
+// concatenate raw game bytes with UTF-8 translations must expand first, so the
+// result stays valid UTF-8. Pure ASCII input is returned unchanged. This is a
+// thin exported wrapper around the file-local Undipthong helper.
+std::string ExpandDipthong(const char* s);
 // Decodes the codepoint starting at `p` and advances `p` past it. Invalid
 // bytes are returned as-is so text never desynchronises.
 uint32_t NextCodepoint(const char*& p);

@@ -55,6 +55,7 @@ static bool LoadProfileFile(uint32_t ts, uint32_t img, uint64_t moduleBase,
     char line[256];
     uint64_t xlat = 0, fh = 0, bp = 0, sw = 0, cw = 0, cd = 0, pe = 0, bg = 0;
     uint64_t vqaOpen = 0, vqaPlay = 0;
+    uint64_t scoreCtor = 0, scoreUpdate = 0, extractString = 0;
     int bpPatch = 19, swPatch = 19, cwPatch = 0, bgPatch = 0;
     int vqaOpenPatch = 0, vqaPlayPatch = 0;
     bool haveSwRip = false;
@@ -92,6 +93,9 @@ static bool LoadProfileFile(uint32_t ts, uint32_t img, uint64_t moduleBase,
         else if (!strcmp(p, "VQAOpenPatch")){ vqaOpenPatch = (int)v; }
         else if (!strcmp(p, "VQAPlay"))     { vqaPlay = v; }
         else if (!strcmp(p, "VQAPlayPatch")){ vqaPlayPatch = (int)v; }
+        else if (!strcmp(p, "ScorePrintCtor"))   { scoreCtor = v; }
+        else if (!strcmp(p, "ScorePrintUpdate")) { scoreUpdate = v; }
+        else if (!strcmp(p, "ExtractString"))    { extractString = v; }
     }
     fclose(f);
 
@@ -116,6 +120,9 @@ static bool LoadProfileFile(uint32_t ts, uint32_t img, uint64_t moduleBase,
     out.VQAPlay = vqaPlay ? moduleBase + vqaPlay : 0;
     out.vqaOpenPatchSize = vqaOpenPatch;
     out.vqaPlayPatchSize = vqaPlayPatch;
+    out.ScorePrintCtor = scoreCtor ? moduleBase + scoreCtor : 0;
+    out.ScorePrintUpdate = scoreUpdate ? moduleBase + scoreUpdate : 0;
+    out.ExtractString = extractString ? moduleBase + extractString : 0;
     out.profile = 8; // external profile file
     out.valid = true;
     return true;
@@ -372,10 +379,36 @@ static void OverlaySymbols(GameSymbols& dst, const GameSymbols& src)
     if (src.GamePalette)      dst.GamePalette = src.GamePalette;
     if (src.VQAOpen)          dst.VQAOpen = src.VQAOpen;
     if (src.VQAPlay)          dst.VQAPlay = src.VQAPlay;
+    if (src.ScorePrintCtor)   dst.ScorePrintCtor = src.ScorePrintCtor;
+    if (src.ScorePrintUpdate) dst.ScorePrintUpdate = src.ScorePrintUpdate;
+    if (src.ExtractString)    dst.ExtractString = src.ExtractString;
     if (src.vqaOpenPatchSize) dst.vqaOpenPatchSize = src.vqaOpenPatchSize;
     if (src.vqaPlayPatchSize) dst.vqaPlayPatchSize = src.vqaPlayPatchSize;
     if (src.cwPatchSize)      dst.cwPatchSize = src.cwPatchSize;
     if (src.bgPatchSize)      dst.bgPatchSize = src.bgPatchSize;
+}
+
+// The launcher regenerates vc_hooks_*.txt on every start and its scanner does
+// not emit ScorePrint/Extract RVAs. For the known Red Alert build we ship with
+// (stripped PE, Buffer_Print @ 0x181f40), fill in the verified code addresses
+// when the profile omits them. The int-ID ScorePrintClass constructor is
+// INLINED at its call sites, so Extract_String(SystemStrings, id) at 0x180670
+// is the reliable place to observe the upstream text ID. All addresses were
+// verified byte-for-byte against the runtime exe and are resolution-independent.
+static void ApplyScorePrintFallback(uint32_t ts, uint32_t img,
+                                    uint64_t moduleBase, GameSymbols& out)
+{
+    (void)ts; // TimeDateStamp is 0 in this stripped build; never gate on it.
+    // Fingerprint the build by SizeOfImage + the verified Buffer_Print RVA.
+    // The previous version gated bpRva on (ts && img); ts==0 made bpRva=0 and
+    // the function returned early, so ExtractString/ScorePrintUpdate stayed 0
+    // and every score label fell back to the original English bytes.
+    const uint64_t bpRva = out.BufferPrint ? (out.BufferPrint - moduleBase) : 0;
+    if (img != 0x33e000 || bpRva != 0x181f40) return;
+    if (!out.ExtractString)    out.ExtractString    = moduleBase + 0x180670;
+    if (out.ScorePrintCtor || out.ScorePrintUpdate) return; // profile supplied them
+    out.ScorePrintCtor = moduleBase + 0x0ffee0;
+    out.ScorePrintUpdate = moduleBase + 0x0ff1c0;
 }
 
 bool ResolveSymbols(uint64_t moduleBase, GameSymbols& out)
@@ -437,12 +470,14 @@ bool ResolveSymbols(uint64_t moduleBase, GameSymbols& out)
         out.profile = 8;
         out.valid = true;
         ScanVQSymbols(base, nsec, sec, moduleBase, out);
+        ApplyScorePrintFallback(ts, img, moduleBase, out);
         return true;
     }
 
     if (builtin.valid) {
         out = builtin;
         ScanVQSymbols(base, nsec, sec, moduleBase, out);
+        ApplyScorePrintFallback(ts, img, moduleBase, out);
         return true;
     }
 
@@ -541,5 +576,6 @@ bool ResolveSymbols(uint64_t moduleBase, GameSymbols& out)
     out.profile = 7;
     out.valid = true;
     ScanVQSymbols(base, nsec, IMAGE_FIRST_SECTION(nt), moduleBase, out);
+    ApplyScorePrintFallback(ts, img, moduleBase, out);
     return true;
 }
